@@ -271,8 +271,8 @@
             <path d="M 0,0 C 16,26 10,60 44,92" fill="none" stroke="#4b8bbe" stroke-width="1.8" stroke-opacity="0.12" stroke-linecap="round" />
             <path d="M 0,0 C -16,-26 -10,-60 -44,-92" fill="none" stroke="#e3623a" stroke-width="1.5" stroke-opacity="0.10" stroke-linecap="round" />
           </g>
-          <circle cx="0" cy="0" r="46.3" fill="none" stroke="#4b8bbe" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
-      <circle cx="0" cy="0" r="72.6" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
+          <circle cx="0" cy="0" r="46.3" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
+      <circle cx="0" cy="0" r="72.6" fill="none" stroke="#4b8bbe" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="98.9" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="125.2" fill="none" stroke="#7b9ec9" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
           <g class="gx-ring-spin" pointer-events="none">
@@ -296,28 +296,28 @@
           </g>
           <g class="gx-orbit-0" pointer-events="none">
           <g transform="rotate(35.00) translate(46.3, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
-              <title>Wrechship · Python · 0★ · 31 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Clear-Cut-" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Clear-Cut- repository on GitHub">
+              <title>Clear-Cut- · TypeScript · 0★ · 39 commits — a platform where you can see discounted products from many companies around the globe</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="13.0" fill="#080c18" fill-opacity="0.001" />
-              <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#4b8bbe" />
-              <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#4b8bbe" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
+              <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#3b82f6" />
+              <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-1.29" cy="-1.29" r="1.10" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-0">
-                <g transform="rotate(-35.00)"><rect class="gx-label-hit" x="-29.8" y="4.9" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="6.9" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
+                <g transform="rotate(-35.00)"><rect class="gx-label-hit" x="-32.5" y="4.9" width="65.0" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-30.5" y="6.9" width="61.0" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">Clear-Cut-</text></g>
               </g>
             </a>
           </g>
         </g>
       <g class="gx-orbit-1" pointer-events="none">
           <g transform="rotate(40.00) translate(72.6, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/stash-money-manager" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open stash-money-manager repository on GitHub">
-              <title>stash-money-manager · TypeScript · 0★ · 16 commits — this is a money management app for university going students who tends to save money regularly , making it a bit fun to save money .</title>
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
+              <title>Wrechship · Python · 0★ · 31 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="13.0" fill="#080c18" fill-opacity="0.001" />
-              <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#3b82f6" />
-              <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
+              <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#4b8bbe" />
+              <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#4b8bbe" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-1.29" cy="-1.29" r="1.10" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-1">
-                <g transform="rotate(-40.00)"><rect class="gx-label-hit" x="-56.4" y="4.9" width="112.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-54.4" y="6.9" width="108.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">stash-money-manager</text></g>
+                <g transform="rotate(-40.00)"><rect class="gx-label-hit" x="-29.8" y="4.9" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="6.9" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
               </g>
             </a>
           </g>
@@ -325,7 +325,7 @@
       <g class="gx-orbit-1" pointer-events="none">
           <g transform="rotate(205.00) translate(72.6, 0)" pointer-events="none">
             <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Eshtiaq-a" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Eshtiaq-a repository on GitHub">
-              <title>Eshtiaq-a · Python · 0★ · 14 commits — No description provided yet.</title>
+              <title>Eshtiaq-a · Python · 0★ · 16 commits — No description provided yet.</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="13.0" fill="#080c18" fill-opacity="0.001" />
               <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#4b8bbe" />
               <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#4b8bbe" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
@@ -338,14 +338,14 @@
         </g>
       <g class="gx-orbit-2" pointer-events="none">
           <g transform="rotate(225.00) translate(98.9, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Clear-Cut-" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Clear-Cut- repository on GitHub">
-              <title>Clear-Cut- · TypeScript · 0★ · 14 commits — a platform where you can see discounted products from many companies around the globe</title>
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/stash-money-manager" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open stash-money-manager repository on GitHub">
+              <title>stash-money-manager · TypeScript · 0★ · 16 commits — this is a money management app for university going students who tends to save money regularly , making it a bit fun to save money .</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="13.0" fill="#080c18" fill-opacity="0.001" />
               <circle class="gx-node-halo" cx="0" cy="0" r="9.89" fill="#3b82f6" />
               <circle class="gx-node-dot" cx="0" cy="0" r="4.60" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-1.29" cy="-1.29" r="1.10" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-2">
-                <g transform="rotate(-225.00)"><rect class="gx-label-hit" x="-32.5" y="4.9" width="65.0" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-30.5" y="6.9" width="61.0" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">Clear-Cut-</text></g>
+                <g transform="rotate(-225.00)"><rect class="gx-label-hit" x="-56.4" y="4.9" width="112.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-54.4" y="6.9" width="108.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="16.1" text-anchor="middle" font-size="8.4" fill="#dce6ff">stash-money-manager</text></g>
               </g>
             </a>
           </g>
@@ -424,11 +424,11 @@
         </g>
         <line x1="40.0" y1="474.0" x2="430.0" y2="474.0" stroke="#1d2b53" stroke-width="1" stroke-dasharray="3 3" pointer-events="none" />
         <text x="42.0" y="490.0" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#6f7c99" pointer-events="none">ARM / LANGUAGE</text>
-        <circle cx="46.0" cy="504.5" r="3.6" fill="#4b8bbe" pointer-events="none" /><text x="55.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">Python <tspan fill="#75819c">· 77.3%</tspan></text>
-    <circle cx="239.0" cy="504.5" r="3.6" fill="#e3623a" pointer-events="none" /><text x="248.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">HTML <tspan fill="#75819c">· 14.4%</tspan></text>
-    <circle cx="46.0" cy="521.5" r="3.6" fill="#3b82f6" pointer-events="none" /><text x="55.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">TypeScript <tspan fill="#75819c">· 5.6%</tspan></text>
+        <circle cx="46.0" cy="504.5" r="3.6" fill="#4b8bbe" pointer-events="none" /><text x="55.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">Python <tspan fill="#75819c">· 76.5%</tspan></text>
+    <circle cx="239.0" cy="504.5" r="3.6" fill="#e3623a" pointer-events="none" /><text x="248.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">HTML <tspan fill="#75819c">· 14.2%</tspan></text>
+    <circle cx="46.0" cy="521.5" r="3.6" fill="#3b82f6" pointer-events="none" /><text x="55.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">TypeScript <tspan fill="#75819c">· 6.3%</tspan></text>
     <circle cx="239.0" cy="521.5" r="3.6" fill="#f1e05a" pointer-events="none" /><text x="248.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">JavaScript <tspan fill="#75819c">· 1.3%</tspan></text>
-    <circle cx="46.0" cy="538.5" r="3.6" fill="#8b5cf6" pointer-events="none" /><text x="55.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">CSS <tspan fill="#75819c">· 0.7%</tspan></text>
+    <circle cx="46.0" cy="538.5" r="3.6" fill="#8b5cf6" pointer-events="none" /><text x="55.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">CSS <tspan fill="#75819c">· 1.1%</tspan></text>
     <circle cx="239.0" cy="538.5" r="3.6" fill="#38bdf8" pointer-events="none" /><text x="248.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">PLpgSQL <tspan fill="#75819c">· 0.5%</tspan></text>
       </g>
     </g>
@@ -458,10 +458,10 @@
       <text x="468.0" y="406.5" font-size="12.2" font-weight="700" fill="#5aa9ff" xml:space="preserve"><tspan fill="#73b88d">-</tspan> GitHub Stats</text>
     <line x1="585.6" y1="402.5" x2="978.0" y2="402.5" stroke="#41444b" stroke-width="1" />
       <text x="468.0" y="425.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Repos: </tspan><tspan fill="#6e737d">......................</tspan><tspan fill="#ebf0f4"> 9</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Stars: </tspan><tspan fill="#6e737d">......................</tspan><tspan fill="#ebf0f4"> 0</tspan></text>
-      <text x="468.0" y="442.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> 87</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 13</tspan></text>
+      <text x="468.0" y="442.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 114</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 36</tspan></text>
       <text x="468.0" y="460.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Followers: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 5</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Following: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 8</tspan></text>
-      <text x="468.0" y="477.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">.............</tspan><tspan fill="#ebf0f4"> 93</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 17</tspan></text>
-      <text x="468.0" y="495.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">....................</tspan><tspan fill="#ebf0f4"> 2d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 5d</tspan></text>
+      <text x="468.0" y="477.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">............</tspan><tspan fill="#ebf0f4"> 123</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 18</tspan></text>
+      <text x="468.0" y="495.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">....................</tspan><tspan fill="#ebf0f4"> 3d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 5d</tspan></text>
       <rect x="468.0" y="522.5" width="24" height="12" rx="2" fill="#1d2333" />
       <rect x="496.0" y="522.5" width="24" height="12" rx="2" fill="#e3623a" />
       <rect x="524.0" y="522.5" width="24" height="12" rx="2" fill="#73b88d" />

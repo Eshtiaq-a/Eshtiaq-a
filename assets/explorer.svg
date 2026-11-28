@@ -77,17 +77,18 @@
       <text x="860" y="100.0" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#7b879e">UPDATED</text>
       <text x="978" y="100.0" text-anchor="end" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#7b879e">STARS</text>
     </g>
-    <a class="exp-repo-link" href="https://github.com/Eshtiaq-a/grok-bot-hackathon" target="_blank" rel="noopener noreferrer" aria-label="Open grok-bot-hackathon repository on GitHub">
+    <a class="exp-repo-link" href="https://github.com/Eshtiaq-a/Clear-Cut-" target="_blank" rel="noopener noreferrer" aria-label="Open Clear-Cut- repository on GitHub">
         <g class="exp-row">
-          <title>Eshtiaq-a/grok-bot-hackathon | No description provided. | Language: TypeScript, JavaScript, CSS, Python, HTML, Shell, Dockerfile | Stars: 0 | Updated: Nov 2026</title>
+          <title>Eshtiaq-a/Clear-Cut- | a platform where you can see discounted products from many companies around the globe | Language: TypeScript, PLpgSQL, CSS, JavaScript | Stars: 0 | Updated: Nov 2026 | Live: https://clear-cut-seven.vercel.app</title>
           <rect class="exp-row-bg" x="20" y="116.0" width="969" height="38" rx="5" fill="#0c111c" stroke="transparent" stroke-width="1" pointer-events="all" />
           <rect class="exp-accent-bar" x="20" y="123.0" width="3" height="24" rx="1.5" fill="#3b82f6" fill-opacity="0.72" />
           <text x="34" y="139.0" font-size="11.5" fill="#73b88d">drwx</text>
           <rect x="76.0" y="124.0" width="22" height="22" rx="4.5" fill="#183052" stroke="#3b82f6" stroke-width="1" /><text x="87.0" y="138.4" text-anchor="middle" font-size="9.2" font-weight="700" fill="#7db8ff">TS</text>
-          <text class="exp-repo-name" x="110" y="139.0" font-size="12.5" font-weight="700" fill="#68b5ff">grok-bot-hackathon/</text>
-          <text x="332" y="139.0" font-size="11.5" fill="#5d667a">No description provided.</text>
+          <text class="exp-repo-name" x="110" y="139.0" font-size="12.5" font-weight="700" fill="#68b5ff">Clear-Cut-/</text>
+          <rect x="200.5" y="127.5" width="36.0" height="15" rx="3.5" fill="#112b22" stroke="#357958" stroke-width="0.8" /><text x="218.5" y="138.1" text-anchor="middle" font-size="8.4" font-weight="700" fill="#73b88d">LIVE</text>
+          <text x="332" y="139.0" font-size="11.5" fill="#a3adc2">a platform where you can see discounted...</text>
           <circle cx="726" cy="135.0" r="3.8" fill="#3b82f6" />
-          <text x="736" y="139.0" font-size="11.5" fill="#ebf0f4" xml:space="preserve">TypeScript<tspan fill="#7b879e"> +6</tspan></text>
+          <text x="736" y="139.0" font-size="11.5" fill="#ebf0f4" xml:space="preserve">TypeScript<tspan fill="#7b879e"> +3</tspan></text>
           <text x="860" y="139.0" font-size="11.0" fill="#7b879e">Nov 2026</text>
           <text x="978" y="139.0" text-anchor="end" font-size="11.5" font-weight="600" fill="#7b879e">★ 0</text>
         </g>
@@ -107,18 +108,17 @@
           <text x="978" y="179.0" text-anchor="end" font-size="11.5" font-weight="600" fill="#7b879e">★ 0</text>
         </g>
       </a>
-      <a class="exp-repo-link" href="https://github.com/Eshtiaq-a/Clear-Cut-" target="_blank" rel="noopener noreferrer" aria-label="Open Clear-Cut- repository on GitHub">
+      <a class="exp-repo-link" href="https://github.com/Eshtiaq-a/grok-bot-hackathon" target="_blank" rel="noopener noreferrer" aria-label="Open grok-bot-hackathon repository on GitHub">
         <g class="exp-row">
-          <title>Eshtiaq-a/Clear-Cut- | a platform where you can see discounted products from many companies around the globe | Language: TypeScript, PLpgSQL, JavaScript | Stars: 0 | Updated: Nov 2026 | Live: https://clear-cut-seven.vercel.app</title>
+          <title>Eshtiaq-a/grok-bot-hackathon | No description provided. | Language: TypeScript, JavaScript, CSS, Python, HTML, Shell, Dockerfile | Stars: 0 | Updated: Nov 2026</title>
           <rect class="exp-row-bg" x="20" y="196.0" width="969" height="38" rx="5" fill="#0c111c" stroke="transparent" stroke-width="1" pointer-events="all" />
           <rect class="exp-accent-bar" x="20" y="203.0" width="3" height="24" rx="1.5" fill="#3b82f6" fill-opacity="0.72" />
           <text x="34" y="219.0" font-size="11.5" fill="#73b88d">drwx</text>
           <rect x="76.0" y="204.0" width="22" height="22" rx="4.5" fill="#183052" stroke="#3b82f6" stroke-width="1" /><text x="87.0" y="218.4" text-anchor="middle" font-size="9.2" font-weight="700" fill="#7db8ff">TS</text>
-          <text class="exp-repo-name" x="110" y="219.0" font-size="12.5" font-weight="700" fill="#68b5ff">Clear-Cut-/</text>
-          <rect x="200.5" y="207.5" width="36.0" height="15" rx="3.5" fill="#112b22" stroke="#357958" stroke-width="0.8" /><text x="218.5" y="218.1" text-anchor="middle" font-size="8.4" font-weight="700" fill="#73b88d">LIVE</text>
-          <text x="332" y="219.0" font-size="11.5" fill="#a3adc2">a platform where you can see discounted...</text>
+          <text class="exp-repo-name" x="110" y="219.0" font-size="12.5" font-weight="700" fill="#68b5ff">grok-bot-hackathon/</text>
+          <text x="332" y="219.0" font-size="11.5" fill="#5d667a">No description provided.</text>
           <circle cx="726" cy="215.0" r="3.8" fill="#3b82f6" />
-          <text x="736" y="219.0" font-size="11.5" fill="#ebf0f4" xml:space="preserve">TypeScript<tspan fill="#7b879e"> +2</tspan></text>
+          <text x="736" y="219.0" font-size="11.5" fill="#ebf0f4" xml:space="preserve">TypeScript<tspan fill="#7b879e"> +6</tspan></text>
           <text x="860" y="219.0" font-size="11.0" fill="#7b879e">Nov 2026</text>
           <text x="978" y="219.0" text-anchor="end" font-size="11.5" font-weight="600" fill="#7b879e">★ 0</text>
         </g>
@@ -221,7 +221,7 @@
     <g pointer-events="none">
       <text x="22" y="512.0" font-size="12.0" xml:space="preserve"><tspan fill="#73b88d" font-weight="700">eshtiaq-a@github</tspan><tspan fill="#7b879e">:</tspan><tspan fill="#5aa9ff" font-weight="700">~/projects</tspan><tspan fill="#73b88d" font-weight="700">$</tspan></text>
       <rect class="exp-cursor" x="240.8" y="500.0" width="8" height="15" fill="#5aa9ff" />
-      <text x="989" y="512.0" text-anchor="end" font-size="10.2" fill="#5d667a">synced 2026-11-27 · all public repositories synced automatically</text>
+      <text x="989" y="512.0" text-anchor="end" font-size="10.2" fill="#5d667a">synced 2026-11-28 · all public repositories synced automatically</text>
     </g>
   </g>
 
