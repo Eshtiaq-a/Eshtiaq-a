@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-28T19:49:10Z",
+  "generated_at": "2026-11-29T15:43:27Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
   "directly_sourced_profile": {
     "login": "Eshtiaq-a",
     "name": "Eshtiaq Ahmad",
-    "bio": "Software Engineering Student @ Daffodil International University | Learning Python, Data Science & Machine Learning | Aspiring AI/ML Engineer",
+    "bio": "Software Engineering Student @ Daffodil International University | Aspiring Ai Engineer",
     "location": "dhaka , bangladesh ",
     "company": null,
     "blog": "https://portfolio-main-gilt-nu.vercel.app/",
@@ -17,46 +17,46 @@
     "followers": 5,
     "following": 8,
     "created_at": "2025-12-29T09:03:03Z",
-    "updated_at": "2026-11-26T21:29:55Z"
+    "updated_at": "2026-11-29T09:28:55Z"
   },
   "calculated_metrics": {
-    "uptime_months": 10,
+    "uptime_months": 11,
     "total_stars": 0,
     "total_forks": 0,
     "owned_public_repositories": 9,
     "non_fork_repositories": 9,
     "empty_repositories": 0,
     "archived_repositories": 0,
-    "unique_public_commits_collected": 114,
-    "public_commit_active_days": 14,
+    "unique_public_commits_collected": 135,
+    "public_commit_active_days": 15,
     "repositories_processed_for_commits": 9,
-    "branches_processed_for_commits": 36,
-    "total_language_bytes": 11001461,
+    "branches_processed_for_commits": 39,
+    "total_language_bytes": 11054125,
     "languages": [
       {
         "language": "Python",
         "bytes": 8413293,
-        "percentage": 76.47
+        "percentage": 76.11
       },
       {
         "language": "HTML",
         "bytes": 1562000,
-        "percentage": 14.2
+        "percentage": 14.13
       },
       {
         "language": "TypeScript",
-        "bytes": 689246,
-        "percentage": 6.27
+        "bytes": 711815,
+        "percentage": 6.44
       },
       {
         "language": "JavaScript",
-        "bytes": 145958,
-        "percentage": 1.33
+        "bytes": 155149,
+        "percentage": 1.4
       },
       {
         "language": "CSS",
-        "bytes": 120679,
-        "percentage": 1.1
+        "bytes": 141583,
+        "percentage": 1.28
       },
       {
         "language": "PLpgSQL",
@@ -93,9 +93,9 @@
   "contribution_stats": {
     "available": true,
     "source": "github_graphql_contributions_collection",
-    "total_contributions": 123,
-    "active_days": 18,
-    "current_streak_days": 3,
+    "total_contributions": 142,
+    "active_days": 19,
+    "current_streak_days": 4,
     "best_streak_days": 5
   },
   "collection_warnings": []

@@ -41,7 +41,7 @@
         transform: translateY(0px);
       }
       100% {
-        transform: translateY(-4358px);
+        transform: translateY(-5282px);
       }
     }
     @keyframes clockSpin {
@@ -173,7 +173,7 @@
       }
     }
     #credits-track {
-      animation: scrollCredits 217.90s linear infinite;
+      animation: scrollCredits 264.10s linear infinite;
       will-change: transform;
     }
     .clock-min-hand {
@@ -1961,14 +1961,84 @@
       <text x="552" y="4150" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Make Generate with AI resilient to</text>
       <text x="552" y="4161" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Gemini free-tier overload</text>
       <text x="552" y="4172" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
-      <line x1="484" y1="4199" x2="620" y2="4199" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="4217" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="4230" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 114 COMMITS  •  9 REPOS</text>
-      <text x="552" y="4252" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="4267" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="4287" x2="620" y2="4287" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="4195" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="4208" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="4219" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 114 commits]</text>
+      <text x="552" y="4230" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  github-actions[bot]</text>
+      <text x="552" y="4253" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4266" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: sync GitHub repos into the</text>
+      <text x="552" y="4277" text-anchor="middle" font-size="7.8" fill="#e9ecf2">portfolio automatically</text>
+      <text x="552" y="4288" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4303" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: correct portfolio_items seed</text>
+      <text x="552" y="4314" text-anchor="middle" font-size="7.8" fill="#e9ecf2">column mapping</text>
+      <text x="552" y="4325" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4340" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: stop tracking node_modules</text>
+      <text x="552" y="4351" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and dist</text>
+      <text x="552" y="4362" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4377" text-anchor="middle" font-size="7.8" fill="#e9ecf2">style: refresh portfolio with</text>
+      <text x="552" y="4388" text-anchor="middle" font-size="7.8" fill="#e9ecf2">polished motion and brand-first...</text>
+      <text x="552" y="4399" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4414" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: restore original credential</text>
+      <text x="552" y="4425" text-anchor="middle" font-size="7.8" fill="#e9ecf2">issue date</text>
+      <text x="552" y="4436" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4451" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: publish all non-excluded</text>
+      <text x="552" y="4462" text-anchor="middle" font-size="7.8" fill="#e9ecf2">GitHub projects automatically</text>
+      <text x="552" y="4473" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4488" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: embed animated GitHub</text>
+      <text x="552" y="4499" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace.svg on the portfolio</text>
+      <text x="552" y="4510" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4525" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #1 from</text>
+      <text x="552" y="4536" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/portfolio-...</text>
+      <text x="552" y="4547" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4562" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated GitHub projects</text>
+      <text x="552" y="4573" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and workspace.svg</text>
+      <text x="552" y="4584" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4599" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: pin Clear-Cut and grok-bot</text>
+      <text x="552" y="4610" text-anchor="middle" font-size="7.8" fill="#e9ecf2">above WrechShip and Stash</text>
+      <text x="552" y="4621" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4636" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Pin Clear-Cut and grok-bot above</text>
+      <text x="552" y="4647" text-anchor="middle" font-size="7.8" fill="#e9ecf2">WrechShip and Stash (#2)</text>
+      <text x="552" y="4658" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4673" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated GitHub projects</text>
+      <text x="552" y="4684" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and workspace.svg</text>
+      <text x="552" y="4695" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4718" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="4731" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: add reliable hourly day/night</text>
+      <text x="552" y="4742" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace theme sync workflow</text>
+      <text x="552" y="4753" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq_Ah</text>
+      <text x="552" y="4776" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4789" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: switch workspace day/night to</text>
+      <text x="552" y="4800" text-anchor="middle" font-size="7.8" fill="#e9ecf2">each visitor&#x27;s local time</text>
+      <text x="552" y="4811" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4826" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Visitor-local day/night</text>
+      <text x="552" y="4837" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace.svg (#3)</text>
+      <text x="552" y="4848" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4863" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="4874" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="4885" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4908" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4921" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update title from &#x27;LastCall&#x27; to</text>
+      <text x="552" y="4932" text-anchor="middle" font-size="7.8" fill="#e9ecf2">&#x27;Clear Cart&#x27;</text>
+      <text x="552" y="4943" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4958" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename project and update team</text>
+      <text x="552" y="4969" text-anchor="middle" font-size="7.8" fill="#e9ecf2">information</text>
+      <text x="552" y="4980" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="5003" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5016" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="5027" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="5038" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="5061" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="5074" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
+      <text x="552" y="5085" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
+      <text x="552" y="5096" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  github-actions[bot]</text>
+      <line x1="484" y1="5123" x2="620" y2="5123" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5141" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="5154" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 135 COMMITS  •  9 REPOS</text>
+      <text x="552" y="5176" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="5191" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="5211" x2="620" y2="5211" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
-        <g transform="translate(0, 4490)">
+        <g transform="translate(0, 5414)">
           <line x1="484" y1="26" x2="620" y2="26" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
       <text x="552" y="44" text-anchor="middle" font-size="7.0" fill="#f2cb62" letter-spacing="1.2">A PRODUCTION BY</text>
       <text x="552" y="59" text-anchor="middle" font-size="11.0" fill="#f3e8d4" font-weight="700" letter-spacing="1.5">ESHTIAQ AHMAD</text>
@@ -2289,12 +2359,82 @@
       <text x="552" y="4150" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Make Generate with AI resilient to</text>
       <text x="552" y="4161" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Gemini free-tier overload</text>
       <text x="552" y="4172" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
-      <line x1="484" y1="4199" x2="620" y2="4199" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="4217" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="4230" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 114 COMMITS  •  9 REPOS</text>
-      <text x="552" y="4252" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="4267" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="4287" x2="620" y2="4287" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="4195" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="4208" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="4219" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 114 commits]</text>
+      <text x="552" y="4230" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  github-actions[bot]</text>
+      <text x="552" y="4253" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4266" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: sync GitHub repos into the</text>
+      <text x="552" y="4277" text-anchor="middle" font-size="7.8" fill="#e9ecf2">portfolio automatically</text>
+      <text x="552" y="4288" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4303" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: correct portfolio_items seed</text>
+      <text x="552" y="4314" text-anchor="middle" font-size="7.8" fill="#e9ecf2">column mapping</text>
+      <text x="552" y="4325" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4340" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: stop tracking node_modules</text>
+      <text x="552" y="4351" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and dist</text>
+      <text x="552" y="4362" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4377" text-anchor="middle" font-size="7.8" fill="#e9ecf2">style: refresh portfolio with</text>
+      <text x="552" y="4388" text-anchor="middle" font-size="7.8" fill="#e9ecf2">polished motion and brand-first...</text>
+      <text x="552" y="4399" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4414" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: restore original credential</text>
+      <text x="552" y="4425" text-anchor="middle" font-size="7.8" fill="#e9ecf2">issue date</text>
+      <text x="552" y="4436" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4451" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: publish all non-excluded</text>
+      <text x="552" y="4462" text-anchor="middle" font-size="7.8" fill="#e9ecf2">GitHub projects automatically</text>
+      <text x="552" y="4473" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4488" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: embed animated GitHub</text>
+      <text x="552" y="4499" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace.svg on the portfolio</text>
+      <text x="552" y="4510" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4525" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #1 from</text>
+      <text x="552" y="4536" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/portfolio-...</text>
+      <text x="552" y="4547" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4562" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated GitHub projects</text>
+      <text x="552" y="4573" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and workspace.svg</text>
+      <text x="552" y="4584" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4599" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: pin Clear-Cut and grok-bot</text>
+      <text x="552" y="4610" text-anchor="middle" font-size="7.8" fill="#e9ecf2">above WrechShip and Stash</text>
+      <text x="552" y="4621" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4636" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Pin Clear-Cut and grok-bot above</text>
+      <text x="552" y="4647" text-anchor="middle" font-size="7.8" fill="#e9ecf2">WrechShip and Stash (#2)</text>
+      <text x="552" y="4658" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4673" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated GitHub projects</text>
+      <text x="552" y="4684" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and workspace.svg</text>
+      <text x="552" y="4695" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4718" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="4731" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: add reliable hourly day/night</text>
+      <text x="552" y="4742" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace theme sync workflow</text>
+      <text x="552" y="4753" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq_Ah</text>
+      <text x="552" y="4776" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4789" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: switch workspace day/night to</text>
+      <text x="552" y="4800" text-anchor="middle" font-size="7.8" fill="#e9ecf2">each visitor&#x27;s local time</text>
+      <text x="552" y="4811" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4826" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Visitor-local day/night</text>
+      <text x="552" y="4837" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace.svg (#3)</text>
+      <text x="552" y="4848" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="4863" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="4874" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="4885" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4908" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4921" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update title from &#x27;LastCall&#x27; to</text>
+      <text x="552" y="4932" text-anchor="middle" font-size="7.8" fill="#e9ecf2">&#x27;Clear Cart&#x27;</text>
+      <text x="552" y="4943" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="4958" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename project and update team</text>
+      <text x="552" y="4969" text-anchor="middle" font-size="7.8" fill="#e9ecf2">information</text>
+      <text x="552" y="4980" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="5003" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5016" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="5027" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="5038" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
+      <text x="552" y="5061" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="5074" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
+      <text x="552" y="5085" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
+      <text x="552" y="5096" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  github-actions[bot]</text>
+      <line x1="484" y1="5123" x2="620" y2="5123" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5141" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="5154" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 135 COMMITS  •  9 REPOS</text>
+      <text x="552" y="5176" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="5191" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="5211" x2="620" y2="5211" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
       </g>
       <rect x="429" y="132" width="246" height="14" fill="url(#screen-top-fade)" />
