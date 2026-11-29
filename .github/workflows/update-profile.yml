@@ -22,10 +22,10 @@ name: Update Profile
 
 on:
   schedule:
-    # Run every 6 hours offset to :05 past 00, 06, 12, 18 UTC (= 06:05 AM,
-    # 12:05 PM, 06:05 PM, 12:05 AM Asia/Dhaka) so Day (6 AM–6 PM) and
-    # Night (6 PM–6 AM) workspace themes flip reliably right after 6 AM / 6 PM.
-    - cron: "5 0,6,12,18 * * *"
+    # Run every 6 hours at an off-peak minute (:27 past 00, 06, 12, 18 UTC =
+    # 06:27 AM, 12:27 PM, 06:27 PM, 12:27 AM Asia/Dhaka) to avoid :00/:05 UTC
+    # midnight cron drops on GitHub Actions.
+    - cron: "27 0,6,12,18 * * *"
 
   workflow_dispatch:
     inputs:

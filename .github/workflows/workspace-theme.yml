@@ -1,0 +1,91 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# Eshtiaq Developer Universe — Reliable Hourly Day/Night Theme Sync
+# ═══════════════════════════════════════════════════════════════════════════════
+#
+# GitHub Actions frequently delays or drops scheduled jobs at peak UTC times
+# (especially 00:05 UTC = 06:05 AM Asia/Dhaka). This lightweight workflow runs
+# hourly at an off-peak minute (:19) without hitting the GitHub API and only
+# commits when `assets/workspace.svg` actually flips between Day and Night.
+# ═══════════════════════════════════════════════════════════════════════════════
+
+name: Sync Workspace Theme
+
+on:
+  schedule:
+    - cron: "19 * * * *"
+
+  workflow_dispatch:
+    inputs:
+      workspace_theme:
+        description: "Force workspace lighting theme (blank = auto 6AM/6PM Asia/Dhaka)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - day
+          - night
+
+concurrency:
+  group: workspace-theme-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync-theme:
+    name: Sync Workspace Day/Night SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate workspace.svg for current local time
+        run: |
+          THEME="${{ github.event.inputs.workspace_theme }}"
+          if [ -z "$THEME" ]; then
+            THEME="auto"
+          fi
+          echo "Syncing assets/workspace.svg with --theme $THEME"
+          python -m src.svg_workspace --theme "$THEME"
+          python - <<'PYEOF'
+          from pathlib import Path
+          from src.validators import validate_svg_document
+
+          svg = Path("assets/workspace.svg").read_text(encoding="utf-8")
+          validate_svg_document(svg)
+          print("Validated assets/workspace.svg")
+          PYEOF
+
+      - name: Commit and push if workspace.svg changed
+        run: |
+          if git diff --quiet -- assets/workspace.svg; then
+            echo "assets/workspace.svg already matches current Day/Night theme — skipping commit."
+            exit 0
+          fi
+          THEME="${{ github.event.inputs.workspace_theme }}"
+          if [ -z "$THEME" ]; then
+            THEME="auto"
+          fi
+          # Discard local generated diff briefly so rebase against origin/main is always conflict-free,
+          # then regenerate from latest commits.json before committing.
+          git checkout -- assets/workspace.svg
+          git pull --rebase origin main
+          python -m src.svg_workspace --theme "$THEME"
+          if git diff --quiet -- assets/workspace.svg; then
+            echo "assets/workspace.svg matches origin/main after rebase — skipping commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/workspace.svg
+          git commit -m "chore: sync workspace day/night theme"
+          git push origin HEAD:main
