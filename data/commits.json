@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-30T00:29:13Z",
+  "generated_at": "2026-11-30T11:51:37Z",
   "username": "Eshtiaq-a",
   "scope": "all_accessible_public_branches",
   "is_sample_data": false,
-  "total_unique_commits": 136,
+  "total_unique_commits": 155,
   "repositories_processed": 9,
   "repositories_skipped": 0,
-  "branches_processed": 39,
+  "branches_processed": 43,
   "branches_skipped": 0,
   "complete_coverage": true,
   "collection_warnings": [],
@@ -314,6 +314,10 @@
       "committed_at": "2026-07-24T10:23:04Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cd777315a082a06f3d08259c9d5a89bf6bb3b036",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -328,6 +332,10 @@
       "committed_at": "2026-07-24T10:29:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ac92b46147823f50768b127c0a2c0f2725906ed1",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -342,6 +350,10 @@
       "committed_at": "2026-07-24T10:30:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b249469dd6d61f0f14d7feaeb467e4c44d29833d",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -356,6 +368,10 @@
       "committed_at": "2026-07-24T11:06:38Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a6e2685f4e2aa8a700a08cb4f196e2eeddbdc3e2",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -370,6 +386,10 @@
       "committed_at": "2026-07-24T23:26:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2aad43b9d3faf4e37155f6854fce58fddeb8150e",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -384,6 +404,10 @@
       "committed_at": "2026-07-24T23:29:23Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/52f0b8f888d4fdf9a1b936ba8f687e6584716bcf",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -398,6 +422,10 @@
       "committed_at": "2026-07-26T08:09:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2c733fca441dfb235248e6212984f3e87bb0876f",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -412,6 +440,10 @@
       "committed_at": "2026-07-26T08:49:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/56472b154c2f088225d342e43011be525d3e7af1",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -426,6 +458,10 @@
       "committed_at": "2026-07-26T09:20:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f9391d5f97eb3b144c822e2c21b4a8fade555273",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -440,6 +476,10 @@
       "committed_at": "2026-07-26T09:51:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/20889dde87817ed4d32e86aa91daff7f6fa4bffc",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -454,6 +494,10 @@
       "committed_at": "2026-07-26T10:43:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ad825d863976ec1e07d500e8e313ba6f608a13e1",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -468,6 +512,10 @@
       "committed_at": "2026-07-26T10:53:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ece0df6af3d7cffc0b762421f60f309672d16522",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -482,6 +530,10 @@
       "committed_at": "2026-07-26T10:57:06Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9a5abf8bec0b78ea19614132d847617508df415c",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -496,6 +548,10 @@
       "committed_at": "2026-07-26T11:09:24Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7b533cf5d4153ff9db35ac419c060cb35dcd21ef",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -510,6 +566,10 @@
       "committed_at": "2026-07-26T11:10:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bcd3deb247b9f5ac85149d381b6c62beb2aeaad5",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -524,6 +584,10 @@
       "committed_at": "2026-07-26T11:12:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/e60757982cbc421cb59515ba9539db9e1f60ddf9",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -538,6 +602,10 @@
       "committed_at": "2026-07-26T11:15:15Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9652aeef5d186ef62134d7a61d86b8c36e022ea0",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -552,6 +620,10 @@
       "committed_at": "2026-07-26T11:17:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1ccb939719493f37fa882cbac5c68679473109d3",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -566,6 +638,10 @@
       "committed_at": "2026-07-26T11:19:21Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cfb48bb58b2afa61fb3bdb620312b17f535b0443",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -580,6 +656,10 @@
       "committed_at": "2026-07-26T11:21:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/4d00dc391a0b152569508a682b1f997a44912812",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -594,6 +674,10 @@
       "committed_at": "2026-07-26T11:23:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ad6e75b7927973710df307e269f2463a5a4291f",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -608,6 +692,10 @@
       "committed_at": "2026-07-26T11:26:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a9f6332405f3307b2a0bcb18bf0fc60435463ec6",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -622,6 +710,10 @@
       "committed_at": "2026-07-26T12:06:41Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c226dc75dad694c8a3e41f1495430cbc53ec6b0c",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -636,6 +728,10 @@
       "committed_at": "2026-07-26T12:24:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ab5f6b6efbeeeafd97fd806a1af4bef6aef5dd2",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -650,6 +746,10 @@
       "committed_at": "2026-07-26T12:31:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/862b169c4cb58a97426cd9185e4d408fdb39f8fd",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -664,6 +764,10 @@
       "committed_at": "2026-07-26T13:27:55Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0fa4afd879d383fcd5088169af13547433e57fa1",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -678,6 +782,10 @@
       "committed_at": "2026-07-26T13:30:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/8bc6ceb2c591309d74e872be5859806ded39f927",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -692,6 +800,10 @@
       "committed_at": "2026-07-26T13:35:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1404aa1a81cc56d561a82ecd2cb93b4bb74ab9c8",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -706,6 +818,10 @@
       "committed_at": "2026-07-26T13:37:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/df13013de0b2f8049e1fde0a8cdd062f6303217a",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -720,6 +836,10 @@
       "committed_at": "2026-07-27T15:16:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7842b1abec00caad6313a673756c270e728a5f00",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -734,6 +854,10 @@
       "committed_at": "2026-07-27T20:38:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/294de6cefe43431d4397487f888f4e401b66bc00",
       "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
         "main"
       ],
       "is_merge": false
@@ -2545,6 +2669,321 @@
       "author_login": "github-actions[bot]",
       "committed_at": "2026-11-29T15:43:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/3d09d53a9909af7593a5916243403d4436e3550d",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "272c7454e3c19aceeebab95064fd4849e7df706b",
+      "commit_message": "chore: auto-update profile [9 repos, 136 commits]\n\nGenerated by GitHub Actions on 2026-11-30T00:29:14Z\nWorkflow: Update Profile / Run #9\nTrigger: schedule",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-11-30T00:29:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/272c7454e3c19aceeebab95064fd4849e7df706b",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "84d7873856374a5e9b6fb96c1bcbecc984224e33",
+      "commit_message": "Remove Google AdSense and all ad slots site-wide\n\nDisable advertising while rebuilding the core product: delete adsense-ad.js and ads.txt, strip ad scripts/slots/CSP domains, and update consent + privacy/cookie copy to analytics-only.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:15:15Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/84d7873856374a5e9b6fb96c1bcbecc984224e33",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "c79d373619853354a0cf5d2fa7534e0af8040b70",
+      "commit_message": "Extract curated INCIDENTS catalogue into data/incidents.js\n\nMove the 3672-record array out of the monolithic index.html so the app shell stays lean and future ingest automation can update a single data file. Cache /data/* with short revalidation.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:16:53Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c79d373619853354a0cf5d2fa7534e0af8040b70",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "307a5f39e50471c9dde0be835279099494ec1bfd",
+      "commit_message": "Harden incident data quality in the worker and death labels\n\nDrop invalid coordinates, dedupe near-identical records, keep EMODnet provenance instead of inventing Wikipedia search links, and show Unknown/range casualty figures correctly in the detail panel.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:17:38Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/307a5f39e50471c9dde0be835279099494ec1bfd",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "38a0a70ff1d6d90a1cd0d0ab43a541055a76d77c",
+      "commit_message": "Slim the 3D space scene for faster globe boot\n\nReplace ~28k multi-layer stars, procedural moon canvases, and Mars/Jupiter/Saturn with a single ~2800-star field and a lightweight textured moon so the map loads with less GPU and main-thread work.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:18:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/38a0a70ff1d6d90a1cd0d0ab43a541055a76d77c",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "06ff1655d4f121fa50a66cbc06f2d1cef76e833e",
+      "commit_message": "Add automated incident ingest pipeline and scrub bad coordinates\n\nIntroduce scripts/ingest_incidents.py (CSV/JSON/CLI/Wikidata), incidents_io helper, incoming drop folder, sample CSV, and a weekly GitHub Action. Scrub 31 invalid lon/lat rows from data/incidents.js so the catalogue stays machine-updatable.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:22:02Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/06ff1655d4f121fa50a66cbc06f2d1cef76e833e",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "88831ad5c78fa3afb02e35d9a0d71ed3321e0b08",
+      "commit_message": "Add MIT license, attribution page, and consent-gated analytics hook\n\nDocument data provenance on a dedicated Attribution page, publish an MIT LICENSE, and load GA4 only after analytics consent — inactive until a real Measurement ID is set in analytics.js.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:23:11Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/88831ad5c78fa3afb02e35d9a0d71ed3321e0b08",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "9b12f85345c395c1bdc2767dca7c2a53ea0990fc",
+      "commit_message": "Enable GA4 analytics with measurement ID G-9R3LR5SSL3\n\nWire the production Measurement ID into analytics.js so consented visitors load Google Analytics after the cookie banner grants analytics storage.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:30:13Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9b12f85345c395c1bdc2767dca7c2a53ea0990fc",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/p0-foundation-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "a76fe19d9c010a75aa96977e3608c91b6e91b9ab",
+      "commit_message": "Merge pull request #1 from Eshtiaq-a/cursor/p0-foundation-c907\n\nP0 foundation: remove ads, extract data, ingest automation, perf & quality",
+      "author_name": "cursor[bot]",
+      "author_login": "cursor[bot]",
+      "committed_at": "2026-11-30T10:33:17Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a76fe19d9c010a75aa96977e3608c91b6e91b9ab",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "bab6162e9636d2fe6f55c77b40e23d3be5724998",
+      "commit_message": "Install GTM-MBNTN2HP so Google can detect site tags\n\nLoad the GTM container on every page (with Consent Mode still denying storage by default) and allow the GTM noscript iframe in CSP. Keeps GA4 G-9R3LR5SSL3 as a direct config backup.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:37:21Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bab6162e9636d2fe6f55c77b40e23d3be5724998",
+      "branch_names": [
+        "cursor/gtm-tag-c907",
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "a35a4a61776abc0d25570dc49e8f149a2e0c3833",
+      "commit_message": "Merge pull request #2 from Eshtiaq-a/cursor/gtm-tag-c907\n\nInstall Google Tag Manager (GTM-MBNTN2HP) for tag detection",
+      "author_name": "cursor[bot]",
+      "author_login": "cursor[bot]",
+      "committed_at": "2026-11-30T10:37:34Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a35a4a61776abc0d25570dc49e8f149a2e0c3833",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "de9d51e215a3c4f757f7e894eae9971a4c4c94f2",
+      "commit_message": "Add robots.txt, sitemap, Open Graph and JSON-LD SEO tags\n\nShip crawl basics for wreckship.me: robots.txt, sitemap.xml for public pages, canonical/OG/Twitter tags on every public page, and WebSite schema on the homepage.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:45:11Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/de9d51e215a3c4f757f7e894eae9971a4c4c94f2",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "3b968175da7a2d2dcd840a62bda12cc5434a40c6",
+      "commit_message": "Add Google Search Console ownership verification file\n\nPublish googled1ce53816b48a1c1.html at the site root so Search Console can verify https://www.wreckship.me/.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:49:13Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3b968175da7a2d2dcd840a62bda12cc5434a40c6",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "f20e314fced713f694af34f3c12af4b4f26ad1c4",
+      "commit_message": "Fix Search Console verification per Google HTML/GTM requirements\n\nKeep the exact googled1ce53816b48a1c1.html token at site root, explicitly allow it in robots.txt, and place the official GTM-MBNTN2HP snippet immediately after <head>/body as Google requires for GTM ownership checks.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:53:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f20e314fced713f694af34f3c12af4b4f26ad1c4",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "aaa9e2612a6c5c70a0d3fdbf89cd14cb7a5fe942",
+      "commit_message": "Add 200 indexable wreck SEO pages and expandable sitemap\n\nGenerate dedicated /wreck/<slug>/ pages plus /wrecks/ directory, refresh sitemap.xml, add map deep links via ?wreck=, and document that googled1ce53816b48a1c1.html must never be removed.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T10:56:36Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/aaa9e2612a6c5c70a0d3fdbf89cd14cb7a5fe942",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "9df24bb1fd5f85ac54e34a6ff974d35eae5444e6",
+      "commit_message": "Add site navigation links to the main map homepage\n\nVisitors can now reach Map, Wrecks, About, Attribution, and Contact\nfrom the front-page header on desktop and mobile.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T11:03:43Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9df24bb1fd5f85ac54e34a6ff974d35eae5444e6",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "9cf70d9c9edc841571a83142b7c0a5dec0a87279",
+      "commit_message": "Replace Oswald/IBM Plex with a sharper site-wide type stack\n\nUse Bricolage Grotesque for brand display, Source Sans 3 for body copy,\nand JetBrains Mono for UI chrome across pages, templates, and attribution.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T11:04:32Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9cf70d9c9edc841571a83142b7c0a5dec0a87279",
+      "branch_names": [
+        "cursor/homepage-nav-fonts-c907",
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "3e6db66d507a6da2800211cadb300dba90745f2c",
+      "commit_message": "Harden site security: XSS escaping, consent-gated tags, safer CI\n\nEscape catalogue fields in map UI sinks, allowlist http(s) source URLs,\nload GTM/GA only after analytics consent, open Wikidata ingest as PRs,\ntighten CSP/HSTS/caching, remove public QA pages, and stop tracking venv dumps.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T11:31:20Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3e6db66d507a6da2800211cadb300dba90745f2c",
+      "branch_names": [
+        "cursor/security-hardening-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464649376,
+      "repository_name": "Portfolio-main",
+      "commit_sha": "d15f4177df9f58d93d267d52091819e42d35d096",
+      "commit_message": "chore: sync curated projects and day/night workspace SVGs",
+      "author_name": "Eshtiaq Ahmad",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-11-30T11:44:24Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Portfolio-main/commit/d15f4177df9f58d93d267d52091819e42d35d096",
       "branch_names": [
         "main"
       ],

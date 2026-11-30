@@ -3,7 +3,8 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 #
 # Triggers:
-#   • Scheduled: every 6 hours (adjustable below)
+#   • Scheduled: hourly at :41 UTC (adjustable below; was every 6h — too easy for
+#     GitHub to drop, which froze Repo Galaxy commit counts)
 #   • Manual:    workflow_dispatch with optional sort_by override
 #
 # Architecture:
@@ -22,10 +23,12 @@ name: Update Profile
 
 on:
   schedule:
-    # Run every 6 hours at an off-peak minute (:27 past 00, 06, 12, 18 UTC =
-    # 06:27 AM, 12:27 PM, 06:27 PM, 12:27 AM Asia/Dhaka) to avoid :00/:05 UTC
-    # midnight cron drops on GitHub Actions.
-    - cron: "27 0,6,12,18 * * *"
+    # Hourly at an off-peak minute (:41). GitHub frequently delays or drops the
+    # previous 6-hour cadence (same class of miss that required the hourly
+    # workspace-theme sync), which left Repo Galaxy commit counts stale for
+    # hours after pushes to owned public repos. :41 avoids colliding with the
+    # theme sync at :19 and with peak :00/:05 UTC cron congestion.
+    - cron: "41 * * * *"
 
   workflow_dispatch:
     inputs:

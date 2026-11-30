@@ -182,9 +182,19 @@ class VisualAuditFixesTests(unittest.TestCase):
             [(n.name, n.ring_index, n.commit_count) for n in model.galaxy.nodes],
         )
 
-        # Verify real commit_count tooltip ("31 commits") and matching inner ring placement for Wrechship
+        # Verify real commit_count tooltip tracks live commits.json (not a frozen literal)
+        # so Update Profile keeps working after new commits land on owned repos.
+        wrechship_commits = sum(
+            1
+            for c in (self.commits_data.get("commits") or [])
+            if isinstance(c, dict) and c.get("repository_name") == "Wrechship"
+        )
+        self.assertGreater(wrechship_commits, 0)
+        wrechship_label = (
+            f"{wrechship_commits} commit" if wrechship_commits == 1 else f"{wrechship_commits} commits"
+        )
         self.assertIn("Wrechship", compact_svg)
-        self.assertIn("31 commits", compact_svg)
+        self.assertIn(wrechship_label, compact_svg)
 
         def _extract_node_rings(root: ET.Element) -> dict[str, tuple[str, str]]:
             mapping: dict[str, tuple[str, str]] = {}

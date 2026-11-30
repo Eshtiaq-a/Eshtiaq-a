@@ -41,7 +41,7 @@
         transform: translateY(0px);
       }
       100% {
-        transform: translateY(-5319px);
+        transform: translateY(-6064px);
       }
     }
     @keyframes clockSpin {
@@ -173,7 +173,7 @@
       }
     }
     #credits-track {
-      animation: scrollCredits 265.95s linear infinite;
+      animation: scrollCredits 303.20s linear infinite;
       will-change: transform;
     }
     .clock-min-hand {
@@ -2044,14 +2044,73 @@
       <text x="552" y="5111" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="5122" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 135 commits]</text>
       <text x="552" y="5133" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  github-actions[bot]</text>
-      <line x1="484" y1="5160" x2="620" y2="5160" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="5178" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="5191" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 136 COMMITS  •  9 REPOS</text>
-      <text x="552" y="5213" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="5228" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="5248" x2="620" y2="5248" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5148" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="5159" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 136 commits]</text>
+      <text x="552" y="5170" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  github-actions[bot]</text>
+      <text x="552" y="5193" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">WRECHSHIP</text>
+      <text x="552" y="5206" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Remove Google AdSense and all ad</text>
+      <text x="552" y="5217" text-anchor="middle" font-size="7.8" fill="#e9ecf2">slots site-wide</text>
+      <text x="552" y="5228" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5243" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Extract curated INCIDENTS catalogue</text>
+      <text x="552" y="5254" text-anchor="middle" font-size="7.8" fill="#e9ecf2">into data/incidents.js</text>
+      <text x="552" y="5265" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5280" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden incident data quality in the</text>
+      <text x="552" y="5291" text-anchor="middle" font-size="7.8" fill="#e9ecf2">worker and death labels</text>
+      <text x="552" y="5302" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5317" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Slim the 3D space scene for faster</text>
+      <text x="552" y="5328" text-anchor="middle" font-size="7.8" fill="#e9ecf2">globe boot</text>
+      <text x="552" y="5339" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5354" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add automated incident ingest</text>
+      <text x="552" y="5365" text-anchor="middle" font-size="7.8" fill="#e9ecf2">pipeline and scrub bad coordinates</text>
+      <text x="552" y="5376" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5391" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add MIT license, attribution page,</text>
+      <text x="552" y="5402" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and consent-gated analytics hook</text>
+      <text x="552" y="5413" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5428" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Enable GA4 analytics with</text>
+      <text x="552" y="5439" text-anchor="middle" font-size="7.8" fill="#e9ecf2">measurement ID G-9R3LR5SSL3</text>
+      <text x="552" y="5450" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5465" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #1 from</text>
+      <text x="552" y="5476" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/p0-foundation-c907</text>
+      <text x="552" y="5487" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="5502" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Install GTM-MBNTN2HP so Google can</text>
+      <text x="552" y="5513" text-anchor="middle" font-size="7.8" fill="#e9ecf2">detect site tags</text>
+      <text x="552" y="5524" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5539" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #2 from</text>
+      <text x="552" y="5550" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/gtm-tag-c907</text>
+      <text x="552" y="5561" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="5576" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add robots.txt, sitemap, Open Graph</text>
+      <text x="552" y="5587" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and JSON-LD SEO tags</text>
+      <text x="552" y="5598" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5613" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add Google Search Console ownership</text>
+      <text x="552" y="5624" text-anchor="middle" font-size="7.8" fill="#e9ecf2">verification file</text>
+      <text x="552" y="5635" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5650" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Fix Search Console verification per</text>
+      <text x="552" y="5661" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Google HTML/GTM requirements</text>
+      <text x="552" y="5672" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5687" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add 200 indexable wreck SEO pages</text>
+      <text x="552" y="5698" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and expandable sitemap</text>
+      <text x="552" y="5709" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5724" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add site navigation links to the</text>
+      <text x="552" y="5735" text-anchor="middle" font-size="7.8" fill="#e9ecf2">main map homepage</text>
+      <text x="552" y="5746" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5761" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Replace Oswald/IBM Plex with a</text>
+      <text x="552" y="5772" text-anchor="middle" font-size="7.8" fill="#e9ecf2">sharper site-wide type stack</text>
+      <text x="552" y="5783" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5798" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden site security: XSS escaping,</text>
+      <text x="552" y="5809" text-anchor="middle" font-size="7.8" fill="#e9ecf2">consent-gated tags, safer CI</text>
+      <text x="552" y="5820" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5843" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5856" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="5867" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="5878" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq Ahmad</text>
+      <line x1="484" y1="5905" x2="620" y2="5905" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5923" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="5936" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 155 COMMITS  •  9 REPOS</text>
+      <text x="552" y="5958" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="5973" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="5993" x2="620" y2="5993" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
-        <g transform="translate(0, 5451)">
+        <g transform="translate(0, 6196)">
           <line x1="484" y1="26" x2="620" y2="26" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
       <text x="552" y="44" text-anchor="middle" font-size="7.0" fill="#f2cb62" letter-spacing="1.2">A PRODUCTION BY</text>
       <text x="552" y="59" text-anchor="middle" font-size="11.0" fill="#f3e8d4" font-weight="700" letter-spacing="1.5">ESHTIAQ AHMAD</text>
@@ -2445,12 +2504,71 @@
       <text x="552" y="5111" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="5122" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 135 commits]</text>
       <text x="552" y="5133" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  github-actions[bot]</text>
-      <line x1="484" y1="5160" x2="620" y2="5160" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="5178" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="5191" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 136 COMMITS  •  9 REPOS</text>
-      <text x="552" y="5213" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="5228" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="5248" x2="620" y2="5248" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5148" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="5159" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 136 commits]</text>
+      <text x="552" y="5170" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  github-actions[bot]</text>
+      <text x="552" y="5193" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">WRECHSHIP</text>
+      <text x="552" y="5206" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Remove Google AdSense and all ad</text>
+      <text x="552" y="5217" text-anchor="middle" font-size="7.8" fill="#e9ecf2">slots site-wide</text>
+      <text x="552" y="5228" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5243" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Extract curated INCIDENTS catalogue</text>
+      <text x="552" y="5254" text-anchor="middle" font-size="7.8" fill="#e9ecf2">into data/incidents.js</text>
+      <text x="552" y="5265" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5280" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden incident data quality in the</text>
+      <text x="552" y="5291" text-anchor="middle" font-size="7.8" fill="#e9ecf2">worker and death labels</text>
+      <text x="552" y="5302" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5317" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Slim the 3D space scene for faster</text>
+      <text x="552" y="5328" text-anchor="middle" font-size="7.8" fill="#e9ecf2">globe boot</text>
+      <text x="552" y="5339" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5354" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add automated incident ingest</text>
+      <text x="552" y="5365" text-anchor="middle" font-size="7.8" fill="#e9ecf2">pipeline and scrub bad coordinates</text>
+      <text x="552" y="5376" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5391" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add MIT license, attribution page,</text>
+      <text x="552" y="5402" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and consent-gated analytics hook</text>
+      <text x="552" y="5413" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5428" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Enable GA4 analytics with</text>
+      <text x="552" y="5439" text-anchor="middle" font-size="7.8" fill="#e9ecf2">measurement ID G-9R3LR5SSL3</text>
+      <text x="552" y="5450" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5465" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #1 from</text>
+      <text x="552" y="5476" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/p0-foundation-c907</text>
+      <text x="552" y="5487" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="5502" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Install GTM-MBNTN2HP so Google can</text>
+      <text x="552" y="5513" text-anchor="middle" font-size="7.8" fill="#e9ecf2">detect site tags</text>
+      <text x="552" y="5524" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5539" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge pull request #2 from</text>
+      <text x="552" y="5550" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Eshtiaq-a/cursor/gtm-tag-c907</text>
+      <text x="552" y="5561" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  cursor[bot]  •  MERGE</text>
+      <text x="552" y="5576" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add robots.txt, sitemap, Open Graph</text>
+      <text x="552" y="5587" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and JSON-LD SEO tags</text>
+      <text x="552" y="5598" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5613" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add Google Search Console ownership</text>
+      <text x="552" y="5624" text-anchor="middle" font-size="7.8" fill="#e9ecf2">verification file</text>
+      <text x="552" y="5635" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5650" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Fix Search Console verification per</text>
+      <text x="552" y="5661" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Google HTML/GTM requirements</text>
+      <text x="552" y="5672" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5687" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add 200 indexable wreck SEO pages</text>
+      <text x="552" y="5698" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and expandable sitemap</text>
+      <text x="552" y="5709" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5724" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add site navigation links to the</text>
+      <text x="552" y="5735" text-anchor="middle" font-size="7.8" fill="#e9ecf2">main map homepage</text>
+      <text x="552" y="5746" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5761" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Replace Oswald/IBM Plex with a</text>
+      <text x="552" y="5772" text-anchor="middle" font-size="7.8" fill="#e9ecf2">sharper site-wide type stack</text>
+      <text x="552" y="5783" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5798" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden site security: XSS escaping,</text>
+      <text x="552" y="5809" text-anchor="middle" font-size="7.8" fill="#e9ecf2">consent-gated tags, safer CI</text>
+      <text x="552" y="5820" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
+      <text x="552" y="5843" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5856" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="5867" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="5878" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq Ahmad</text>
+      <line x1="484" y1="5905" x2="620" y2="5905" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="5923" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="5936" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 155 COMMITS  •  9 REPOS</text>
+      <text x="552" y="5958" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="5973" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="5993" x2="620" y2="5993" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
       </g>
       <rect x="429" y="132" width="246" height="14" fill="url(#screen-top-fade)" />
