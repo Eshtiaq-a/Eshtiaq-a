@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <sub><b>External Monitor Credits Feed:</b> 135 unique commits across 39 accessible public branches in 9 repositories</sub>
+  <sub><b>External Monitor Credits Feed:</b> 136 unique commits across 39 accessible public branches in 9 repositories</sub>
 </p>
 
 <p align="center">
