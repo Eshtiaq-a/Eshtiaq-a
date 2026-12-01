@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T03:06:11Z",
+  "generated_at": "2026-12-01T21:55:48Z",
   "username": "Eshtiaq-a",
   "scope": "all_accessible_public_branches",
   "is_sample_data": false,
-  "total_unique_commits": 157,
+  "total_unique_commits": 175,
   "repositories_processed": 9,
   "repositories_skipped": 0,
-  "branches_processed": 43,
+  "branches_processed": 21,
   "branches_skipped": 0,
   "complete_coverage": true,
   "collection_warnings": [],
@@ -314,9 +314,11 @@
       "committed_at": "2026-07-24T10:23:04Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cd777315a082a06f3d08259c9d5a89bf6bb3b036",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -332,9 +334,11 @@
       "committed_at": "2026-07-24T10:29:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ac92b46147823f50768b127c0a2c0f2725906ed1",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -350,9 +354,11 @@
       "committed_at": "2026-07-24T10:30:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b249469dd6d61f0f14d7feaeb467e4c44d29833d",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -368,9 +374,11 @@
       "committed_at": "2026-07-24T11:06:38Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a6e2685f4e2aa8a700a08cb4f196e2eeddbdc3e2",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -386,9 +394,11 @@
       "committed_at": "2026-07-24T23:26:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2aad43b9d3faf4e37155f6854fce58fddeb8150e",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -404,9 +414,11 @@
       "committed_at": "2026-07-24T23:29:23Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/52f0b8f888d4fdf9a1b936ba8f687e6584716bcf",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -422,9 +434,11 @@
       "committed_at": "2026-07-26T08:09:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2c733fca441dfb235248e6212984f3e87bb0876f",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -440,9 +454,11 @@
       "committed_at": "2026-07-26T08:49:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/56472b154c2f088225d342e43011be525d3e7af1",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -458,9 +474,11 @@
       "committed_at": "2026-07-26T09:20:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f9391d5f97eb3b144c822e2c21b4a8fade555273",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -476,9 +494,11 @@
       "committed_at": "2026-07-26T09:51:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/20889dde87817ed4d32e86aa91daff7f6fa4bffc",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -494,9 +514,11 @@
       "committed_at": "2026-07-26T10:43:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ad825d863976ec1e07d500e8e313ba6f608a13e1",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -512,9 +534,11 @@
       "committed_at": "2026-07-26T10:53:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ece0df6af3d7cffc0b762421f60f309672d16522",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -530,9 +554,11 @@
       "committed_at": "2026-07-26T10:57:06Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9a5abf8bec0b78ea19614132d847617508df415c",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -548,9 +574,11 @@
       "committed_at": "2026-07-26T11:09:24Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7b533cf5d4153ff9db35ac419c060cb35dcd21ef",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -566,9 +594,11 @@
       "committed_at": "2026-07-26T11:10:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bcd3deb247b9f5ac85149d381b6c62beb2aeaad5",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -584,9 +614,11 @@
       "committed_at": "2026-07-26T11:12:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/e60757982cbc421cb59515ba9539db9e1f60ddf9",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -602,9 +634,11 @@
       "committed_at": "2026-07-26T11:15:15Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9652aeef5d186ef62134d7a61d86b8c36e022ea0",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -620,9 +654,11 @@
       "committed_at": "2026-07-26T11:17:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1ccb939719493f37fa882cbac5c68679473109d3",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -638,9 +674,11 @@
       "committed_at": "2026-07-26T11:19:21Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cfb48bb58b2afa61fb3bdb620312b17f535b0443",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -656,9 +694,11 @@
       "committed_at": "2026-07-26T11:21:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/4d00dc391a0b152569508a682b1f997a44912812",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -674,9 +714,11 @@
       "committed_at": "2026-07-26T11:23:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ad6e75b7927973710df307e269f2463a5a4291f",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -692,9 +734,11 @@
       "committed_at": "2026-07-26T11:26:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a9f6332405f3307b2a0bcb18bf0fc60435463ec6",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -710,9 +754,11 @@
       "committed_at": "2026-07-26T12:06:41Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c226dc75dad694c8a3e41f1495430cbc53ec6b0c",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -728,9 +774,11 @@
       "committed_at": "2026-07-26T12:24:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ab5f6b6efbeeeafd97fd806a1af4bef6aef5dd2",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -746,9 +794,11 @@
       "committed_at": "2026-07-26T12:31:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/862b169c4cb58a97426cd9185e4d408fdb39f8fd",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -764,9 +814,11 @@
       "committed_at": "2026-07-26T13:27:55Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0fa4afd879d383fcd5088169af13547433e57fa1",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -782,9 +834,11 @@
       "committed_at": "2026-07-26T13:30:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/8bc6ceb2c591309d74e872be5859806ded39f927",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -800,9 +854,11 @@
       "committed_at": "2026-07-26T13:35:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1404aa1a81cc56d561a82ecd2cb93b4bb74ab9c8",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -818,9 +874,11 @@
       "committed_at": "2026-07-26T13:37:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/df13013de0b2f8049e1fde0a8cdd062f6303217a",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -836,9 +894,11 @@
       "committed_at": "2026-07-27T15:16:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7842b1abec00caad6313a673756c270e728a5f00",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -854,9 +914,11 @@
       "committed_at": "2026-07-27T20:38:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/294de6cefe43431d4397487f888f4e401b66bc00",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -907,20 +969,6 @@
     {
       "repository_id": 1464469266,
       "repository_name": "Clear-Cut-",
-      "commit_sha": "cbd72c2db60fe6be9f01d2feb9d023b5eab00e57",
-      "commit_message": "Initial commit",
-      "author_name": "Eshtiaq Ahmad",
-      "author_login": "Eshtiaq-a",
-      "committed_at": "2026-11-19T17:38:55Z",
-      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/cbd72c2db60fe6be9f01d2feb9d023b5eab00e57",
-      "branch_names": [
-        "sub/test-branch"
-      ],
-      "is_merge": false
-    },
-    {
-      "repository_id": 1464469266,
-      "repository_name": "Clear-Cut-",
       "commit_sha": "4e84e75bfcffd267d3bf68b874a347691943c91a",
       "commit_message": "Initial commit from Create Next App",
       "author_name": "Eshtiaq_Ah",
@@ -928,29 +976,6 @@
       "committed_at": "2026-11-19T19:09:12Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/4e84e75bfcffd267d3bf68b874a347691943c91a",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -982,29 +1007,6 @@
       "committed_at": "2026-11-19T20:59:20Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e8f90d713bbb9eab3731aa5d589dfc826dfd134f",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1019,29 +1021,6 @@
       "committed_at": "2026-11-19T22:15:31Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/6f847136cda6d1905c53f86a9a9d9d07e9c63215",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1056,29 +1035,6 @@
       "committed_at": "2026-11-19T22:40:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e53578e21dd2216050346076f61b95c4e288f6bb",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1093,29 +1049,6 @@
       "committed_at": "2026-11-20T06:49:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/3374673ee468ea365661a53dd858d4b49ca3ce6e",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1130,29 +1063,6 @@
       "committed_at": "2026-11-20T07:29:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/f4048a93a91c635c56652e6d6125421ea074539d",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1167,29 +1077,6 @@
       "committed_at": "2026-11-20T07:33:03Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/5858b6ec55f2c0affe4ac4cc7dcc2e28f30725ad",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1204,29 +1091,6 @@
       "committed_at": "2026-11-20T08:14:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/badc99a229a03a6d98f50d918670ca59da077866",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1241,29 +1105,6 @@
       "committed_at": "2026-11-20T08:31:02Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/732865da334bdd423a1458eadde79f90290e3f8e",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1278,29 +1119,6 @@
       "committed_at": "2026-11-20T08:45:47Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/bf183353dcadb07d88b531e48ba82ceab0ce35e0",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1315,29 +1133,6 @@
       "committed_at": "2026-11-20T08:55:40Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b21eafbdb6f89e0b0e7d9a7ddde6eea8b114f4f1",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1352,29 +1147,6 @@
       "committed_at": "2026-11-20T09:06:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/feef1663146a898d050d27510f0cbedd147b4e95",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1389,29 +1161,6 @@
       "committed_at": "2026-11-20T15:03:36Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e050b20bf0065dcaeb6b2c19ed08a2af4a64f560",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1701,35 +1450,6 @@
     {
       "repository_id": 1464469266,
       "repository_name": "Clear-Cut-",
-      "commit_sha": "804fc00d8eb6c0e07e861a7f3a7fe7373a73c842",
-      "commit_message": "Add live expiry countdown on product cards and detail\n\nShow urgency-aware countdown labels when a product is within seven days of expiry, with pulsing critical/urgent tones and a static best-before date for longer horizons.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
-      "author_name": "Cursor Agent",
-      "author_login": "cursoragent",
-      "committed_at": "2026-11-28T06:51:43Z",
-      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/804fc00d8eb6c0e07e861a7f3a7fe7373a73c842",
-      "branch_names": [
-        "cursor/demo-ready-gaps-3fd3",
-        "cursor/demo-seed-fallback-3fd3"
-      ],
-      "is_merge": false
-    },
-    {
-      "repository_id": 1464469266,
-      "repository_name": "Clear-Cut-",
-      "commit_sha": "fad8f205667e6ee7488a1f67ccb58e1938d6c9d1",
-      "commit_message": "Restore demo seed catalog when Supabase is empty\n\nProduct list and detail APIs fall back to the 22 seed products so judges always see a working marketplace, with near-expiry dates refreshed relative to today for the countdown demo.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
-      "author_name": "Cursor Agent",
-      "author_login": "cursoragent",
-      "committed_at": "2026-11-28T06:59:28Z",
-      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/fad8f205667e6ee7488a1f67ccb58e1938d6c9d1",
-      "branch_names": [
-        "cursor/demo-seed-fallback-3fd3"
-      ],
-      "is_merge": false
-    },
-    {
-      "repository_id": 1464469266,
-      "repository_name": "Clear-Cut-",
       "commit_sha": "16d740e697467b328ee450b3d557dad6202b77d6",
       "commit_message": "Add live expiry countdown on product cards and detail\n\nShow urgency-aware countdown labels when a product is within seven days of expiry, with pulsing critical/urgent tones and a static best-before date for longer horizons.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
       "author_name": "Eshtiaq_Ah",
@@ -1737,27 +1457,6 @@
       "committed_at": "2026-11-28T07:02:51Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/16d740e697467b328ee450b3d557dad6202b77d6",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1772,27 +1471,6 @@
       "committed_at": "2026-11-28T07:02:51Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/7b469cc763331e56858c5c663a1767f4040b1e4c",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1807,27 +1485,6 @@
       "committed_at": "2026-11-28T07:03:33Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/20c5c1dfb6e3687e952fca2daa06cde92de5b6b0",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-risk-alerts-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1842,26 +1499,6 @@
       "committed_at": "2026-11-28T07:07:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/bfe7759656656a32864ba22dfc35239d46aa6c68",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/critical-gaps-3to6-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1876,25 +1513,6 @@
       "committed_at": "2026-11-28T07:11:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ce5b07c4ac0b46891c4998d13a983b215ea86e6e",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/fix-seller-add-ui-scale-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1909,24 +1527,6 @@
       "committed_at": "2026-11-28T07:12:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/85f9fa92a0b2dddfa85e7d2dc26694ae6bd310a6",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-add-ts-fix-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1941,23 +1541,6 @@
       "committed_at": "2026-11-28T07:17:29Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ab321924fb8feccfcd073890a80e235120512d56",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/seller-stock-unit-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1972,22 +1555,6 @@
       "committed_at": "2026-11-28T07:27:08Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/87ab12512a994f01cf2b13138530ede52b0521a9",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-price-guide-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2002,21 +1569,6 @@
       "committed_at": "2026-11-28T07:27:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/d47f62d8b797ee9ebd610683f1bc14fc384ec475",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-create-ts-fix-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2031,20 +1583,6 @@
       "committed_at": "2026-11-28T07:27:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/eacb4f6a1fabdeabdaf99406ae521d2600df1682",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/seller-insert-select-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2059,19 +1597,6 @@
       "committed_at": "2026-11-28T07:30:57Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/acd002f0f594068a9fea6f36c6e3dd554a104373",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/top-tier-readme-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2086,18 +1611,6 @@
       "committed_at": "2026-11-28T07:42:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/71cb14c8b771ed7687f7d6c4c5210c76be540b8d",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/fix-seller-add-product-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2112,17 +1625,6 @@
       "committed_at": "2026-11-28T07:52:39Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b579be38f3134abe142df98f70a47f7cfb50d169",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/scale-up-ui-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2137,16 +1639,6 @@
       "committed_at": "2026-11-28T08:12:35Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/d24cfbb7f4edc4bc91a36959629eb5de93441dab",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/hackathon-ai-integration-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2161,15 +1653,6 @@
       "committed_at": "2026-11-28T08:29:26Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/549c18bc960b9de24e7fe63e7ea0747d7393acc7",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/remove-duplicate-price-suggest-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2184,14 +1667,6 @@
       "committed_at": "2026-11-28T08:47:12Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/9fa22cfaa6d711f06e730cbcde260e8e01972d1e",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-gemini-status-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2206,13 +1681,6 @@
       "committed_at": "2026-11-28T08:47:23Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/6c89c47d066c48ad4e0b3e0a131afe24514e8d04",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/fix-listing-test-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2227,12 +1695,6 @@
       "committed_at": "2026-11-28T08:55:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/436644a060d7d6a59733b9e1bf57df37fe8b19cb",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/fix-gemini-runtime-env-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2247,11 +1709,6 @@
       "committed_at": "2026-11-28T08:56:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/af31523a1ca44df37f426e56dc8f6fddfa14be88",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
-        "cursor/update-gemini-model-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2266,10 +1723,6 @@
       "committed_at": "2026-11-28T09:02:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/31eaa794666ab6cf70f4d4256d004b80e9e08e43",
       "branch_names": [
-        "cursor/clean-readme-3fd3",
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2284,9 +1737,6 @@
       "committed_at": "2026-11-28T09:03:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/924b14cce8865cb186d019d91c15d3c4d4d4e8b2",
       "branch_names": [
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
-        "cursor/speed-up-listing-ai-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2315,8 +1765,6 @@
       "committed_at": "2026-11-28T09:06:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/31096f857dc55a50d476244365e0eec7295386b4",
       "branch_names": [
-        "cursor/gemini-3-8-flash-3fd3",
-        "cursor/gemini-timeout-fix-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2331,7 +1779,6 @@
       "committed_at": "2026-11-28T09:40:27Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/8443f0da423ea2fbda92031380dbc43da50e5005",
       "branch_names": [
-        "cursor/gemini-timeout-fix-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2698,9 +2145,11 @@
       "committed_at": "2026-11-30T10:15:15Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/84d7873856374a5e9b6fb96c1bcbecc984224e33",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2716,9 +2165,11 @@
       "committed_at": "2026-11-30T10:16:53Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c79d373619853354a0cf5d2fa7534e0af8040b70",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2734,9 +2185,11 @@
       "committed_at": "2026-11-30T10:17:38Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/307a5f39e50471c9dde0be835279099494ec1bfd",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2752,9 +2205,11 @@
       "committed_at": "2026-11-30T10:18:14Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/38a0a70ff1d6d90a1cd0d0ab43a541055a76d77c",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2770,9 +2225,11 @@
       "committed_at": "2026-11-30T10:22:02Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/06ff1655d4f121fa50a66cbc06f2d1cef76e833e",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2788,9 +2245,11 @@
       "committed_at": "2026-11-30T10:23:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/88831ad5c78fa3afb02e35d9a0d71ed3321e0b08",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2806,9 +2265,11 @@
       "committed_at": "2026-11-30T10:30:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9b12f85345c395c1bdc2767dca7c2a53ea0990fc",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/p0-foundation-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2824,8 +2285,10 @@
       "committed_at": "2026-11-30T10:33:17Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a76fe19d9c010a75aa96977e3608c91b6e91b9ab",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2841,8 +2304,10 @@
       "committed_at": "2026-11-30T10:37:21Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bab6162e9636d2fe6f55c77b40e23d3be5724998",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2858,7 +2323,9 @@
       "committed_at": "2026-11-30T10:37:34Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a35a4a61776abc0d25570dc49e8f149a2e0c3833",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2874,7 +2341,9 @@
       "committed_at": "2026-11-30T10:45:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/de9d51e215a3c4f757f7e894eae9971a4c4c94f2",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2890,7 +2359,9 @@
       "committed_at": "2026-11-30T10:49:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3b968175da7a2d2dcd840a62bda12cc5434a40c6",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2906,7 +2377,9 @@
       "committed_at": "2026-11-30T10:53:49Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f20e314fced713f694af34f3c12af4b4f26ad1c4",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2922,7 +2395,9 @@
       "committed_at": "2026-11-30T10:56:36Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/aaa9e2612a6c5c70a0d3fdbf89cd14cb7a5fe942",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2938,7 +2413,9 @@
       "committed_at": "2026-11-30T11:03:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9df24bb1fd5f85ac54e34a6ff974d35eae5444e6",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2954,7 +2431,9 @@
       "committed_at": "2026-11-30T11:04:32Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9cf70d9c9edc841571a83142b7c0a5dec0a87279",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -2970,6 +2449,8 @@
       "committed_at": "2026-11-30T11:31:20Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3e6db66d507a6da2800211cadb300dba90745f2c",
       "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
+        "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "main"
       ],
@@ -3012,6 +2493,303 @@
       "author_login": "github-actions[bot]",
       "committed_at": "2026-11-30T15:39:33Z",
       "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/cf64838ebbe3aa2ae56486f99bd05e1cf355029b",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "29af05a0f52ef3023557d1ee3d99236e074d64f1",
+      "commit_message": "chore: auto-update profile [9 repos, 157 commits]\n\nGenerated by GitHub Actions on 2026-12-01T03:06:13Z\nWorkflow: Update Profile / Run #10\nTrigger: schedule",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-01T03:06:13Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/29af05a0f52ef3023557d1ee3d99236e074d64f1",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "f3a17d03d850316cba892158c827c175280136f4",
+      "commit_message": "Rewrite README with structure, live screenshots, and essentials\n\nReplace the outdated marketing README with a concise project overview,\nscreenshots of the map/wrecks/detail pages, stack, local run, layout,\nand ingest commands.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:26:37Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f3a17d03d850316cba892158c827c175280136f4",
+      "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
+        "cursor/readme-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "a9d47e5ab4ab2b0865cd2e9087caead07a35e6d0",
+      "commit_message": "Add automatic pipeline for newly documented shipwrecks\n\nDiscover wrecks from Wikipedia yearly lists and Wikidata, geocode places,\nmerge into the catalogue, and open a daily review PR so future incidents\ncan appear on the map without hand-editing.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:46:02Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a9d47e5ab4ab2b0865cd2e9087caead07a35e6d0",
+      "branch_names": [
+        "cursor/auto-wreck-pipeline-c907",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "0713fc90761972598e1461d9c35c03f73a98049f",
+      "commit_message": "Detect near-identical shipwreck coordinate stacks on load\n\nAnnotate each wreck with stack key/size/index so overlapping\nmarkers can later be fanned out, scaled, and selected individually.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:57:12Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0713fc90761972598e1461d9c35c03f73a98049f",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "2dbb2268886d2f7e6366063b1bc0e5ac085c4cba",
+      "commit_message": "Fan out stacked wreck markers into a spiral on the globe\n\nOffset only the display pin for near-identical coordinates so each\nshipwreck is visible, while keeping true lat/lon for the detail panel.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:57:22Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2dbb2268886d2f7e6366063b1bc0e5ac085c4cba",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "063e7007b5ff4bff23f35178e966022792e0f8da",
+      "commit_message": "Scale wreck icons by zoom level and local stack density\n\nShrink markers when zoomed out or in dense stacks so overlapping\nicons stop painting solid blobs; enlarge them as the camera nears.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:57:31Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/063e7007b5ff4bff23f35178e966022792e0f8da",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "61d58944f52d8ac700d46c588ceef168c27ec9ad",
+      "commit_message": "Add multi-wreck picker for overlapping map clicks\n\nWhen several shipwrecks sit under the cursor or share a stack, open\na selectable list so every buried wreck remains reachable.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:57:58Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/61d58944f52d8ac700d46c588ceef168c27ec9ad",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "b15c9403b0e9520fd29a7c4dd297dc0d62a97872",
+      "commit_message": "Recompute stack fan-out whenever map filters change\n\nRebuild stack membership from the currently visible wrecks so\noffsets, icon density, and the multi-wreck picker stay accurate.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T04:58:10Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b15c9403b0e9520fd29a7c4dd297dc0d62a97872",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "2ce010b5f2eb0d5bf2072778fe85b058c18031bc",
+      "commit_message": "Widen stack fan-out so overlapping wreck icons separate\n\nIncrease spiral radius for denser stacks after testing showed mid-zoom\npins still visually piled on top of each other.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T05:10:46Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2ce010b5f2eb0d5bf2072778fe85b058c18031bc",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "d97240010b7ec81d3d474a111d5e5f80fa448c84",
+      "commit_message": "Keep the multi-wreck picker fully on screen\n\nReposition the list above the click when needed and raise its max\nheight so longer stacks stay readable without clipping off-screen.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T05:13:59Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/d97240010b7ec81d3d474a111d5e5f80fa448c84",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "b67985c12a9f5d94f225816b10f0a117a3e23efe",
+      "commit_message": "Add seller sales analytics with revenue graph\n\nGive sellers a single dashboard panel for revenue, orders, units, top products, and category mix across 7/30/90 day ranges, backed by a Supabase analytics RPC and RLS.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T11:36:16Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b67985c12a9f5d94f225816b10f0a117a3e23efe",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "2a581cfec420a436265e20f4e9ae2cc9ca9126ea",
+      "commit_message": "Add per-product analytics opened from seller product names\n\nTrack product visits and cart adds, then let sellers tap a product name to see unique visitors, cart adds, units sold, and revenue for that listing.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T11:41:05Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/2a581cfec420a436265e20f4e9ae2cc9ca9126ea",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "81f4e6e6b3ea7f7dec1414ae7055b63993a4881b",
+      "commit_message": "Add verified FAO CO₂ impact on product listings and receipts\n\nCite 1 kg food waste avoided ≈ 2.5 kg CO₂e so product pages, cards, impact dashboard, and order receipts show scientifically defensible climate numbers.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T11:45:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/81f4e6e6b3ea7f7dec1414ae7055b63993a4881b",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "ccdd78eaaa9f76fb4a73ec3ea80af53e2873e518",
+      "commit_message": "Add secure admin dashboard and seller approval workflow\n\nIntroduce admin roles, seller applications, backend authorization, soft product delete, and audit logging so customers must apply and wait for admin approval before accessing the seller dashboard.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T12:00:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ccdd78eaaa9f76fb4a73ec3ea80af53e2873e518",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "0c63db87058b99c3f1a7f7be2cdf6ea9cc7e3695",
+      "commit_message": "Show clear success notification after seller application submit\n\nKeep a lasting success banner and toast so applicants see confirmation immediately when their application is accepted for review.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T12:16:26Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/0c63db87058b99c3f1a7f7be2cdf6ea9cc7e3695",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "1f3275c89d2356397558b657250178255a5efaef",
+      "commit_message": "Fix admin users list blocked by owner-only profile RLS\n\nAdmins could only see their own profile. Add an admin read policy, backfill missing profile rows, and use the service-role client for admin user/overview queries.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T12:29:18Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/1f3275c89d2356397558b657250178255a5efaef",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "11de0ae8ab4812c673e147ed2abb22537b082316",
+      "commit_message": "Expand admin dashboard into full marketplace control panel\n\nAdd real metrics with date filters, user suspend/ban/flag/notes,\nsuper-admin-only role promotion, order status updates, and account\nstatus enforcement on checkout and seller APIs.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T12:37:34Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/11de0ae8ab4812c673e147ed2abb22537b082316",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "adf0c447726ca810bf892e8c99b79ec387fae4b4",
+      "commit_message": "Show Super Admin label, add-admin panel, and overview charts\n\nSuper Admins can add admins by email from /admin/admins, the shell\nand menus label Super Admin distinctly, and overview adds trend,\nstatus, and bar charts alongside the metrics.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T15:08:27Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/adf0c447726ca810bf892e8c99b79ec387fae4b4",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "be70619dd702cf6ba1f3296c89f7b93309daa7d3",
+      "commit_message": "Add product moderation, permissions map, and settings page\n\nComplete remaining admin controls: archive/restore products, phone\nsearch, user activity, scalable permission helpers, and settings UI.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T15:09:56Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/be70619dd702cf6ba1f3296c89f7b93309daa7d3",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "3f47dcd1d170767a490e9722c9c496f5943efb0e",
+      "commit_message": "Merge branch 'cursor/expand-admin-marketplace-control-3fd3'\n\nBring the expanded marketplace admin control panel into main.\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Cursor Agent",
+      "author_login": "cursoragent",
+      "committed_at": "2026-12-01T15:09:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/3f47dcd1d170767a490e9722c9c496f5943efb0e",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1464649376,
+      "repository_name": "Portfolio-main",
+      "commit_sha": "544cc5e1085a3ece5aa7faf3f53105dbdb57c5c8",
+      "commit_message": "chore: sync curated projects and day/night workspace SVGs",
+      "author_name": "Eshtiaq Ahmad",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T19:27:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Portfolio-main/commit/544cc5e1085a3ece5aa7faf3f53105dbdb57c5c8",
       "branch_names": [
         "main"
       ],

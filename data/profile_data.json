@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T03:06:12Z",
+  "generated_at": "2026-12-01T21:55:48Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
   "directly_sourced_profile": {
@@ -27,41 +27,41 @@
     "non_fork_repositories": 9,
     "empty_repositories": 0,
     "archived_repositories": 0,
-    "unique_public_commits_collected": 157,
-    "public_commit_active_days": 16,
+    "unique_public_commits_collected": 175,
+    "public_commit_active_days": 17,
     "repositories_processed_for_commits": 9,
-    "branches_processed_for_commits": 43,
-    "total_language_bytes": 3301617,
+    "branches_processed_for_commits": 21,
+    "total_language_bytes": 3563479,
     "languages": [
       {
         "language": "HTML",
-        "bytes": 1790887,
-        "percentage": 54.24
+        "bytes": 1803544,
+        "percentage": 50.61
       },
       {
         "language": "TypeScript",
-        "bytes": 711815,
-        "percentage": 21.56
+        "bytes": 886707,
+        "percentage": 24.88
       },
       {
         "language": "Python",
-        "bytes": 517005,
-        "percentage": 15.66
+        "bytes": 535179,
+        "percentage": 15.02
       },
       {
         "language": "CSS",
-        "bytes": 141650,
-        "percentage": 4.29
+        "bytes": 160961,
+        "percentage": 4.52
+      },
+      {
+        "language": "PLpgSQL",
+        "bytes": 90976,
+        "percentage": 2.55
       },
       {
         "language": "JavaScript",
         "bytes": 82939,
-        "percentage": 2.51
-      },
-      {
-        "language": "PLpgSQL",
-        "bytes": 54148,
-        "percentage": 1.64
+        "percentage": 2.33
       },
       {
         "language": "Shell",
@@ -83,10 +83,10 @@
   "contribution_stats": {
     "available": true,
     "source": "github_graphql_contributions_collection",
-    "total_contributions": 162,
-    "active_days": 20,
-    "current_streak_days": 5,
-    "best_streak_days": 5
+    "total_contributions": 183,
+    "active_days": 21,
+    "current_streak_days": 6,
+    "best_streak_days": 6
   },
   "collection_warnings": []
 }
