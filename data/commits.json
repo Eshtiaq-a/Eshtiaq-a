@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T21:55:48Z",
+  "generated_at": "2026-12-02T17:49:09Z",
   "username": "Eshtiaq-a",
   "scope": "all_accessible_public_branches",
   "is_sample_data": false,
-  "total_unique_commits": 175,
+  "total_unique_commits": 187,
   "repositories_processed": 9,
   "repositories_skipped": 0,
-  "branches_processed": 21,
+  "branches_processed": 23,
   "branches_skipped": 0,
   "complete_coverage": true,
   "collection_warnings": [],
@@ -314,6 +314,7 @@
       "committed_at": "2026-07-24T10:23:04Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cd777315a082a06f3d08259c9d5a89bf6bb3b036",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -334,6 +335,7 @@
       "committed_at": "2026-07-24T10:29:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ac92b46147823f50768b127c0a2c0f2725906ed1",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -354,6 +356,7 @@
       "committed_at": "2026-07-24T10:30:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b249469dd6d61f0f14d7feaeb467e4c44d29833d",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -374,6 +377,7 @@
       "committed_at": "2026-07-24T11:06:38Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a6e2685f4e2aa8a700a08cb4f196e2eeddbdc3e2",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -394,6 +398,7 @@
       "committed_at": "2026-07-24T23:26:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2aad43b9d3faf4e37155f6854fce58fddeb8150e",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -414,6 +419,7 @@
       "committed_at": "2026-07-24T23:29:23Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/52f0b8f888d4fdf9a1b936ba8f687e6584716bcf",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -434,6 +440,7 @@
       "committed_at": "2026-07-26T08:09:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2c733fca441dfb235248e6212984f3e87bb0876f",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -454,6 +461,7 @@
       "committed_at": "2026-07-26T08:49:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/56472b154c2f088225d342e43011be525d3e7af1",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -474,6 +482,7 @@
       "committed_at": "2026-07-26T09:20:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f9391d5f97eb3b144c822e2c21b4a8fade555273",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -494,6 +503,7 @@
       "committed_at": "2026-07-26T09:51:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/20889dde87817ed4d32e86aa91daff7f6fa4bffc",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -514,6 +524,7 @@
       "committed_at": "2026-07-26T10:43:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ad825d863976ec1e07d500e8e313ba6f608a13e1",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -534,6 +545,7 @@
       "committed_at": "2026-07-26T10:53:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ece0df6af3d7cffc0b762421f60f309672d16522",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -554,6 +566,7 @@
       "committed_at": "2026-07-26T10:57:06Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9a5abf8bec0b78ea19614132d847617508df415c",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -574,6 +587,7 @@
       "committed_at": "2026-07-26T11:09:24Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7b533cf5d4153ff9db35ac419c060cb35dcd21ef",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -594,6 +608,7 @@
       "committed_at": "2026-07-26T11:10:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bcd3deb247b9f5ac85149d381b6c62beb2aeaad5",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -614,6 +629,7 @@
       "committed_at": "2026-07-26T11:12:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/e60757982cbc421cb59515ba9539db9e1f60ddf9",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -634,6 +650,7 @@
       "committed_at": "2026-07-26T11:15:15Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9652aeef5d186ef62134d7a61d86b8c36e022ea0",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -654,6 +671,7 @@
       "committed_at": "2026-07-26T11:17:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1ccb939719493f37fa882cbac5c68679473109d3",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -674,6 +692,7 @@
       "committed_at": "2026-07-26T11:19:21Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/cfb48bb58b2afa61fb3bdb620312b17f535b0443",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -694,6 +713,7 @@
       "committed_at": "2026-07-26T11:21:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/4d00dc391a0b152569508a682b1f997a44912812",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -714,6 +734,7 @@
       "committed_at": "2026-07-26T11:23:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ad6e75b7927973710df307e269f2463a5a4291f",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -734,6 +755,7 @@
       "committed_at": "2026-07-26T11:26:28Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a9f6332405f3307b2a0bcb18bf0fc60435463ec6",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -754,6 +776,7 @@
       "committed_at": "2026-07-26T12:06:41Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c226dc75dad694c8a3e41f1495430cbc53ec6b0c",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -774,6 +797,7 @@
       "committed_at": "2026-07-26T12:24:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0ab5f6b6efbeeeafd97fd806a1af4bef6aef5dd2",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -794,6 +818,7 @@
       "committed_at": "2026-07-26T12:31:54Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/862b169c4cb58a97426cd9185e4d408fdb39f8fd",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -814,6 +839,7 @@
       "committed_at": "2026-07-26T13:27:55Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0fa4afd879d383fcd5088169af13547433e57fa1",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -834,6 +860,7 @@
       "committed_at": "2026-07-26T13:30:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/8bc6ceb2c591309d74e872be5859806ded39f927",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -854,6 +881,7 @@
       "committed_at": "2026-07-26T13:35:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1404aa1a81cc56d561a82ecd2cb93b4bb74ab9c8",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -874,6 +902,7 @@
       "committed_at": "2026-07-26T13:37:52Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/df13013de0b2f8049e1fde0a8cdd062f6303217a",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -894,6 +923,7 @@
       "committed_at": "2026-07-27T15:16:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/7842b1abec00caad6313a673756c270e728a5f00",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -914,6 +944,7 @@
       "committed_at": "2026-07-27T20:38:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/294de6cefe43431d4397487f888f4e401b66bc00",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -976,6 +1007,7 @@
       "committed_at": "2026-11-19T19:09:12Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/4e84e75bfcffd267d3bf68b874a347691943c91a",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1007,6 +1039,7 @@
       "committed_at": "2026-11-19T20:59:20Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e8f90d713bbb9eab3731aa5d589dfc826dfd134f",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1021,6 +1054,7 @@
       "committed_at": "2026-11-19T22:15:31Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/6f847136cda6d1905c53f86a9a9d9d07e9c63215",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1035,6 +1069,7 @@
       "committed_at": "2026-11-19T22:40:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e53578e21dd2216050346076f61b95c4e288f6bb",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1049,6 +1084,7 @@
       "committed_at": "2026-11-20T06:49:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/3374673ee468ea365661a53dd858d4b49ca3ce6e",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1063,6 +1099,7 @@
       "committed_at": "2026-11-20T07:29:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/f4048a93a91c635c56652e6d6125421ea074539d",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1077,6 +1114,7 @@
       "committed_at": "2026-11-20T07:33:03Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/5858b6ec55f2c0affe4ac4cc7dcc2e28f30725ad",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1091,6 +1129,7 @@
       "committed_at": "2026-11-20T08:14:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/badc99a229a03a6d98f50d918670ca59da077866",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1105,6 +1144,7 @@
       "committed_at": "2026-11-20T08:31:02Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/732865da334bdd423a1458eadde79f90290e3f8e",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1119,6 +1159,7 @@
       "committed_at": "2026-11-20T08:45:47Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/bf183353dcadb07d88b531e48ba82ceab0ce35e0",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1133,6 +1174,7 @@
       "committed_at": "2026-11-20T08:55:40Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b21eafbdb6f89e0b0e7d9a7ddde6eea8b114f4f1",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1147,6 +1189,7 @@
       "committed_at": "2026-11-20T09:06:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/feef1663146a898d050d27510f0cbedd147b4e95",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1161,6 +1204,7 @@
       "committed_at": "2026-11-20T15:03:36Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/e050b20bf0065dcaeb6b2c19ed08a2af4a64f560",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1457,6 +1501,7 @@
       "committed_at": "2026-11-28T07:02:51Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/16d740e697467b328ee450b3d557dad6202b77d6",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1471,6 +1516,7 @@
       "committed_at": "2026-11-28T07:02:51Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/7b469cc763331e56858c5c663a1767f4040b1e4c",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1485,6 +1531,7 @@
       "committed_at": "2026-11-28T07:03:33Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/20c5c1dfb6e3687e952fca2daa06cde92de5b6b0",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1499,6 +1546,7 @@
       "committed_at": "2026-11-28T07:07:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/bfe7759656656a32864ba22dfc35239d46aa6c68",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1513,6 +1561,7 @@
       "committed_at": "2026-11-28T07:11:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ce5b07c4ac0b46891c4998d13a983b215ea86e6e",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1527,6 +1576,7 @@
       "committed_at": "2026-11-28T07:12:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/85f9fa92a0b2dddfa85e7d2dc26694ae6bd310a6",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1541,6 +1591,7 @@
       "committed_at": "2026-11-28T07:17:29Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ab321924fb8feccfcd073890a80e235120512d56",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1555,6 +1606,7 @@
       "committed_at": "2026-11-28T07:27:08Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/87ab12512a994f01cf2b13138530ede52b0521a9",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1569,6 +1621,7 @@
       "committed_at": "2026-11-28T07:27:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/d47f62d8b797ee9ebd610683f1bc14fc384ec475",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1583,6 +1636,7 @@
       "committed_at": "2026-11-28T07:27:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/eacb4f6a1fabdeabdaf99406ae521d2600df1682",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1597,6 +1651,7 @@
       "committed_at": "2026-11-28T07:30:57Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/acd002f0f594068a9fea6f36c6e3dd554a104373",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1611,6 +1666,7 @@
       "committed_at": "2026-11-28T07:42:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/71cb14c8b771ed7687f7d6c4c5210c76be540b8d",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1625,6 +1681,7 @@
       "committed_at": "2026-11-28T07:52:39Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b579be38f3134abe142df98f70a47f7cfb50d169",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1639,6 +1696,7 @@
       "committed_at": "2026-11-28T08:12:35Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/d24cfbb7f4edc4bc91a36959629eb5de93441dab",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1653,6 +1711,7 @@
       "committed_at": "2026-11-28T08:29:26Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/549c18bc960b9de24e7fe63e7ea0747d7393acc7",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1667,6 +1726,7 @@
       "committed_at": "2026-11-28T08:47:12Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/9fa22cfaa6d711f06e730cbcde260e8e01972d1e",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1681,6 +1741,7 @@
       "committed_at": "2026-11-28T08:47:23Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/6c89c47d066c48ad4e0b3e0a131afe24514e8d04",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1695,6 +1756,7 @@
       "committed_at": "2026-11-28T08:55:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/436644a060d7d6a59733b9e1bf57df37fe8b19cb",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1709,6 +1771,7 @@
       "committed_at": "2026-11-28T08:56:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/af31523a1ca44df37f426e56dc8f6fddfa14be88",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1723,6 +1786,7 @@
       "committed_at": "2026-11-28T09:02:09Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/31eaa794666ab6cf70f4d4256d004b80e9e08e43",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1737,6 +1801,7 @@
       "committed_at": "2026-11-28T09:03:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/924b14cce8865cb186d019d91c15d3c4d4d4e8b2",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1765,6 +1830,7 @@
       "committed_at": "2026-11-28T09:06:00Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/31096f857dc55a50d476244365e0eec7295386b4",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -1779,6 +1845,7 @@
       "committed_at": "2026-11-28T09:40:27Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/8443f0da423ea2fbda92031380dbc43da50e5005",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2061,6 +2128,7 @@
       "committed_at": "2026-11-29T09:30:30Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/08d2441ed288b1650e4b0d9a676964ef892cbf9a",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2075,6 +2143,7 @@
       "committed_at": "2026-11-29T09:33:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/426eaf29e29d9e926f0cfb02f529cd1b25c772b7",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2145,6 +2214,7 @@
       "committed_at": "2026-11-30T10:15:15Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/84d7873856374a5e9b6fb96c1bcbecc984224e33",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2165,6 +2235,7 @@
       "committed_at": "2026-11-30T10:16:53Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/c79d373619853354a0cf5d2fa7534e0af8040b70",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2185,6 +2256,7 @@
       "committed_at": "2026-11-30T10:17:38Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/307a5f39e50471c9dde0be835279099494ec1bfd",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2205,6 +2277,7 @@
       "committed_at": "2026-11-30T10:18:14Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/38a0a70ff1d6d90a1cd0d0ab43a541055a76d77c",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2225,6 +2298,7 @@
       "committed_at": "2026-11-30T10:22:02Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/06ff1655d4f121fa50a66cbc06f2d1cef76e833e",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2245,6 +2319,7 @@
       "committed_at": "2026-11-30T10:23:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/88831ad5c78fa3afb02e35d9a0d71ed3321e0b08",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2265,6 +2340,7 @@
       "committed_at": "2026-11-30T10:30:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9b12f85345c395c1bdc2767dca7c2a53ea0990fc",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2285,6 +2361,7 @@
       "committed_at": "2026-11-30T10:33:17Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a76fe19d9c010a75aa96977e3608c91b6e91b9ab",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2304,6 +2381,7 @@
       "committed_at": "2026-11-30T10:37:21Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/bab6162e9636d2fe6f55c77b40e23d3be5724998",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -2323,6 +2401,7 @@
       "committed_at": "2026-11-30T10:37:34Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a35a4a61776abc0d25570dc49e8f149a2e0c3833",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2341,6 +2420,7 @@
       "committed_at": "2026-11-30T10:45:11Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/de9d51e215a3c4f757f7e894eae9971a4c4c94f2",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2359,6 +2439,7 @@
       "committed_at": "2026-11-30T10:49:13Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3b968175da7a2d2dcd840a62bda12cc5434a40c6",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2377,6 +2458,7 @@
       "committed_at": "2026-11-30T10:53:49Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f20e314fced713f694af34f3c12af4b4f26ad1c4",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2395,6 +2477,7 @@
       "committed_at": "2026-11-30T10:56:36Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/aaa9e2612a6c5c70a0d3fdbf89cd14cb7a5fe942",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2413,6 +2496,7 @@
       "committed_at": "2026-11-30T11:03:43Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9df24bb1fd5f85ac54e34a6ff974d35eae5444e6",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2431,6 +2515,7 @@
       "committed_at": "2026-11-30T11:04:32Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9cf70d9c9edc841571a83142b7c0a5dec0a87279",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
         "cursor/readme-c907",
@@ -2449,6 +2534,7 @@
       "committed_at": "2026-11-30T11:31:20Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/3e6db66d507a6da2800211cadb300dba90745f2c",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
@@ -2522,6 +2608,7 @@
       "committed_at": "2026-12-01T04:26:37Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/f3a17d03d850316cba892158c827c175280136f4",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/readme-c907",
         "main"
@@ -2538,6 +2625,7 @@
       "committed_at": "2026-12-01T04:46:02Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a9d47e5ab4ab2b0865cd2e9087caead07a35e6d0",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "cursor/auto-wreck-pipeline-c907",
         "main"
       ],
@@ -2553,6 +2641,7 @@
       "committed_at": "2026-12-01T04:57:12Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0713fc90761972598e1461d9c35c03f73a98049f",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2567,6 +2656,7 @@
       "committed_at": "2026-12-01T04:57:22Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2dbb2268886d2f7e6366063b1bc0e5ac085c4cba",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2581,6 +2671,7 @@
       "committed_at": "2026-12-01T04:57:31Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/063e7007b5ff4bff23f35178e966022792e0f8da",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2595,6 +2686,7 @@
       "committed_at": "2026-12-01T04:57:58Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/61d58944f52d8ac700d46c588ceef168c27ec9ad",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2609,6 +2701,7 @@
       "committed_at": "2026-12-01T04:58:10Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b15c9403b0e9520fd29a7c4dd297dc0d62a97872",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2623,6 +2716,7 @@
       "committed_at": "2026-12-01T05:10:46Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2ce010b5f2eb0d5bf2072778fe85b058c18031bc",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2637,6 +2731,7 @@
       "committed_at": "2026-12-01T05:13:59Z",
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/d97240010b7ec81d3d474a111d5e5f80fa448c84",
       "branch_names": [
+        "chore/auto-wrecks-20261201-235324",
         "main"
       ],
       "is_merge": false
@@ -2651,6 +2746,7 @@
       "committed_at": "2026-12-01T11:36:16Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b67985c12a9f5d94f225816b10f0a117a3e23efe",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2665,6 +2761,7 @@
       "committed_at": "2026-12-01T11:41:05Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/2a581cfec420a436265e20f4e9ae2cc9ca9126ea",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2679,6 +2776,7 @@
       "committed_at": "2026-12-01T11:45:57Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/81f4e6e6b3ea7f7dec1414ae7055b63993a4881b",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2693,6 +2791,7 @@
       "committed_at": "2026-12-01T12:00:49Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/ccdd78eaaa9f76fb4a73ec3ea80af53e2873e518",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2707,6 +2806,7 @@
       "committed_at": "2026-12-01T12:16:26Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/0c63db87058b99c3f1a7f7be2cdf6ea9cc7e3695",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2721,6 +2821,7 @@
       "committed_at": "2026-12-01T12:29:18Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/1f3275c89d2356397558b657250178255a5efaef",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2735,6 +2836,7 @@
       "committed_at": "2026-12-01T12:37:34Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/11de0ae8ab4812c673e147ed2abb22537b082316",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2749,6 +2851,7 @@
       "committed_at": "2026-12-01T15:08:27Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/adf0c447726ca810bf892e8c99b79ec387fae4b4",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2763,6 +2866,7 @@
       "committed_at": "2026-12-01T15:09:56Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/be70619dd702cf6ba1f3296c89f7b93309daa7d3",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": false
@@ -2777,6 +2881,7 @@
       "committed_at": "2026-12-01T15:09:57Z",
       "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/3f47dcd1d170767a490e9722c9c496f5943efb0e",
       "branch_names": [
+        "cursor/readme-safe-public-3fd3",
         "main"
       ],
       "is_merge": true
@@ -2790,6 +2895,179 @@
       "author_login": "Eshtiaq-a",
       "committed_at": "2026-12-01T19:27:14Z",
       "commit_url": "https://github.com/Eshtiaq-a/Portfolio-main/commit/544cc5e1085a3ece5aa7faf3f53105dbdb57c5c8",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "a8ef67abae424a6898878924644beef803d120fc",
+      "commit_message": "chore: auto-update profile [9 repos, 175 commits]\n\nGenerated by GitHub Actions on 2026-12-01T21:55:49Z\nWorkflow: Update Profile / Run #11\nTrigger: schedule",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-01T21:55:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/a8ef67abae424a6898878924644beef803d120fc",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "dab503ec8725d00782497be79b2ee73290532935",
+      "commit_message": "chore: auto-ingest newly documented shipwrecks",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-01T23:53:24Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/dab503ec8725d00782497be79b2ee73290532935",
+      "branch_names": [
+        "chore/auto-wrecks-20261201-235324"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "905e298fe74267a04f7b373a15768fb237b5d072",
+      "commit_message": "chore: sync workspace day/night theme",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-02T04:37:33Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/905e298fe74267a04f7b373a15768fb237b5d072",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "f930fcdfa57ae2297b2814228203e20eaa10be04",
+      "commit_message": "Rewrite README into a clean professional project page\n\nReplace the broken incomplete README with a structured overview,\nfeatures, stack, setup, and roles that match the live Clear Cut app.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T05:08:06Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/f930fcdfa57ae2297b2814228203e20eaa10be04",
+      "branch_names": [
+        "cursor/readme-safe-public-3fd3",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "cb50c0929e17a722355c1cda0ddf576722c204c0",
+      "commit_message": "Merge branch 'cursor/professional-readme-3fd3'\n\nShip the professional Clear Cut README to main.\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Cursor Agent",
+      "author_login": "cursoragent",
+      "committed_at": "2026-12-02T05:08:07Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/cb50c0929e17a722355c1cda0ddf576722c204c0",
+      "branch_names": [
+        "cursor/readme-safe-public-3fd3",
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "9530e08867ec496174061111ef0755bdcb13e6f6",
+      "commit_message": "Replace LastCall README art with Clear Cut product images\n\nRemove illustrated LastCall banner assets and show real catalog\nproduct photos under Clear Cut branding.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T06:05:44Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/9530e08867ec496174061111ef0755bdcb13e6f6",
+      "branch_names": [
+        "cursor/readme-safe-public-3fd3",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "794d8f1b913c4b9841122e190d29c83d6302098f",
+      "commit_message": "Merge branch 'cursor/readme-clearcut-images-3fd3'\n\nUpdate README branding and product imagery on main.\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Cursor Agent",
+      "author_login": "cursoragent",
+      "committed_at": "2026-12-02T06:05:45Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/794d8f1b913c4b9841122e190d29c83d6302098f",
+      "branch_names": [
+        "cursor/readme-safe-public-3fd3",
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "80eb9e1a5a196548ab83fff005637d1be59758be",
+      "commit_message": "Update README.md",
+      "author_name": "Eshtiaq Ahmad",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T06:27:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/80eb9e1a5a196548ab83fff005637d1be59758be",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "1a4c2bfc318fc5fdb3256fe52234bb255d27ef9c",
+      "commit_message": "Make README public-safe with homepage and product screenshots\n\nRemove admin bootstrap and secret setup from the README, credit\nCarpe Diem team only, and document storefront + product page UX.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T06:43:00Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/1a4c2bfc318fc5fdb3256fe52234bb255d27ef9c",
+      "branch_names": [
+        "cursor/readme-safe-public-3fd3",
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "59b365ca69bff8a9a8c6b82daad2b1aea90bbca2",
+      "commit_message": "Merge branch 'cursor/readme-safe-public-3fd3'\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Cursor Agent",
+      "author_login": "cursoragent",
+      "committed_at": "2026-12-02T06:43:01Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/59b365ca69bff8a9a8c6b82daad2b1aea90bbca2",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "b1e0a3fdf14a119d894680473e75feaeae1e0445",
+      "commit_message": "Resolve README merge and keep public docs non-sensitive\n\nShip homepage/product screenshots, remove admin bootstrap details,\nand credit Carpe Diem team only.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T06:43:13Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/b1e0a3fdf14a119d894680473e75feaeae1e0445",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1464469266,
+      "repository_name": "Clear-Cut-",
+      "commit_sha": "52214a65a17ecec908c0b3c3a19578065bcb21b2",
+      "commit_message": "Fix README conflict markers left from merge\n\nKeep the public README free of secrets and admin setup details.\n\nCo-authored-by: Eshtiaq Ahmad <eshtiaqahmad14@gmail.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-02T06:43:25Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Clear-Cut-/commit/52214a65a17ecec908c0b3c3a19578065bcb21b2",
       "branch_names": [
         "main"
       ],
