@@ -1,18 +1,36 @@
 # ═══════════════════════════════════════════════════════════════════════════════
-# Eshtiaq Developer Universe — Reliable Hourly Day/Night Theme Sync
+# Eshtiaq Developer Universe — Day/Night Workspace Theme Sync
 # ═══════════════════════════════════════════════════════════════════════════════
 #
-# GitHub Actions frequently delays or drops scheduled jobs at peak UTC times
-# (especially 00:05 UTC = 06:05 AM Asia/Dhaka). This lightweight workflow runs
-# hourly at an off-peak minute (:19) without hitting the GitHub API and only
-# commits when `assets/workspace.svg` actually flips between Day and Night.
+# Root cause of repeated "stuck on day after dark" failures:
+#   GitHub Actions drops most hourly cron runs on this repo (~1 successful
+#   theme sync per day, usually mid-morning Asia/Dhaka). A day SVG baked at
+#   ~11:00 local then sat unchanged all night.
+#
+# Permanent mitigation (defense in depth):
+#   1. assets/workspace.svg now dual-layers Day+Night with a 24h CSS cycle and
+#      prefers-color-scheme: dark safety valve (see src/svg_workspace.py).
+#   2. This workflow targets the Asia/Dhaka flip hours with redundant crons
+#      plus mid-window catch-ups, and cache-busts the README <img> query so
+#      GitHub Camo cannot keep serving a stale day render.
 # ═══════════════════════════════════════════════════════════════════════════════
 
 name: Sync Workspace Theme
 
 on:
   schedule:
-    - cron: "19 * * * *"
+    # Night flip ≈ 18:00 Asia/Dhaka = 12:00 UTC — four staggered shots
+    - cron: "7 12 * * *"
+    - cron: "19 12 * * *"
+    - cron: "31 12 * * *"
+    - cron: "43 12 * * *"
+    # Day flip ≈ 06:00 Asia/Dhaka = 00:00 UTC — four staggered shots
+    - cron: "7 0 * * *"
+    - cron: "19 0 * * *"
+    - cron: "31 0 * * *"
+    - cron: "43 0 * * *"
+    # Mid-window catch-ups if every transition shot was dropped
+    - cron: "19 3,6,9,15,18,21 * * *"
 
   workflow_dispatch:
     inputs:
@@ -26,6 +44,11 @@ on:
           - day
           - night
 
+  # Re-assert theme after full profile rebuilds (those also rewrite workspace.svg).
+  workflow_run:
+    workflows: ["Update Profile"]
+    types: [completed]
+
 concurrency:
   group: workspace-theme-sync
   cancel-in-progress: false
@@ -38,17 +61,24 @@ jobs:
     name: Sync Workspace Day/Night SVG
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    # Skip failed upstream profile runs; still run on schedule/dispatch.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Regenerate workspace.svg for current local time
+      - name: Regenerate workspace.svg + cache-bust README for Asia/Dhaka time
+        id: theme
         run: |
           THEME="${{ github.event.inputs.workspace_theme }}"
           if [ -z "$THEME" ]; then
@@ -56,36 +86,107 @@ jobs:
           fi
           echo "Syncing assets/workspace.svg with --theme $THEME"
           python -m src.svg_workspace --theme "$THEME"
-          python - <<'PYEOF'
-          from pathlib import Path
-          from src.validators import validate_svg_document
 
-          svg = Path("assets/workspace.svg").read_text(encoding="utf-8")
+          python - <<'PYEOF'
+          from __future__ import annotations
+
+          import re
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          from src.config import load_profile_config
+          from src.validators import validate_svg_document
+          from src.workspace_scene import local_wall_time, resolve_is_daytime
+
+          svg_path = Path("assets/workspace.svg")
+          svg = svg_path.read_text(encoding="utf-8")
           validate_svg_document(svg)
-          print("Validated assets/workspace.svg")
+
+          cfg = load_profile_config()
+          now = datetime.now(timezone.utc)
+          local = local_wall_time(cfg.timezone, now)
+          is_day = resolve_is_daytime(cfg.timezone, "auto", now)
+          phase = "day" if is_day else "night"
+          print(f"Local {cfg.timezone} wall time: {local.isoformat()}")
+          print(f"Expected phase: {phase}")
+
+          if 'class="workspace-day-layer"' not in svg or 'class="workspace-night-layer"' not in svg:
+              raise SystemExit("workspace.svg missing dual day/night layers")
+          if "workspaceDayCycle" not in svg or "prefers-color-scheme: dark" not in svg:
+              raise SystemExit("workspace.svg missing dual-theme CSS cycle / dark-scheme valve")
+
+          # Cache-bust Camo: relative README img URL must change when theme phase changes.
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          bust = f"assets/workspace.svg?theme={phase}&t={int(now.timestamp())}"
+          new_text, n = re.subn(
+              r"assets/workspace\.svg(?:\?[^\"'\s]*)?",
+              bust,
+              text,
+              count=1,
+          )
+          if n != 1:
+              raise SystemExit(f"Failed to cache-bust workspace.svg in README.md (replacements={n})")
+          readme.write_text(new_text, encoding="utf-8")
+          print(f"README workspace img -> {bust}")
+
+          out = Path("theme_phase.txt")
+          out.write_text(phase + "\n", encoding="utf-8")
           PYEOF
 
-      - name: Commit and push if workspace.svg changed
+          echo "phase=$(cat theme_phase.txt | tr -d '\n')" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push if theme assets changed
         run: |
-          if git diff --quiet -- assets/workspace.svg; then
-            echo "assets/workspace.svg already matches current Day/Night theme — skipping commit."
-            exit 0
-          fi
+          PHASE="${{ steps.theme.outputs.phase }}"
           THEME="${{ github.event.inputs.workspace_theme }}"
           if [ -z "$THEME" ]; then
             THEME="auto"
           fi
-          # Discard local generated diff briefly so rebase against origin/main is always conflict-free,
-          # then regenerate from latest commits.json before committing.
-          git checkout -- assets/workspace.svg
-          git pull --rebase origin main
-          python -m src.svg_workspace --theme "$THEME"
-          if git diff --quiet -- assets/workspace.svg; then
-            echo "assets/workspace.svg matches origin/main after rebase — skipping commit."
+
+          if git diff --quiet -- assets/workspace.svg README.md; then
+            echo "workspace.svg + README already match ${PHASE} phase — skipping commit."
             exit 0
           fi
+
+          # Rebase cleanly, then regenerate once more against latest main.
+          git checkout -- assets/workspace.svg README.md
+          git pull --rebase origin main
+          python -m src.svg_workspace --theme "$THEME"
+          python - <<'PYEOF'
+          import re
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from src.config import load_profile_config
+          from src.workspace_scene import resolve_is_daytime
+
+          cfg = load_profile_config()
+          now = datetime.now(timezone.utc)
+          phase = "day" if resolve_is_daytime(cfg.timezone, "auto", now) else "night"
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          bust = f"assets/workspace.svg?theme={phase}&t={int(now.timestamp())}"
+          new_text, n = re.subn(
+              r"assets/workspace\.svg(?:\?[^\"'\s]*)?",
+              bust,
+              text,
+              count=1,
+          )
+          if n != 1:
+              raise SystemExit(f"Failed to cache-bust workspace.svg in README.md (replacements={n})")
+          readme.write_text(new_text, encoding="utf-8")
+          print(bust)
+          Path("theme_phase.txt").write_text(phase + "\n", encoding="utf-8")
+          PYEOF
+          PHASE=$(tr -d '\n' < theme_phase.txt)
+
+          if git diff --quiet -- assets/workspace.svg README.md; then
+            echo "No net change after rebase — skipping commit."
+            exit 0
+          fi
+
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/workspace.svg
-          git commit -m "chore: sync workspace day/night theme"
+          git add assets/workspace.svg README.md
+          git commit -m "chore: sync workspace day/night theme (${PHASE})"
           git push origin HEAD:main

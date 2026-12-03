@@ -22,7 +22,61 @@ from src.config import (
 )
 from src.credits_formatter import build_credit_sequence, render_credit_lines_svg
 from src.validators import validate_commits_payload, validate_svg_document
-from src.workspace_scene import WorkspaceTheme, render_workspace_room_layers, resolve_is_daytime
+from src.workspace_scene import (
+    SECONDS_PER_DAY,
+    WorkspaceTheme,
+    render_workspace_room_layers,
+    resolve_is_daytime,
+    theme_cycle_offset_sec,
+)
+
+
+def _dual_theme_css(timezone_name: str, now: datetime | None) -> str:
+    """Live Day/Night layers: OS color-scheme override + 24h Asia/Dhaka cycle fallback.
+
+    GitHub drops most "hourly" Actions schedules (this repo saw ~1 theme sync/day), which
+    left a morning-baked day SVG stuck all night. `prefers-color-scheme` is evaluated on
+    every README <img> load in modern browsers, so dark-mode viewers get night immediately
+    without waiting for cron. The 24h cycle covers contexts where the media query is absent.
+    """
+    offset = theme_cycle_offset_sec(timezone_name=timezone_name, now=now)
+    is_daytime = resolve_is_daytime(timezone_name=timezone_name, theme="auto", now=now)
+    day_static = "1" if is_daytime else "0"
+    night_static = "0" if is_daytime else "1"
+    return f"""
+    @keyframes workspaceDayCycle {{
+      0%, 49.999% {{ opacity: 1; }}
+      50%, 100% {{ opacity: 0; }}
+    }}
+    @keyframes workspaceNightCycle {{
+      0%, 49.999% {{ opacity: 0; }}
+      50%, 100% {{ opacity: 1; }}
+    }}
+    .workspace-day-layer {{
+      opacity: {day_static};
+      animation: workspaceDayCycle {SECONDS_PER_DAY}s linear infinite;
+      animation-delay: -{offset:.3f}s;
+      pointer-events: none;
+    }}
+    .workspace-night-layer {{
+      opacity: {night_static};
+      animation: workspaceNightCycle {SECONDS_PER_DAY}s linear infinite;
+      animation-delay: -{offset:.3f}s;
+      pointer-events: none;
+    }}
+    /* Safety valve: morning Actions may bake a day SVG then dusk cron is dropped.
+       Dark-scheme viewers (typical on github.com) flip to night on every image load. */
+    @media (prefers-color-scheme: dark) {{
+      .workspace-day-layer {{
+        animation: none !important;
+        opacity: 0 !important;
+      }}
+      .workspace-night-layer {{
+        animation: none !important;
+        opacity: 1 !important;
+      }}
+    }}
+"""
 
 
 def build_workspace_svg(
@@ -43,7 +97,14 @@ def build_workspace_svg(
     credit_markup = render_credit_lines_svg(lines, center_x=center_x)
     is_daytime = resolve_is_daytime(timezone_name=config.timezone, theme=theme, now=now)
     room_layers = render_workspace_room_layers(config, theme=theme, now=now)
-    aria_sky = "sunny sky and clouds with desk lamp off" if is_daytime else "night sky with lit desk lamp"
+    if theme == "auto":
+        aria_sky = (
+            "auto day/night sky for Asia/Dhaka — "
+            + ("sunny day with desk lamp off" if is_daytime else "night with lit desk lamp")
+        )
+    else:
+        aria_sky = "sunny sky and clouds with desk lamp off" if is_daytime else "night sky with lit desk lamp"
+    dual_theme_css = _dual_theme_css(config.timezone, now) if theme == "auto" else ""
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WORKSPACE_WIDTH} {WORKSPACE_HEIGHT}" width="{WORKSPACE_WIDTH}" height="{WORKSPACE_HEIGHT}" role="img" aria-label="Eshtiaq Ahmad pixel-art developer workspace ({aria_sky}) with MacBook connected to external monitor displaying GitHub commit movie end credits" shape-rendering="crispEdges">
   <defs>
@@ -83,6 +144,7 @@ def build_workspace_svg(
     .credit-text-group {{
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
     }}
+    {dual_theme_css}
     @keyframes scrollCredits {{
       0% {{
         transform: translateY(0px);
@@ -300,8 +362,8 @@ def build_workspace_svg(
       .cat-tail-wag, .cat-breathe, .sleep-z-1, .sleep-z-2,
       .star-twinkle-a, .star-twinkle-b, .star-twinkle-c, .lamp-glow-cone,
       .cloud-drift-1, .cloud-drift-2,
-      .shooting-star-1, .shooting-star-2, .shooting-star-3 {{
-        animation: none;
+      .shooting-star-1, .shooting-star-2, .shooting-star-3{"" if theme != "auto" else ",\n      .workspace-day-layer, .workspace-night-layer"} {{
+        animation: none !important;
       }}
     }}
   </style>

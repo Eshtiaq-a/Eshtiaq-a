@@ -5,13 +5,15 @@ from __future__ import annotations
 import html
 import re
 import urllib.parse
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from src.config import README_PATH, atomic_write_text
+from src.config import README_PATH, atomic_write_text, load_profile_config
 from src.explorer_builder import SAFE_HTTP_URL_RE, ExplorerModel, ExplorerRow
 from src.validators import make_repo_slug, sanitize_github_repo_url
 from src.visualizations.repo_galaxy import RepoGalaxyModel
+from src.workspace_scene import resolve_is_daytime
 
 CONTROL_CHAR_RE = re.compile(r"[\x00-\x1f\x7f]")
 SAFE_GITHUB_PROFILE_RE = re.compile(r"^https://github\.com/[A-Za-z0-9._-]+/?$")
@@ -208,7 +210,18 @@ def build_readme_markdown(
     profile_url = _safe_profile_url(profile_data, username).rstrip("/")
     repos_tab_url = f"{profile_url}?tab=repositories"
 
-    workspace_asset = "assets/workspace.gif" if use_gif_workspace else "assets/workspace.svg"
+    if use_gif_workspace:
+        workspace_asset = "assets/workspace.gif"
+    else:
+        # Cache-bust GitHub Camo whenever README is regenerated so a morning day
+        # render cannot linger after dusk (query changes every rebuild).
+        try:
+            tz_name = load_profile_config().timezone
+        except (OSError, ValueError, KeyError, TypeError):
+            tz_name = "Asia/Dhaka"
+        now = datetime.now(timezone.utc)
+        phase = "day" if resolve_is_daytime(tz_name, "auto", now) else "night"
+        workspace_asset = f"assets/workspace.svg?theme={phase}&t={int(now.timestamp())}"
     commit_count = int(commits_data.get("total_unique_commits") or len(commits_data.get("commits") or []))
     branches_count = int(commits_data.get("branches_processed") or 0)
     repos_processed = int(commits_data.get("repositories_processed") or explorer_model.total_repositories)

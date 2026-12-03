@@ -17,6 +17,34 @@ from src.config import (
 WorkspaceTheme = Literal["auto", "day", "night"]
 
 
+DAY_START_HOUR = 6
+NIGHT_START_HOUR = 18
+SECONDS_PER_DAY = 86_400
+SECONDS_PER_HALF_DAY = 43_200
+
+
+def _resolve_timezone(timezone_name: str) -> timezone | ZoneInfo:
+    try:
+        return ZoneInfo(timezone_name)
+    except ZoneInfoNotFoundError:
+        return timezone(timedelta(hours=6))
+
+
+def _coerce_utc(now: datetime | None) -> datetime:
+    ref_utc = now if now is not None else datetime.now(timezone.utc)
+    if ref_utc.tzinfo is None:
+        return ref_utc.replace(tzinfo=timezone.utc)
+    return ref_utc.astimezone(timezone.utc)
+
+
+def local_wall_time(
+    timezone_name: str = "Asia/Dhaka",
+    now: datetime | None = None,
+) -> datetime:
+    """Return `now` (default: UTC now) converted to the configured local timezone."""
+    return _coerce_utc(now).astimezone(_resolve_timezone(timezone_name))
+
+
 def resolve_is_daytime(
     timezone_name: str = "Asia/Dhaka",
     theme: WorkspaceTheme = "auto",
@@ -28,17 +56,24 @@ def resolve_is_daytime(
     if theme == "night":
         return False
 
-    ref_utc = now if now is not None else datetime.now(timezone.utc)
-    if ref_utc.tzinfo is None:
-        ref_utc = ref_utc.replace(tzinfo=timezone.utc)
+    local_dt = local_wall_time(timezone_name=timezone_name, now=now)
+    return DAY_START_HOUR <= local_dt.hour < NIGHT_START_HOUR
 
-    try:
-        tz = ZoneInfo(timezone_name)
-    except ZoneInfoNotFoundError:
-        tz = timezone(timedelta(hours=6))
 
-    local_dt = ref_utc.astimezone(tz)
-    return 6 <= local_dt.hour < 18
+def theme_cycle_offset_sec(
+    timezone_name: str = "Asia/Dhaka",
+    now: datetime | None = None,
+) -> float:
+    """Seconds since today's 06:00 local (dawn), in [0, 86400).
+
+    Used as a negative CSS animation-delay so a dual day/night SVG starts at the
+    correct point in a 24h cycle even though GitHub Actions schedules are unreliable.
+    """
+    local_dt = local_wall_time(timezone_name=timezone_name, now=now)
+    dawn = local_dt.replace(hour=DAY_START_HOUR, minute=0, second=0, microsecond=0)
+    if local_dt < dawn:
+        dawn -= timedelta(days=1)
+    return float((local_dt - dawn).total_seconds() % SECONDS_PER_DAY)
 
 # Crisp 5x7 pixel-bitmap font for the ESHTIAQ AHMAD wall plaque (zero system-font drift)
 PIXEL_FONT_5X7: dict[str, tuple[str, ...]] = {
@@ -160,85 +195,95 @@ def _render_wall_and_floor() -> str:
     return "\n    ".join(parts)
 
 
-def _render_window(is_daytime: bool = False) -> str:
-    """Render 2x2 window: sunny sky + pixel sun + drifting clouds (Day), or crescent moon + twinkling/shooting stars (Night)."""
-    if is_daytime:
+def _render_day_sky_panes() -> list[str]:
+    """Sunny sky, pixel sun, and drifting clouds for the 2x2 window (Day: 06:00-17:59)."""
+    return [
+        f'<rect x="44" y="63" width="92" height="88" fill="#4ca8f5" />',
+        f'<rect x="144" y="63" width="92" height="88" fill="#4ca8f5" />',
+        f'<rect x="44" y="159" width="92" height="90" fill="#74c2ff" />',
+        f'<rect x="144" y="159" width="92" height="90" fill="#74c2ff" />',
+        f'<rect x="44" y="227" width="92" height="22" fill="#a8ddff" fill-opacity="0.8" />',
+        f'<rect x="144" y="227" width="92" height="22" fill="#a8ddff" fill-opacity="0.8" />',
+        f'<rect x="50" y="69" width="10" height="2" fill="#ffffff" fill-opacity="0.40" />',
+        f'<rect x="50" y="71" width="2" height="8" fill="#ffffff" fill-opacity="0.40" />',
+        f'<rect x="150" y="165" width="10" height="2" fill="#ffffff" fill-opacity="0.40" />',
+        f'<rect x="184" y="80" width="24" height="24" fill="#fff5b8" fill-opacity="0.35" />',
+        f'<rect x="188" y="84" width="16" height="16" fill="#ffd94a" />',
+        f'<rect x="190" y="86" width="12" height="12" fill="#fff29c" />',
+        f'<rect x="195" y="76" width="2" height="4" fill="#ffd94a" />',
+        f'<rect x="195" y="104" width="2" height="4" fill="#ffd94a" />',
+        f'<rect x="180" y="91" width="4" height="2" fill="#ffd94a" />',
+        f'<rect x="208" y="91" width="4" height="2" fill="#ffd94a" />',
+        '<g clip-path="url(#win-sky-clip)" pointer-events="none">',
+        '  <g class="cloud-drift-1">',
+        f'    <rect x="64" y="112" width="38" height="10" fill="#ffffff" />',
+        f'    <rect x="70" y="104" width="24" height="8" fill="#ffffff" />',
+        f'    <rect x="76" y="100" width="12" height="4" fill="#ffffff" />',
+        f'    <rect x="64" y="120" width="38" height="3" fill="#dceeff" />',
+        f'    <rect x="150" y="122" width="30" height="8" fill="#ffffff" fill-opacity="0.95" />',
+        f'    <rect x="156" y="116" width="16" height="6" fill="#ffffff" fill-opacity="0.95" />',
+        f'    <rect x="150" y="128" width="30" height="2" fill="#dceeff" />',
+        '  </g>',
+        '  <g class="cloud-drift-2">',
+        f'    <rect x="72" y="190" width="34" height="9" fill="#ffffff" fill-opacity="0.95" />',
+        f'    <rect x="78" y="184" width="20" height="6" fill="#ffffff" fill-opacity="0.95" />',
+        f'    <rect x="72" y="197" width="34" height="2" fill="#dceeff" />',
+        f'    <rect x="166" y="176" width="42" height="10" fill="#ffffff" />',
+        f'    <rect x="174" y="169" width="24" height="7" fill="#ffffff" />',
+        f'    <rect x="166" y="184" width="42" height="3" fill="#dceeff" />',
+        '  </g>',
+        '</g>',
+    ]
+
+
+def _render_night_sky_panes() -> list[str]:
+    """Night sky, crescent moon, twinkling stars, and shooting stars (Night: 18:00-05:59)."""
+    return [
+        f'<rect x="44" y="63" width="92" height="88" fill="{P["window_sky"]}" />',
+        f'<rect x="144" y="63" width="92" height="88" fill="{P["window_sky"]}" />',
+        f'<rect x="44" y="159" width="92" height="90" fill="{P["window_sky"]}" />',
+        f'<rect x="144" y="159" width="92" height="90" fill="{P["window_sky"]}" />',
+        f'<rect x="44" y="229" width="92" height="20" fill="#10244a" fill-opacity="0.6" />',
+        f'<rect x="144" y="229" width="92" height="20" fill="#10244a" fill-opacity="0.6" />',
+        f'<rect x="50" y="69" width="10" height="2" fill="{P["window_star"]}" fill-opacity="0.25" />',
+        f'<rect x="50" y="71" width="2" height="8" fill="{P["window_star"]}" fill-opacity="0.25" />',
+        f'<rect x="150" y="165" width="10" height="2" fill="{P["window_star"]}" fill-opacity="0.25" />',
+        f'<rect class="star-twinkle-a" x="68" y="92" width="4" height="4" fill="{P["window_star"]}" />',
+        f'<rect class="star-twinkle-b" x="108" y="74" width="3" height="3" fill="{P["cream"]}" />',
+        f'<rect class="star-twinkle-c" x="168" y="76" width="4" height="4" fill="{P["window_star"]}" />',
+        f'<rect class="star-twinkle-a" x="154" y="124" width="3" height="3" fill="{P["cream"]}" />',
+        f'<rect class="star-twinkle-b" x="86" y="198" width="4" height="4" fill="{P["window_star"]}" />',
+        f'<rect class="star-twinkle-c" x="62" y="176" width="3" height="3" fill="{P["cream"]}" />',
+        f'<rect class="star-twinkle-a" x="196" y="206" width="4" height="4" fill="{P["window_star"]}" />',
+        f'<rect class="star-twinkle-b" x="218" y="172" width="3" height="3" fill="{P["window_star"]}" />',
+        f'<rect x="184" y="88" width="8" height="24" fill="{P["cream"]}" />',
+        f'<rect x="184" y="104" width="24" height="8" fill="{P["cream"]}" />',
+        f'<rect class="star-twinkle-c" x="208" y="120" width="4" height="4" fill="{P["cream"]}" />',
+        '<g clip-path="url(#win-sky-clip)" pointer-events="none">',
+        f'  <line class="shooting-star-1" x1="52" y1="67" x2="52" y2="67" stroke="{P["cream"]}" stroke-width="1.5" stroke-linecap="round" />',
+        f'  <line class="shooting-star-2" x1="152" y1="70" x2="152" y2="70" stroke="#c8e0ff" stroke-width="1.5" stroke-linecap="round" />',
+        f'  <line class="shooting-star-3" x1="56" y1="166" x2="56" y2="166" stroke="{P["window_star"]}" stroke-width="1.5" stroke-linecap="round" />',
+        '</g>',
+    ]
+
+
+def _wrap_theme_layer(class_name: str, parts: list[str]) -> list[str]:
+    """Wrap theme-specific markup in a dual-layer group toggled by CSS 24h cycle."""
+    body = "\n      ".join(parts)
+    return [f'<g class="{class_name}">', f"  {body}", "</g>"]
+
+
+def _render_window(is_daytime: bool = False, dual: bool = False) -> str:
+    """Render 2x2 window. When `dual`, bake both Day and Night skies for CSS wall-clock cycling."""
+    if dual:
         sky_panes = [
-            # Bright sunny sky panes (Day: 06:00 - 17:59)
-            f'<rect x="44" y="63" width="92" height="88" fill="#4ca8f5" />',
-            f'<rect x="144" y="63" width="92" height="88" fill="#4ca8f5" />',
-            f'<rect x="44" y="159" width="92" height="90" fill="#74c2ff" />',
-            f'<rect x="144" y="159" width="92" height="90" fill="#74c2ff" />',
-            # Soft warm horizon glow at bottom of lower panes
-            f'<rect x="44" y="227" width="92" height="22" fill="#a8ddff" fill-opacity="0.8" />',
-            f'<rect x="144" y="227" width="92" height="22" fill="#a8ddff" fill-opacity="0.8" />',
-            # Crisp glass reflection ticks
-            f'<rect x="50" y="69" width="10" height="2" fill="#ffffff" fill-opacity="0.40" />',
-            f'<rect x="50" y="71" width="2" height="8" fill="#ffffff" fill-opacity="0.40" />',
-            f'<rect x="150" y="165" width="10" height="2" fill="#ffffff" fill-opacity="0.40" />',
-            # Pixel sun in upper-right pane with outer warmth + ray ticks
-            f'<rect x="184" y="80" width="24" height="24" fill="#fff5b8" fill-opacity="0.35" />',
-            f'<rect x="188" y="84" width="16" height="16" fill="#ffd94a" />',
-            f'<rect x="190" y="86" width="12" height="12" fill="#fff29c" />',
-            f'<rect x="195" y="76" width="2" height="4" fill="#ffd94a" />',
-            f'<rect x="195" y="104" width="2" height="4" fill="#ffd94a" />',
-            f'<rect x="180" y="91" width="4" height="2" fill="#ffd94a" />',
-            f'<rect x="208" y="91" width="4" height="2" fill="#ffd94a" />',
-            # Drifting pixel clouds clipped inside the 4 window panes (#win-sky-clip in <defs>)
-            '<g clip-path="url(#win-sky-clip)" pointer-events="none">',
-            '  <g class="cloud-drift-1">',
-            f'    <rect x="64" y="112" width="38" height="10" fill="#ffffff" />',
-            f'    <rect x="70" y="104" width="24" height="8" fill="#ffffff" />',
-            f'    <rect x="76" y="100" width="12" height="4" fill="#ffffff" />',
-            f'    <rect x="64" y="120" width="38" height="3" fill="#dceeff" />',
-            f'    <rect x="150" y="122" width="30" height="8" fill="#ffffff" fill-opacity="0.95" />',
-            f'    <rect x="156" y="116" width="16" height="6" fill="#ffffff" fill-opacity="0.95" />',
-            f'    <rect x="150" y="128" width="30" height="2" fill="#dceeff" />',
-            '  </g>',
-            '  <g class="cloud-drift-2">',
-            f'    <rect x="72" y="190" width="34" height="9" fill="#ffffff" fill-opacity="0.95" />',
-            f'    <rect x="78" y="184" width="20" height="6" fill="#ffffff" fill-opacity="0.95" />',
-            f'    <rect x="72" y="197" width="34" height="2" fill="#dceeff" />',
-            f'    <rect x="166" y="176" width="42" height="10" fill="#ffffff" />',
-            f'    <rect x="174" y="169" width="24" height="7" fill="#ffffff" />',
-            f'    <rect x="166" y="184" width="42" height="3" fill="#dceeff" />',
-            '  </g>',
-            '</g>',
+            *_wrap_theme_layer("workspace-day-layer", _render_day_sky_panes()),
+            *_wrap_theme_layer("workspace-night-layer", _render_night_sky_panes()),
         ]
+    elif is_daytime:
+        sky_panes = _render_day_sky_panes()
     else:
-        sky_panes = [
-            # 4 night sky panes (Night: 18:00 - 05:59)
-            f'<rect x="44" y="63" width="92" height="88" fill="{P["window_sky"]}" />',
-            f'<rect x="144" y="63" width="92" height="88" fill="{P["window_sky"]}" />',
-            f'<rect x="44" y="159" width="92" height="90" fill="{P["window_sky"]}" />',
-            f'<rect x="144" y="159" width="92" height="90" fill="{P["window_sky"]}" />',
-            # Subtle night horizon gradient band at lower panes
-            f'<rect x="44" y="229" width="92" height="20" fill="#10244a" fill-opacity="0.6" />',
-            f'<rect x="144" y="229" width="92" height="20" fill="#10244a" fill-opacity="0.6" />',
-            # Crisp pixel glass reflection ticks
-            f'<rect x="50" y="69" width="10" height="2" fill="{P["window_star"]}" fill-opacity="0.25" />',
-            f'<rect x="50" y="71" width="2" height="8" fill="{P["window_star"]}" fill-opacity="0.25" />',
-            f'<rect x="150" y="165" width="10" height="2" fill="{P["window_star"]}" fill-opacity="0.25" />',
-            # Staggered twinkling stars across panes
-            f'<rect class="star-twinkle-a" x="68" y="92" width="4" height="4" fill="{P["window_star"]}" />',
-            f'<rect class="star-twinkle-b" x="108" y="74" width="3" height="3" fill="{P["cream"]}" />',
-            f'<rect class="star-twinkle-c" x="168" y="76" width="4" height="4" fill="{P["window_star"]}" />',
-            f'<rect class="star-twinkle-a" x="154" y="124" width="3" height="3" fill="{P["cream"]}" />',
-            f'<rect class="star-twinkle-b" x="86" y="198" width="4" height="4" fill="{P["window_star"]}" />',
-            f'<rect class="star-twinkle-c" x="62" y="176" width="3" height="3" fill="{P["cream"]}" />',
-            f'<rect class="star-twinkle-a" x="196" y="206" width="4" height="4" fill="{P["window_star"]}" />',
-            f'<rect class="star-twinkle-b" x="218" y="172" width="3" height="3" fill="{P["window_star"]}" />',
-            # Pixel L-crescent moon in upper-right pane + companion star dot
-            f'<rect x="184" y="88" width="8" height="24" fill="{P["cream"]}" />',
-            f'<rect x="184" y="104" width="24" height="8" fill="{P["cream"]}" />',
-            f'<rect class="star-twinkle-c" x="208" y="120" width="4" height="4" fill="{P["cream"]}" />',
-            # Shooting stars (clipped to window sky area via #win-sky-clip in <defs>, 2-min delay, 5-min cycle)
-            '<g clip-path="url(#win-sky-clip)" pointer-events="none">',
-            f'  <line class="shooting-star-1" x1="52" y1="67" x2="52" y2="67" stroke="{P["cream"]}" stroke-width="1.5" stroke-linecap="round" />',
-            f'  <line class="shooting-star-2" x1="152" y1="70" x2="152" y2="70" stroke="#c8e0ff" stroke-width="1.5" stroke-linecap="round" />',
-            f'  <line class="shooting-star-3" x1="56" y1="166" x2="56" y2="166" stroke="{P["window_star"]}" stroke-width="1.5" stroke-linecap="round" />',
-            '</g>',
-        ]
+        sky_panes = _render_night_sky_panes()
 
     return "\n    ".join(
         [
@@ -315,54 +360,77 @@ def _render_name_plaque_and_wall_decor(display_name: str) -> str:
     )
 
 
-def _render_desk_and_lamp(is_daytime: bool = False) -> str:
-    """Render layered wooden desk with depth, ambient shadows, and Day (off) / Night (lit) table lamp."""
+def _render_day_ambient_and_lamp() -> tuple[list[str], list[str]]:
+    """Day ambient wash + sunbeam, and unlit desk lamp hardware."""
+    ambient = [
+        f'<rect x="0" y="0" width="{WORKSPACE_WIDTH}" height="385" fill="#7cb8ff" fill-opacity="0.06" />',
+        '<polygon class="day-sunbeam" points="44,269 244,269 420,428 110,428" fill="url(#sunbeam-grad)" pointer-events="none" />',
+    ]
+    lamp = [
+        f'<rect x="264" y="293" width="22" height="4" fill="{P["lamp_pole"]}" />',
+        f'<rect x="273" y="192" width="4" height="101" fill="{P["lamp_pole"]}" />',
+        f'<rect x="271" y="236" width="8" height="4" fill="{P["monitor_base"]}" />',
+        f'<rect x="257" y="176" width="36" height="14" fill="#9e8748" />',
+        f'<rect x="259" y="188" width="32" height="2" fill="#4f462d" />',
+        f'<rect x="257" y="190" width="36" height="2" fill="#756333" />',
+    ]
+    return ambient, lamp
+
+
+def _render_night_ambient_and_lamp() -> tuple[list[str], list[str]]:
+    """Night monitor wash + lit desk lamp with glow cone."""
+    ambient = [
+        f'<rect x="410" y="118" width="280" height="170" fill="#5aa9ff" fill-opacity="0.035" />',
+    ]
+    lamp = [
+        f'<polygon class="lamp-glow-cone" points="258,192 292,192 332,297 248,297" fill="url(#lamp-beam-grad)" />',
+        f'<rect x="264" y="293" width="22" height="4" fill="{P["lamp_pole"]}" />',
+        f'<rect x="273" y="192" width="4" height="101" fill="{P["lamp_pole"]}" />',
+        f'<rect x="271" y="236" width="8" height="4" fill="{P["monitor_base"]}" />',
+        f'<rect x="257" y="176" width="36" height="14" fill="{P["lamp_shade"]}" />',
+        f'<rect x="259" y="188" width="32" height="3" fill="#ffe694" />',
+        f'<rect x="257" y="190" width="36" height="2" fill="#d4aa42" />',
+    ]
+    return ambient, lamp
+
+
+def _render_desk_and_lamp(is_daytime: bool = False, dual: bool = False) -> str:
+    """Render layered wooden desk with depth, ambient shadows, and Day/Night table lamp."""
+    desk_body = [
+        f'<rect x="266" y="323" width="14" height="80" fill="{P["wood_shadow"]}" />',
+        f'<rect x="266" y="323" width="14" height="6" fill="{P["wood_dark"]}" />',
+        f'<rect x="280" y="323" width="4" height="80" fill="{P["shadow_ambient"]}" fill-opacity="0.35" />',
+        f'<rect x="710" y="323" width="14" height="80" fill="{P["wood_shadow"]}" />',
+        f'<rect x="710" y="323" width="14" height="6" fill="{P["wood_dark"]}" />',
+        f'<rect x="706" y="323" width="4" height="80" fill="{P["shadow_ambient"]}" fill-opacity="0.35" />',
+        f'<rect x="248" y="297" width="494" height="2" fill="{P["wood_highlight"]}" />',
+        f'<rect x="248" y="299" width="494" height="16" fill="{P["wood_top"]}" />',
+        f'<rect x="256" y="315" width="478" height="8" fill="{P["wood_shadow"]}" />',
+        f'<rect x="260" y="323" width="470" height="5" fill="{P["shadow_ambient"]}" fill-opacity="0.45" />',
+    ]
+
+    if dual:
+        day_ambient, day_lamp = _render_day_ambient_and_lamp()
+        night_ambient, night_lamp = _render_night_ambient_and_lamp()
+        return "\n    ".join(
+            [
+                *_wrap_theme_layer("workspace-day-layer", day_ambient),
+                *_wrap_theme_layer("workspace-night-layer", night_ambient),
+                *desk_body,
+                *_wrap_theme_layer("workspace-day-layer", day_lamp),
+                *_wrap_theme_layer("workspace-night-layer", night_lamp),
+            ]
+        )
+
     if is_daytime:
-        room_ambient_light = (
-            f'<rect x="0" y="0" width="{WORKSPACE_WIDTH}" height="385" fill="#7cb8ff" fill-opacity="0.06" />',
-            '<polygon class="day-sunbeam" points="44,269 244,269 420,428 110,428" fill="url(#sunbeam-grad)" pointer-events="none" />',
-        )
-        lamp_light_and_shade = [
-            # Daytime: table lamp is OFF (no glow cone, unlit shade & dark bulb)
-            f'<rect x="264" y="293" width="22" height="4" fill="{P["lamp_pole"]}" />',
-            f'<rect x="273" y="192" width="4" height="101" fill="{P["lamp_pole"]}" />',
-            f'<rect x="271" y="236" width="8" height="4" fill="{P["monitor_base"]}" />',
-            f'<rect x="257" y="176" width="36" height="14" fill="#9e8748" />',
-            f'<rect x="259" y="188" width="32" height="2" fill="#4f462d" />',
-            f'<rect x="257" y="190" width="36" height="2" fill="#756333" />',
-        ]
+        room_ambient_light, lamp_light_and_shade = _render_day_ambient_and_lamp()
     else:
-        room_ambient_light = (
-            # Soft ambient desk glow from external monitor onto wall at night
-            f'<rect x="410" y="118" width="280" height="170" fill="#5aa9ff" fill-opacity="0.035" />',
-        )
-        lamp_light_and_shade = [
-            # Nighttime: animated warm desk lamp glow cone illuminating MacBook & left desk
-            f'<polygon class="lamp-glow-cone" points="258,192 292,192 332,297 248,297" fill="url(#lamp-beam-grad)" />',
-            # Desk lamp hardware (far left on desk)
-            f'<rect x="264" y="293" width="22" height="4" fill="{P["lamp_pole"]}" />',
-            f'<rect x="273" y="192" width="4" height="101" fill="{P["lamp_pole"]}" />',
-            f'<rect x="271" y="236" width="8" height="4" fill="{P["monitor_base"]}" />',
-            f'<rect x="257" y="176" width="36" height="14" fill="{P["lamp_shade"]}" />',
-            f'<rect x="259" y="188" width="32" height="3" fill="#ffe694" />',
-            f'<rect x="257" y="190" width="36" height="2" fill="#d4aa42" />',
-        ]
+        room_ambient_light, lamp_light_and_shade = _render_night_ambient_and_lamp()
 
     return "\n    ".join(
         [
             *room_ambient_light,
-            # Desk legs & inner leg shadow (x=248..742, y=297..403)
-            f'<rect x="266" y="323" width="14" height="80" fill="{P["wood_shadow"]}" />',
-            f'<rect x="266" y="323" width="14" height="6" fill="{P["wood_dark"]}" />',
-            f'<rect x="280" y="323" width="4" height="80" fill="{P["shadow_ambient"]}" fill-opacity="0.35" />',
-            f'<rect x="710" y="323" width="14" height="80" fill="{P["wood_shadow"]}" />',
-            f'<rect x="710" y="323" width="14" height="6" fill="{P["wood_dark"]}" />',
-            f'<rect x="706" y="323" width="4" height="80" fill="{P["shadow_ambient"]}" fill-opacity="0.35" />',
-            # Desk top surface with highlight rim and front apron
-            f'<rect x="248" y="297" width="494" height="2" fill="{P["wood_highlight"]}" />',
-            f'<rect x="248" y="299" width="494" height="16" fill="{P["wood_top"]}" />',
-            f'<rect x="256" y="315" width="478" height="8" fill="{P["wood_shadow"]}" />',
-            f'<rect x="260" y="323" width="470" height="5" fill="{P["shadow_ambient"]}" fill-opacity="0.45" />',
+            *desk_body,
             *lamp_light_and_shade,
         ]
     )
@@ -873,14 +941,20 @@ def render_workspace_room_layers(
     theme: WorkspaceTheme = "auto",
     now: datetime | None = None,
 ) -> dict[str, str]:
-    """Render static and animated pixel-art room background and foreground layers around the monitor."""
+    """Render static and animated pixel-art room background and foreground layers around the monitor.
+
+    For `theme="auto"`, Day and Night window/lamp layers are both baked in so a 24h CSS
+    cycle (see `svg_workspace.build_workspace_svg`) can keep Asia/Dhaka lighting correct
+    even when GitHub drops scheduled theme-sync runs.
+    """
     is_daytime = resolve_is_daytime(timezone_name=config.timezone, theme=theme, now=now)
+    dual = theme == "auto"
     background = "\n    ".join(
         [
             _render_wall_and_floor(),
-            _render_window(is_daytime=is_daytime),
+            _render_window(is_daytime=is_daytime, dual=dual),
             _render_name_plaque_and_wall_decor(config.display_name),
-            _render_desk_and_lamp(is_daytime=is_daytime),
+            _render_desk_and_lamp(is_daytime=is_daytime, dual=dual),
             _render_macbook_and_peripherals(),
             _render_external_monitor_shell(),
             _render_clock_shelves_and_cat(),

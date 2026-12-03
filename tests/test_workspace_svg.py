@@ -14,7 +14,7 @@ from src.credits_formatter import build_credit_sequence
 from src.gif_workspace import compute_gif_fallback_plan
 from src.svg_workspace import build_workspace_svg, generate_workspace_svg_file
 from src.validators import validate_commits_payload, validate_svg_document
-from src.workspace_scene import resolve_is_daytime
+from src.workspace_scene import resolve_is_daytime, theme_cycle_offset_sec
 
 
 class WorkspaceSvgTests(unittest.TestCase):
@@ -129,6 +129,7 @@ class WorkspaceSvgTests(unittest.TestCase):
         self.assertIn('<g class="cloud-drift-1">', day_svg)
         self.assertIn('<g class="cloud-drift-2">', day_svg)
         self.assertNotIn('<line class="shooting-star-1"', day_svg)
+        self.assertNotIn("workspace-day-layer", day_svg)
 
         # Night: lamp glow cone element present (light on), sunbeam omitted, dark night sky + moon + shooting stars
         self.assertIn('<polygon class="lamp-glow-cone"', night_svg)
@@ -136,11 +137,41 @@ class WorkspaceSvgTests(unittest.TestCase):
         self.assertIn('fill="#0a1a39"', night_svg)
         self.assertIn('<line class="shooting-star-1"', night_svg)
         self.assertNotIn('<g class="cloud-drift-1">', night_svg)
+        self.assertNotIn("workspace-night-layer", night_svg)
 
         # <clipPath id="win-sky-clip"> lives inside <defs> and cat tail pivots continuously around its root
         self.assertLess(day_svg.index('id="win-sky-clip"'), day_svg.index("</defs>"))
         self.assertIn("transform-box: fill-box;", day_svg)
         self.assertIn("transform-origin: 100% 50%;", day_svg)
+
+    def test_auto_theme_bakes_dual_layers_with_live_dark_scheme_valve(self) -> None:
+        """auto must embed both skies so dusk works even when Actions cron is dropped."""
+        night_now = datetime(2026, 12, 3, 17, 0, tzinfo=timezone.utc)  # 23:00 Asia/Dhaka
+        day_now = datetime(2026, 12, 3, 5, 0, tzinfo=timezone.utc)  # 11:00 Asia/Dhaka
+
+        self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", night_now))
+        self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", day_now))
+        self.assertGreaterEqual(theme_cycle_offset_sec("Asia/Dhaka", night_now), 12 * 3600)
+
+        auto_night = build_workspace_svg(self.payload, self.config, theme="auto", now=night_now)
+        auto_day = build_workspace_svg(self.payload, self.config, theme="auto", now=day_now)
+        validate_svg_document(auto_night)
+        validate_svg_document(auto_day)
+
+        for svg in (auto_night, auto_day):
+            self.assertIn('class="workspace-day-layer"', svg)
+            self.assertIn('class="workspace-night-layer"', svg)
+            self.assertIn("workspaceDayCycle", svg)
+            self.assertIn("workspaceNightCycle", svg)
+            self.assertIn("prefers-color-scheme: dark", svg)
+            self.assertIn('<polygon class="day-sunbeam"', svg)
+            self.assertIn('<polygon class="lamp-glow-cone"', svg)
+            self.assertIn('<g class="cloud-drift-1">', svg)
+            self.assertIn('<line class="shooting-star-1"', svg)
+
+        self.assertIn("animation-delay:", auto_night)
+        self.assertIn("opacity: 0;", auto_night)  # day layer static opacity at night
+        self.assertIn("opacity: 1;", auto_night)  # night layer static opacity at night
 
 
 if __name__ == "__main__":
