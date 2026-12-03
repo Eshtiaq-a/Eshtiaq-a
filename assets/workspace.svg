@@ -48,13 +48,13 @@
     .workspace-day-layer {
       opacity: 0;
       animation: workspaceDayCycle 86400s linear infinite;
-      animation-delay: -62324.086s;
+      animation-delay: -71822.285s;
       pointer-events: none;
     }
     .workspace-night-layer {
       opacity: 1;
       animation: workspaceNightCycle 86400s linear infinite;
-      animation-delay: -62324.086s;
+      animation-delay: -71822.285s;
       pointer-events: none;
     }
     /* Safety valve: morning Actions may bake a day SVG then dusk cron is dropped.
@@ -75,7 +75,7 @@
         transform: translateY(0px);
       }
       100% {
-        transform: translateY(-7416px);
+        transform: translateY(-8974px);
       }
     }
     @keyframes clockSpin {
@@ -207,7 +207,7 @@
       }
     }
     #credits-track {
-      animation: scrollCredits 370.80s linear infinite;
+      animation: scrollCredits 448.70s linear infinite;
       will-change: transform;
     }
     .clock-min-hand {
@@ -1873,13 +1873,13 @@
       <text x="552" y="1854" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-08-05  •  Eshtiaq_Ah</text>
       <text x="552" y="1869" text-anchor="middle" font-size="7.8" fill="#e9ecf2">learned variables format specifiers</text>
       <text x="552" y="1880" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-08-06  •  Eshtiaq_Ah</text>
-      <text x="552" y="1903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="1903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="1916" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Initial commit from Create Next App</text>
       <text x="552" y="1927" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
-      <text x="552" y="1950" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="1950" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="1963" text-anchor="middle" font-size="7.8" fill="#e9ecf2">build 1.00</text>
       <text x="552" y="1974" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
-      <text x="552" y="1997" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="1997" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="2010" text-anchor="middle" font-size="7.8" fill="#e9ecf2">system design, architecure and</text>
       <text x="552" y="2021" text-anchor="middle" font-size="7.8" fill="#e9ecf2">major frontend and ui ux is done</text>
       <text x="552" y="2032" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
@@ -1968,7 +1968,7 @@
       <text x="552" y="3099" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="3110" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 87 commits]</text>
       <text x="552" y="3121" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-27  •  github-actions[bot]</text>
-      <text x="552" y="3144" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="3144" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="3157" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add live expiry countdown on</text>
       <text x="552" y="3168" text-anchor="middle" font-size="7.8" fill="#e9ecf2">product cards and detail</text>
       <text x="552" y="3179" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
@@ -2036,7 +2036,7 @@
       <text x="552" y="3955" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add storage bed with cat on</text>
       <text x="552" y="3966" text-anchor="middle" font-size="7.8" fill="#e9ecf2">top, fix tail animation and...</text>
       <text x="552" y="3977" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
-      <text x="552" y="4000" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4000" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="4013" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Switch Gemini default to</text>
       <text x="552" y="4024" text-anchor="middle" font-size="7.8" fill="#e9ecf2">gemini-3.8-flash for new API keys</text>
       <text x="552" y="4035" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
@@ -2047,7 +2047,7 @@
       <text x="552" y="4108" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="4119" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 114 commits]</text>
       <text x="552" y="4130" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  github-actions[bot]</text>
-      <text x="552" y="4153" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4153" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4166" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: sync GitHub repos into the</text>
       <text x="552" y="4177" text-anchor="middle" font-size="7.8" fill="#e9ecf2">portfolio automatically</text>
       <text x="552" y="4188" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2088,7 +2088,7 @@
       <text x="552" y="4631" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: add reliable hourly day/night</text>
       <text x="552" y="4642" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace theme sync workflow</text>
       <text x="552" y="4653" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq_Ah</text>
-      <text x="552" y="4676" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4676" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4689" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: switch workspace day/night to</text>
       <text x="552" y="4700" text-anchor="middle" font-size="7.8" fill="#e9ecf2">each visitor&#x27;s local time</text>
       <text x="552" y="4711" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2098,14 +2098,14 @@
       <text x="552" y="4763" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="4774" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="4785" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
-      <text x="552" y="4808" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4808" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="4821" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update title from &#x27;LastCall&#x27; to</text>
       <text x="552" y="4832" text-anchor="middle" font-size="7.8" fill="#e9ecf2">&#x27;Clear Cart&#x27;</text>
       <text x="552" y="4843" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
       <text x="552" y="4858" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename project and update team</text>
       <text x="552" y="4869" text-anchor="middle" font-size="7.8" fill="#e9ecf2">information</text>
       <text x="552" y="4880" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
-      <text x="552" y="4903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4916" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="4927" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="4938" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2171,7 +2171,7 @@
       <text x="552" y="5698" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden site security: XSS escaping,</text>
       <text x="552" y="5709" text-anchor="middle" font-size="7.8" fill="#e9ecf2">consent-gated tags, safer CI</text>
       <text x="552" y="5720" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
-      <text x="552" y="5743" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5743" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="5756" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="5767" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="5778" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq Ahmad</text>
@@ -2213,7 +2213,7 @@
       <text x="552" y="6242" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Keep the multi-wreck picker fully</text>
       <text x="552" y="6253" text-anchor="middle" font-size="7.8" fill="#e9ecf2">on screen</text>
       <text x="552" y="6264" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq_Ah</text>
-      <text x="552" y="6287" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="6287" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="6300" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add seller sales analytics with</text>
       <text x="552" y="6311" text-anchor="middle" font-size="7.8" fill="#e9ecf2">revenue graph</text>
       <text x="552" y="6322" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq_Ah</text>
@@ -2244,7 +2244,7 @@
       <text x="552" y="6633" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge branch &#x27;cursor/expand-admin-</text>
       <text x="552" y="6644" text-anchor="middle" font-size="7.8" fill="#e9ecf2">marketplace-control-3fd3&#x27;</text>
       <text x="552" y="6655" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Cursor Agent  •  MERGE</text>
-      <text x="552" y="6678" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="6678" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="6691" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="6702" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="6713" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq Ahmad</text>
@@ -2260,7 +2260,7 @@
       <text x="552" y="6865" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
       <text x="552" y="6876" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
       <text x="552" y="6887" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  github-actions[bot]</text>
-      <text x="552" y="6910" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="6910" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="6923" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rewrite README into a clean</text>
       <text x="552" y="6934" text-anchor="middle" font-size="7.8" fill="#e9ecf2">professional project page</text>
       <text x="552" y="6945" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  Eshtiaq_Ah</text>
@@ -2287,14 +2287,134 @@
       <text x="552" y="7208" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Fix README conflict markers left</text>
       <text x="552" y="7219" text-anchor="middle" font-size="7.8" fill="#e9ecf2">from merge</text>
       <text x="552" y="7230" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  Eshtiaq_Ah</text>
-      <line x1="484" y1="7257" x2="620" y2="7257" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="7275" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="7288" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 187 COMMITS  •  9 REPOS</text>
-      <text x="552" y="7310" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="7325" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="7345" x2="620" y2="7345" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="7253" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="7266" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="7277" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 187 commits]</text>
+      <text x="552" y="7288" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  github-actions[bot]</text>
+      <text x="552" y="7311" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
+      <text x="552" y="7324" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="7335" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="7346" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq Ahmad</text>
+      <text x="552" y="7369" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7382" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename site to Clear Cart and nest</text>
+      <text x="552" y="7393" text-anchor="middle" font-size="7.8" fill="#e9ecf2">product insights under gallery</text>
+      <text x="552" y="7404" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7419" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge branch &#x27;cursor/rename-clear-</text>
+      <text x="552" y="7430" text-anchor="middle" font-size="7.8" fill="#e9ecf2">cart-3fd3&#x27;</text>
+      <text x="552" y="7441" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent  •  MERGE</text>
+      <text x="552" y="7456" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update README clone URL for Clear-</text>
+      <text x="552" y="7467" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Cart repository rename</text>
+      <text x="552" y="7478" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7493" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: resolve homepage featured</text>
+      <text x="552" y="7504" text-anchor="middle" font-size="7.8" fill="#e9ecf2">products loading issue</text>
+      <text x="552" y="7515" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7530" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: remove unsupported homepage</text>
+      <text x="552" y="7541" text-anchor="middle" font-size="7.8" fill="#e9ecf2">seller rating</text>
+      <text x="552" y="7552" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7567" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: correct homepage impact</text>
+      <text x="552" y="7578" text-anchor="middle" font-size="7.8" fill="#e9ecf2">statistics</text>
+      <text x="552" y="7589" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7604" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: audit and correct</text>
+      <text x="552" y="7615" text-anchor="middle" font-size="7.8" fill="#e9ecf2">environmental impact claims</text>
+      <text x="552" y="7626" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7641" text-anchor="middle" font-size="7.8" fill="#e9ecf2">docs: clarify service-role key for</text>
+      <text x="552" y="7652" text-anchor="middle" font-size="7.8" fill="#e9ecf2">homepage impact stats</text>
+      <text x="552" y="7663" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7686" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">WRECHSHIP</text>
+      <text x="552" y="7699" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-ingest newly documented</text>
+      <text x="552" y="7710" text-anchor="middle" font-size="7.8" fill="#e9ecf2">shipwrecks</text>
+      <text x="552" y="7721" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7744" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7757" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add smart rescue engine for</text>
+      <text x="552" y="7768" text-anchor="middle" font-size="7.8" fill="#e9ecf2">sellers</text>
+      <text x="552" y="7779" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7802" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="7815" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
+      <text x="552" y="7826" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
+      <text x="552" y="7837" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  github-actions[bot]</text>
+      <text x="552" y="7860" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7873" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add expiry transparency</text>
+      <text x="552" y="7884" text-anchor="middle" font-size="7.8" fill="#e9ecf2">system</text>
+      <text x="552" y="7895" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7910" text-anchor="middle" font-size="7.8" fill="#e9ecf2">refactor: improve existing AI</text>
+      <text x="552" y="7921" text-anchor="middle" font-size="7.8" fill="#e9ecf2">listing services</text>
+      <text x="552" y="7932" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7947" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add AI product recognition</text>
+      <text x="552" y="7958" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and category suggestions</text>
+      <text x="552" y="7969" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7984" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: unify AI-assisted product</text>
+      <text x="552" y="7995" text-anchor="middle" font-size="7.8" fill="#e9ecf2">listing workflow</text>
+      <text x="552" y="8006" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8021" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add AI listing quality</text>
+      <text x="552" y="8032" text-anchor="middle" font-size="7.8" fill="#e9ecf2">assistant</text>
+      <text x="552" y="8043" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8066" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="8079" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: stop workspace.svg sticking on</text>
+      <text x="552" y="8090" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day after dark</text>
+      <text x="552" y="8101" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq Ahmad</text>
+      <text x="552" y="8124" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="8137" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: close AI listing limitation</text>
+      <text x="552" y="8148" text-anchor="middle" font-size="7.8" fill="#e9ecf2">gaps</text>
+      <text x="552" y="8159" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8174" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: harden seller listing</text>
+      <text x="552" y="8185" text-anchor="middle" font-size="7.8" fill="#e9ecf2">responsive layout</text>
+      <text x="552" y="8196" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8211" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: remove incompatible seller</text>
+      <text x="552" y="8222" text-anchor="middle" font-size="7.8" fill="#e9ecf2">dynamic segment config</text>
+      <text x="552" y="8233" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8248" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: finish mobile seller listing</text>
+      <text x="552" y="8259" text-anchor="middle" font-size="7.8" fill="#e9ecf2">overflow cleanup</text>
+      <text x="552" y="8270" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8285" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: restore customer order pages</text>
+      <text x="552" y="8296" text-anchor="middle" font-size="7.8" fill="#e9ecf2">after RLS recursion</text>
+      <text x="552" y="8307" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8322" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: trigger Vercel redeploy</text>
+      <text x="552" y="8333" text-anchor="middle" font-size="7.8" fill="#e9ecf2">after Gemini env update</text>
+      <text x="552" y="8344" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8359" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: implement personal impact</text>
+      <text x="552" y="8370" text-anchor="middle" font-size="7.8" fill="#e9ecf2">calculations</text>
+      <text x="552" y="8381" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8396" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: build professional personal</text>
+      <text x="552" y="8407" text-anchor="middle" font-size="7.8" fill="#e9ecf2">impact dashboard</text>
+      <text x="552" y="8418" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8433" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add personal savings</text>
+      <text x="552" y="8444" text-anchor="middle" font-size="7.8" fill="#e9ecf2">analytics and purchase history</text>
+      <text x="552" y="8455" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8470" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add verified impact insights</text>
+      <text x="552" y="8481" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and dashboard refinements</text>
+      <text x="552" y="8492" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8507" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: stabilize personal impact</text>
+      <text x="552" y="8518" text-anchor="middle" font-size="7.8" fill="#e9ecf2">dashboard</text>
+      <text x="552" y="8529" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8544" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add Buy now under Add to cart</text>
+      <text x="552" y="8555" text-anchor="middle" font-size="7.8" fill="#e9ecf2">for one-click checkout</text>
+      <text x="552" y="8566" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8581" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add password recovery request</text>
+      <text x="552" y="8592" text-anchor="middle" font-size="7.8" fill="#e9ecf2">flow</text>
+      <text x="552" y="8603" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8618" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: implement secure password</text>
+      <text x="552" y="8629" text-anchor="middle" font-size="7.8" fill="#e9ecf2">reset flow</text>
+      <text x="552" y="8640" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8655" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: integrate account recovery</text>
+      <text x="552" y="8666" text-anchor="middle" font-size="7.8" fill="#e9ecf2">into authentication UI</text>
+      <text x="552" y="8677" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8692" text-anchor="middle" font-size="7.8" fill="#e9ecf2">merge: sync password recovery</text>
+      <text x="552" y="8703" text-anchor="middle" font-size="7.8" fill="#e9ecf2">branch with main</text>
+      <text x="552" y="8714" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent  •  MERGE</text>
+      <text x="552" y="8729" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: harden password recovery and</text>
+      <text x="552" y="8740" text-anchor="middle" font-size="7.8" fill="#e9ecf2">authentication flow</text>
+      <text x="552" y="8751" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8766" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: send password recovery to</text>
+      <text x="552" y="8777" text-anchor="middle" font-size="7.8" fill="#e9ecf2">public site, not Vercel SSO</text>
+      <text x="552" y="8788" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <line x1="484" y1="8815" x2="620" y2="8815" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="8833" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="8846" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 224 COMMITS  •  9 REPOS</text>
+      <text x="552" y="8868" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="8883" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="8903" x2="620" y2="8903" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
-        <g transform="translate(0, 7548)">
+        <g transform="translate(0, 9106)">
           <line x1="484" y1="26" x2="620" y2="26" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
       <text x="552" y="44" text-anchor="middle" font-size="7.0" fill="#f2cb62" letter-spacing="1.2">A PRODUCTION BY</text>
       <text x="552" y="59" text-anchor="middle" font-size="11.0" fill="#f3e8d4" font-weight="700" letter-spacing="1.5">ESHTIAQ AHMAD</text>
@@ -2437,13 +2557,13 @@
       <text x="552" y="1854" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-08-05  •  Eshtiaq_Ah</text>
       <text x="552" y="1869" text-anchor="middle" font-size="7.8" fill="#e9ecf2">learned variables format specifiers</text>
       <text x="552" y="1880" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-08-06  •  Eshtiaq_Ah</text>
-      <text x="552" y="1903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="1903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="1916" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Initial commit from Create Next App</text>
       <text x="552" y="1927" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
-      <text x="552" y="1950" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="1950" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="1963" text-anchor="middle" font-size="7.8" fill="#e9ecf2">build 1.00</text>
       <text x="552" y="1974" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
-      <text x="552" y="1997" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="1997" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="2010" text-anchor="middle" font-size="7.8" fill="#e9ecf2">system design, architecure and</text>
       <text x="552" y="2021" text-anchor="middle" font-size="7.8" fill="#e9ecf2">major frontend and ui ux is done</text>
       <text x="552" y="2032" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-19  •  Eshtiaq_Ah</text>
@@ -2532,7 +2652,7 @@
       <text x="552" y="3099" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="3110" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 87 commits]</text>
       <text x="552" y="3121" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-27  •  github-actions[bot]</text>
-      <text x="552" y="3144" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="3144" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="3157" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add live expiry countdown on</text>
       <text x="552" y="3168" text-anchor="middle" font-size="7.8" fill="#e9ecf2">product cards and detail</text>
       <text x="552" y="3179" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
@@ -2600,7 +2720,7 @@
       <text x="552" y="3955" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add storage bed with cat on</text>
       <text x="552" y="3966" text-anchor="middle" font-size="7.8" fill="#e9ecf2">top, fix tail animation and...</text>
       <text x="552" y="3977" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
-      <text x="552" y="4000" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4000" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="4013" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Switch Gemini default to</text>
       <text x="552" y="4024" text-anchor="middle" font-size="7.8" fill="#e9ecf2">gemini-3.8-flash for new API keys</text>
       <text x="552" y="4035" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  Eshtiaq_Ah</text>
@@ -2611,7 +2731,7 @@
       <text x="552" y="4108" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
       <text x="552" y="4119" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 114 commits]</text>
       <text x="552" y="4130" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-28  •  github-actions[bot]</text>
-      <text x="552" y="4153" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4153" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4166" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: sync GitHub repos into the</text>
       <text x="552" y="4177" text-anchor="middle" font-size="7.8" fill="#e9ecf2">portfolio automatically</text>
       <text x="552" y="4188" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2652,7 +2772,7 @@
       <text x="552" y="4631" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: add reliable hourly day/night</text>
       <text x="552" y="4642" text-anchor="middle" font-size="7.8" fill="#e9ecf2">workspace theme sync workflow</text>
       <text x="552" y="4653" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq_Ah</text>
-      <text x="552" y="4676" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4676" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4689" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: switch workspace day/night to</text>
       <text x="552" y="4700" text-anchor="middle" font-size="7.8" fill="#e9ecf2">each visitor&#x27;s local time</text>
       <text x="552" y="4711" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2662,14 +2782,14 @@
       <text x="552" y="4763" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="4774" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="4785" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
-      <text x="552" y="4808" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="4808" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="4821" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update title from &#x27;LastCall&#x27; to</text>
       <text x="552" y="4832" text-anchor="middle" font-size="7.8" fill="#e9ecf2">&#x27;Clear Cart&#x27;</text>
       <text x="552" y="4843" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
       <text x="552" y="4858" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename project and update team</text>
       <text x="552" y="4869" text-anchor="middle" font-size="7.8" fill="#e9ecf2">information</text>
       <text x="552" y="4880" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
-      <text x="552" y="4903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="4903" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="4916" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="4927" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="4938" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-29  •  Eshtiaq Ahmad</text>
@@ -2735,7 +2855,7 @@
       <text x="552" y="5698" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Harden site security: XSS escaping,</text>
       <text x="552" y="5709" text-anchor="middle" font-size="7.8" fill="#e9ecf2">consent-gated tags, safer CI</text>
       <text x="552" y="5720" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq_Ah</text>
-      <text x="552" y="5743" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="5743" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="5756" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="5767" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="5778" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-11-30  •  Eshtiaq Ahmad</text>
@@ -2777,7 +2897,7 @@
       <text x="552" y="6242" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Keep the multi-wreck picker fully</text>
       <text x="552" y="6253" text-anchor="middle" font-size="7.8" fill="#e9ecf2">on screen</text>
       <text x="552" y="6264" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq_Ah</text>
-      <text x="552" y="6287" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="6287" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="6300" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Add seller sales analytics with</text>
       <text x="552" y="6311" text-anchor="middle" font-size="7.8" fill="#e9ecf2">revenue graph</text>
       <text x="552" y="6322" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq_Ah</text>
@@ -2808,7 +2928,7 @@
       <text x="552" y="6633" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge branch &#x27;cursor/expand-admin-</text>
       <text x="552" y="6644" text-anchor="middle" font-size="7.8" fill="#e9ecf2">marketplace-control-3fd3&#x27;</text>
       <text x="552" y="6655" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Cursor Agent  •  MERGE</text>
-      <text x="552" y="6678" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">PORTFOLIO-MAIN</text>
+      <text x="552" y="6678" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
       <text x="552" y="6691" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
       <text x="552" y="6702" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
       <text x="552" y="6713" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-01  •  Eshtiaq Ahmad</text>
@@ -2824,7 +2944,7 @@
       <text x="552" y="6865" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
       <text x="552" y="6876" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
       <text x="552" y="6887" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  github-actions[bot]</text>
-      <text x="552" y="6910" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CUT-</text>
+      <text x="552" y="6910" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
       <text x="552" y="6923" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rewrite README into a clean</text>
       <text x="552" y="6934" text-anchor="middle" font-size="7.8" fill="#e9ecf2">professional project page</text>
       <text x="552" y="6945" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  Eshtiaq_Ah</text>
@@ -2851,12 +2971,132 @@
       <text x="552" y="7208" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Fix README conflict markers left</text>
       <text x="552" y="7219" text-anchor="middle" font-size="7.8" fill="#e9ecf2">from merge</text>
       <text x="552" y="7230" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  Eshtiaq_Ah</text>
-      <line x1="484" y1="7257" x2="620" y2="7257" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
-      <text x="552" y="7275" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="7288" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 187 COMMITS  •  9 REPOS</text>
-      <text x="552" y="7310" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
-      <text x="552" y="7325" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
-      <line x1="484" y1="7345" x2="620" y2="7345" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="7253" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="7266" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-update profile [9</text>
+      <text x="552" y="7277" text-anchor="middle" font-size="7.8" fill="#e9ecf2">repos, 187 commits]</text>
+      <text x="552" y="7288" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-02  •  github-actions[bot]</text>
+      <text x="552" y="7311" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ_AI</text>
+      <text x="552" y="7324" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync curated projects and</text>
+      <text x="552" y="7335" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day/night workspace SVGs</text>
+      <text x="552" y="7346" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq Ahmad</text>
+      <text x="552" y="7369" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7382" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Rename site to Clear Cart and nest</text>
+      <text x="552" y="7393" text-anchor="middle" font-size="7.8" fill="#e9ecf2">product insights under gallery</text>
+      <text x="552" y="7404" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7419" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Merge branch &#x27;cursor/rename-clear-</text>
+      <text x="552" y="7430" text-anchor="middle" font-size="7.8" fill="#e9ecf2">cart-3fd3&#x27;</text>
+      <text x="552" y="7441" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent  •  MERGE</text>
+      <text x="552" y="7456" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Update README clone URL for Clear-</text>
+      <text x="552" y="7467" text-anchor="middle" font-size="7.8" fill="#e9ecf2">Cart repository rename</text>
+      <text x="552" y="7478" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7493" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: resolve homepage featured</text>
+      <text x="552" y="7504" text-anchor="middle" font-size="7.8" fill="#e9ecf2">products loading issue</text>
+      <text x="552" y="7515" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7530" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: remove unsupported homepage</text>
+      <text x="552" y="7541" text-anchor="middle" font-size="7.8" fill="#e9ecf2">seller rating</text>
+      <text x="552" y="7552" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7567" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: correct homepage impact</text>
+      <text x="552" y="7578" text-anchor="middle" font-size="7.8" fill="#e9ecf2">statistics</text>
+      <text x="552" y="7589" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7604" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: audit and correct</text>
+      <text x="552" y="7615" text-anchor="middle" font-size="7.8" fill="#e9ecf2">environmental impact claims</text>
+      <text x="552" y="7626" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7641" text-anchor="middle" font-size="7.8" fill="#e9ecf2">docs: clarify service-role key for</text>
+      <text x="552" y="7652" text-anchor="middle" font-size="7.8" fill="#e9ecf2">homepage impact stats</text>
+      <text x="552" y="7663" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7686" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">WRECHSHIP</text>
+      <text x="552" y="7699" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: auto-ingest newly documented</text>
+      <text x="552" y="7710" text-anchor="middle" font-size="7.8" fill="#e9ecf2">shipwrecks</text>
+      <text x="552" y="7721" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq_Ah</text>
+      <text x="552" y="7744" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7757" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add smart rescue engine for</text>
+      <text x="552" y="7768" text-anchor="middle" font-size="7.8" fill="#e9ecf2">sellers</text>
+      <text x="552" y="7779" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7802" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="7815" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: sync workspace day/night</text>
+      <text x="552" y="7826" text-anchor="middle" font-size="7.8" fill="#e9ecf2">theme</text>
+      <text x="552" y="7837" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  github-actions[bot]</text>
+      <text x="552" y="7860" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="7873" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add expiry transparency</text>
+      <text x="552" y="7884" text-anchor="middle" font-size="7.8" fill="#e9ecf2">system</text>
+      <text x="552" y="7895" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7910" text-anchor="middle" font-size="7.8" fill="#e9ecf2">refactor: improve existing AI</text>
+      <text x="552" y="7921" text-anchor="middle" font-size="7.8" fill="#e9ecf2">listing services</text>
+      <text x="552" y="7932" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7947" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add AI product recognition</text>
+      <text x="552" y="7958" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and category suggestions</text>
+      <text x="552" y="7969" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="7984" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: unify AI-assisted product</text>
+      <text x="552" y="7995" text-anchor="middle" font-size="7.8" fill="#e9ecf2">listing workflow</text>
+      <text x="552" y="8006" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8021" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add AI listing quality</text>
+      <text x="552" y="8032" text-anchor="middle" font-size="7.8" fill="#e9ecf2">assistant</text>
+      <text x="552" y="8043" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8066" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">ESHTIAQ-A</text>
+      <text x="552" y="8079" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: stop workspace.svg sticking on</text>
+      <text x="552" y="8090" text-anchor="middle" font-size="7.8" fill="#e9ecf2">day after dark</text>
+      <text x="552" y="8101" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Eshtiaq Ahmad</text>
+      <text x="552" y="8124" text-anchor="middle" font-size="8.5" fill="#93c8b2" font-weight="700" letter-spacing="0.8">CLEAR-CART</text>
+      <text x="552" y="8137" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: close AI listing limitation</text>
+      <text x="552" y="8148" text-anchor="middle" font-size="7.8" fill="#e9ecf2">gaps</text>
+      <text x="552" y="8159" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8174" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: harden seller listing</text>
+      <text x="552" y="8185" text-anchor="middle" font-size="7.8" fill="#e9ecf2">responsive layout</text>
+      <text x="552" y="8196" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8211" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: remove incompatible seller</text>
+      <text x="552" y="8222" text-anchor="middle" font-size="7.8" fill="#e9ecf2">dynamic segment config</text>
+      <text x="552" y="8233" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8248" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: finish mobile seller listing</text>
+      <text x="552" y="8259" text-anchor="middle" font-size="7.8" fill="#e9ecf2">overflow cleanup</text>
+      <text x="552" y="8270" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8285" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: restore customer order pages</text>
+      <text x="552" y="8296" text-anchor="middle" font-size="7.8" fill="#e9ecf2">after RLS recursion</text>
+      <text x="552" y="8307" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8322" text-anchor="middle" font-size="7.8" fill="#e9ecf2">chore: trigger Vercel redeploy</text>
+      <text x="552" y="8333" text-anchor="middle" font-size="7.8" fill="#e9ecf2">after Gemini env update</text>
+      <text x="552" y="8344" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8359" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: implement personal impact</text>
+      <text x="552" y="8370" text-anchor="middle" font-size="7.8" fill="#e9ecf2">calculations</text>
+      <text x="552" y="8381" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8396" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: build professional personal</text>
+      <text x="552" y="8407" text-anchor="middle" font-size="7.8" fill="#e9ecf2">impact dashboard</text>
+      <text x="552" y="8418" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8433" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add personal savings</text>
+      <text x="552" y="8444" text-anchor="middle" font-size="7.8" fill="#e9ecf2">analytics and purchase history</text>
+      <text x="552" y="8455" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8470" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add verified impact insights</text>
+      <text x="552" y="8481" text-anchor="middle" font-size="7.8" fill="#e9ecf2">and dashboard refinements</text>
+      <text x="552" y="8492" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8507" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: stabilize personal impact</text>
+      <text x="552" y="8518" text-anchor="middle" font-size="7.8" fill="#e9ecf2">dashboard</text>
+      <text x="552" y="8529" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8544" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add Buy now under Add to cart</text>
+      <text x="552" y="8555" text-anchor="middle" font-size="7.8" fill="#e9ecf2">for one-click checkout</text>
+      <text x="552" y="8566" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8581" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: add password recovery request</text>
+      <text x="552" y="8592" text-anchor="middle" font-size="7.8" fill="#e9ecf2">flow</text>
+      <text x="552" y="8603" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8618" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: implement secure password</text>
+      <text x="552" y="8629" text-anchor="middle" font-size="7.8" fill="#e9ecf2">reset flow</text>
+      <text x="552" y="8640" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8655" text-anchor="middle" font-size="7.8" fill="#e9ecf2">feat: integrate account recovery</text>
+      <text x="552" y="8666" text-anchor="middle" font-size="7.8" fill="#e9ecf2">into authentication UI</text>
+      <text x="552" y="8677" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8692" text-anchor="middle" font-size="7.8" fill="#e9ecf2">merge: sync password recovery</text>
+      <text x="552" y="8703" text-anchor="middle" font-size="7.8" fill="#e9ecf2">branch with main</text>
+      <text x="552" y="8714" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent  •  MERGE</text>
+      <text x="552" y="8729" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: harden password recovery and</text>
+      <text x="552" y="8740" text-anchor="middle" font-size="7.8" fill="#e9ecf2">authentication flow</text>
+      <text x="552" y="8751" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <text x="552" y="8766" text-anchor="middle" font-size="7.8" fill="#e9ecf2">fix: send password recovery to</text>
+      <text x="552" y="8777" text-anchor="middle" font-size="7.8" fill="#e9ecf2">public site, not Vercel SSO</text>
+      <text x="552" y="8788" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-12-03  •  Cursor Agent</text>
+      <line x1="484" y1="8815" x2="620" y2="8815" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
+      <text x="552" y="8833" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
+      <text x="552" y="8846" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 224 COMMITS  •  9 REPOS</text>
+      <text x="552" y="8868" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
+      <text x="552" y="8883" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
+      <line x1="484" y1="8903" x2="620" y2="8903" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
         </g>
       </g>
       <rect x="429" y="132" width="246" height="14" fill="url(#screen-top-fade)" />

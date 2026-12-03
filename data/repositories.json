@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T17:48:52Z",
+  "generated_at": "2026-12-03T19:56:44Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
   "total_public_repositories": 9,
@@ -8,56 +8,6 @@
   "archived_repositories": 0,
   "collection_warnings": [],
   "repositories": [
-    {
-      "repository_id": 1464469266,
-      "name": "Clear-Cut-",
-      "full_name": "Eshtiaq-a/Clear-Cut-",
-      "description": "a platform where you can see discounted products from many companies around the globe",
-      "primary_language": "TypeScript",
-      "languages": {
-        "TypeScript": 417171,
-        "PLpgSQL": 90976,
-        "CSS": 65779,
-        "JavaScript": 465
-      },
-      "stars": 0,
-      "forks": 0,
-      "html_url": "https://github.com/Eshtiaq-a/Clear-Cut-",
-      "homepage": "https://clear-cut-seven.vercel.app",
-      "archived": false,
-      "is_fork": false,
-      "is_empty": false,
-      "size_kb": 2886,
-      "default_branch": "main",
-      "topics": [],
-      "created_at": "2026-11-19T17:38:53Z",
-      "updated_at": "2026-11-20T09:10:53Z",
-      "pushed_at": "2026-12-02T06:43:26Z"
-    },
-    {
-      "repository_id": 1473362581,
-      "name": "Eshtiaq-a",
-      "full_name": "Eshtiaq-a/Eshtiaq-a",
-      "description": null,
-      "primary_language": "Python",
-      "languages": {
-        "Python": 441761,
-        "CSS": 3622
-      },
-      "stars": 0,
-      "forks": 0,
-      "html_url": "https://github.com/Eshtiaq-a/Eshtiaq-a",
-      "homepage": null,
-      "archived": false,
-      "is_fork": false,
-      "is_empty": false,
-      "size_kb": 1053,
-      "default_branch": "main",
-      "topics": [],
-      "created_at": "2026-11-26T15:45:28Z",
-      "updated_at": "2026-11-26T16:49:28Z",
-      "pushed_at": "2026-12-02T04:37:34Z"
-    },
     {
       "repository_id": 1310903603,
       "name": "Wrechship",
@@ -70,14 +20,14 @@
         "JavaScript": 20960,
         "CSS": 11392
       },
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "html_url": "https://github.com/Eshtiaq-a/Wrechship",
       "homepage": "https://www.wreckship.me/",
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 10787,
+      "size_kb": 10808,
       "default_branch": "main",
       "topics": [
         "ship",
@@ -85,13 +35,63 @@
         "shipping"
       ],
       "created_at": "2026-07-24T10:12:50Z",
-      "updated_at": "2026-11-30T11:33:25Z",
-      "pushed_at": "2026-12-01T23:53:25Z"
+      "updated_at": "2026-12-03T05:41:26Z",
+      "pushed_at": "2026-12-03T05:01:47Z"
+    },
+    {
+      "repository_id": 1464469266,
+      "name": "Clear-Cart",
+      "full_name": "Eshtiaq-a/Clear-Cart",
+      "description": "a platform where you can see discounted products from many companies around the globe",
+      "primary_language": "TypeScript",
+      "languages": {
+        "TypeScript": 646302,
+        "PLpgSQL": 94378,
+        "CSS": 91081,
+        "JavaScript": 465
+      },
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/Eshtiaq-a/Clear-Cart",
+      "homepage": "https://clear-cut-seven.vercel.app",
+      "archived": false,
+      "is_fork": false,
+      "is_empty": false,
+      "size_kb": 3158,
+      "default_branch": "main",
+      "topics": [],
+      "created_at": "2026-11-19T17:38:53Z",
+      "updated_at": "2026-12-03T04:01:27Z",
+      "pushed_at": "2026-12-03T18:25:39Z"
+    },
+    {
+      "repository_id": 1473362581,
+      "name": "Eshtiaq-a",
+      "full_name": "Eshtiaq-a/Eshtiaq-a",
+      "description": null,
+      "primary_language": "Python",
+      "languages": {
+        "Python": 448348,
+        "CSS": 3622
+      },
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/Eshtiaq-a/Eshtiaq-a",
+      "homepage": null,
+      "archived": false,
+      "is_fork": false,
+      "is_empty": false,
+      "size_kb": 1197,
+      "default_branch": "main",
+      "topics": [],
+      "created_at": "2026-11-26T15:45:28Z",
+      "updated_at": "2026-11-26T16:49:28Z",
+      "pushed_at": "2026-12-03T17:18:48Z"
     },
     {
       "repository_id": 1464649376,
-      "name": "Portfolio-main",
-      "full_name": "Eshtiaq-a/Portfolio-main",
+      "name": "Eshtiaq_Ai",
+      "full_name": "Eshtiaq-a/Eshtiaq_Ai",
       "description": "this is my portfolio site where ill be sharing my works",
       "primary_language": "TypeScript",
       "languages": {
@@ -102,17 +102,17 @@
       },
       "stars": 0,
       "forks": 0,
-      "html_url": "https://github.com/Eshtiaq-a/Portfolio-main",
+      "html_url": "https://github.com/Eshtiaq-a/Eshtiaq_Ai",
       "homepage": "https://portfolio-main-gilt-nu.vercel.app",
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 22772,
+      "size_kb": 22778,
       "default_branch": "main",
       "topics": [],
       "created_at": "2026-11-19T20:49:27Z",
-      "updated_at": "2026-11-19T21:10:19Z",
-      "pushed_at": "2026-12-01T19:27:15Z"
+      "updated_at": "2026-12-03T04:00:50Z",
+      "pushed_at": "2026-12-03T00:37:14Z"
     },
     {
       "repository_id": 1474232360,
