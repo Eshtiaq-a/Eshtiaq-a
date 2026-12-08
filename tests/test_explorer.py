@@ -131,8 +131,8 @@ class ExplorerAndReadmeTests(unittest.TestCase):
                 "archived": False,
                 "is_fork": False,
                 "is_empty": False,
-                "updated_at": "2026-12-05T12:00:00Z",
-                "pushed_at": "2026-12-05T12:00:00Z",
+                "updated_at": "2099-01-01T12:00:00Z",
+                "pushed_at": "2099-01-01T12:00:00Z",
             }
         )
         base_count = len(self.repos_data["repositories"])
