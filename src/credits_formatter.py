@@ -6,11 +6,16 @@ import html
 import re
 import textwrap
 from dataclasses import dataclass
+from datetime import datetime
 from typing import Any
 
 from src.config import MONITOR_SCREEN_BOX, WORKSPACE_PALETTE
 
 CONTROL_CHARS_RE = re.compile(r"[\x00-\x1f\x7f]")
+_BOT_MAINTENANCE_PREFIXES = (
+    "chore: sync workspace day/night theme",
+    "chore: auto-update profile",
+)
 
 
 @dataclass(frozen=True)
@@ -50,6 +55,28 @@ def _extract_display_fields(commit: dict[str, Any]) -> tuple[str, str, str, str,
 
     is_merge = bool(commit.get("is_merge", False))
     return repo_name, msg_display, date_str, author_str, is_merge
+
+
+def _parse_commit_timestamp(commit: dict[str, Any]) -> float:
+    raw = str(commit.get("committed_at") or commit.get("commit_date") or "").strip()
+    if not raw:
+        return 0.0
+    try:
+        return datetime.fromisoformat(raw.replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return 0.0
+
+
+def _is_bot_maintenance_commit(commit: dict[str, Any]) -> bool:
+    author_login = str(commit.get("author_login") or "").strip().lower()
+    author_name = str(commit.get("author_name") or commit.get("author") or "").strip().lower()
+    if author_login == "github-actions[bot]" or author_name == "github-actions[bot]":
+        return True
+    first_line = next(
+        (ln.strip().lower() for ln in str(commit.get("commit_message") or commit.get("message") or "").splitlines() if ln.strip()),
+        "",
+    )
+    return any(first_line.startswith(prefix) for prefix in _BOT_MAINTENANCE_PREFIXES)
 
 
 def build_credit_sequence(
@@ -117,7 +144,10 @@ def build_credit_sequence(
     lines.append(CreditLine("rule", "", y, color=WORKSPACE_PALETTE["credit_divider"]))
     y += 46
 
-    repo_names_seen: set[str] = set()
+    repo_names_seen: set[str] = {
+        clean_text(str(c.get("repository_name") or c.get("repo_name") or "unknown-repo"))
+        for c in commits
+    }
     if not commits:
         lines.append(
             CreditLine(
@@ -130,11 +160,21 @@ def build_credit_sequence(
         )
         y += 24
     else:
-        # Chronological Credit Roll Grouped by Consecutive Repository
+        # Show newest human/feature commits first so recent pushes appear on screen within seconds.
+        non_bot_commits = [c for c in commits if not _is_bot_maintenance_commit(c)]
+        display_commits = non_bot_commits if non_bot_commits else commits
+        ordered_for_display = [
+            commit
+            for _, commit in sorted(
+                enumerate(display_commits),
+                key=lambda pair: (_parse_commit_timestamp(pair[1]), pair[0]),
+                reverse=True,
+            )
+        ]
+        # Reverse-Chronological Credit Roll Grouped by Consecutive Repository
         current_repo: str | None = None
-        for commit in commits:
+        for commit in ordered_for_display:
             repo_name, msg_display, date_str, author_str, is_merge = _extract_display_fields(commit)
-            repo_names_seen.add(repo_name)
             if repo_name != current_repo:
                 if current_repo is not None:
                     y += 8

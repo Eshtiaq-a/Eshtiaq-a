@@ -12,7 +12,11 @@ from pathlib import Path
 from src.config import SAMPLE_COMMITS_PATH, load_profile_config
 from src.credits_formatter import build_credit_sequence
 from src.gif_workspace import compute_gif_fallback_plan
-from src.svg_workspace import build_workspace_svg, generate_workspace_svg_file
+from src.svg_workspace import (
+    build_standalone_workspace_html,
+    build_workspace_svg,
+    generate_workspace_svg_file,
+)
 from src.validators import validate_commits_payload, validate_svg_document
 from src.workspace_scene import resolve_is_daytime, theme_cycle_offset_sec
 
@@ -141,6 +145,15 @@ class WorkspaceSvgTests(unittest.TestCase):
 
         # <clipPath id="win-sky-clip"> lives inside <defs> and cat tail pivots continuously around its root
         self.assertLess(day_svg.index('id="win-sky-clip"'), day_svg.index("</defs>"))
+
+        # Standalone visitor-timezone HTML embeds both scenes & switches by visitor browser local hour (6 AM - 6 PM)
+        standalone_html = build_standalone_workspace_html(day_svg, night_svg, "Eshtiaq-a")
+        self.assertIn('<template id="tpl-day">', standalone_html)
+        self.assertIn('<template id="tpl-night">', standalone_html)
+        self.assertIn("now.getHours()", standalone_html)
+        self.assertIn("hour >= 6 && hour < 18", standalone_html)
+        self.assertIn('href="city.html"', standalone_html)
+        self.assertIn('href="index.html"', standalone_html)
         self.assertIn("transform-box: fill-box;", day_svg)
         self.assertIn("transform-origin: 100% 50%;", day_svg)
 
@@ -172,6 +185,52 @@ class WorkspaceSvgTests(unittest.TestCase):
         self.assertIn("animation-delay:", auto_night)
         self.assertIn("opacity: 0;", auto_night)  # day layer static opacity at night
         self.assertIn("opacity: 1;", auto_night)  # night layer static opacity at night
+
+    def test_credit_sequence_displays_newest_commits_first_and_filters_bot_sync_noise(self) -> None:
+        payload = {
+            "schema_version": "1.0.0",
+            "generated_at": "2026-12-08T00:00:00Z",
+            "username": "Eshtiaq-a",
+            "is_sample_data": False,
+            "commits": [
+                {
+                    "repository_id": 1,
+                    "repository_name": "older-repo",
+                    "commit_sha": "111",
+                    "commit_message": "init: ancient commit",
+                    "author_name": "Eshtiaq Ahmad",
+                    "author_login": "Eshtiaq-a",
+                    "committed_at": "2026-01-10T10:00:00Z",
+                },
+                {
+                    "repository_id": 2,
+                    "repository_name": "Eshtiaq-a",
+                    "commit_sha": "222",
+                    "commit_message": "chore: sync workspace day/night theme (day)",
+                    "author_name": "github-actions[bot]",
+                    "author_login": "github-actions[bot]",
+                    "committed_at": "2026-12-08T04:00:00Z",
+                },
+                {
+                    "repository_id": 3,
+                    "repository_name": "fresh-repo",
+                    "commit_sha": "333",
+                    "commit_message": "feat: brand new feature",
+                    "author_name": "Eshtiaq Ahmad",
+                    "author_login": "Eshtiaq-a",
+                    "committed_at": "2026-12-07T18:00:00Z",
+                },
+            ],
+        }
+        lines, _, _ = build_credit_sequence(payload)
+        texts = [ln.text for ln in lines if ln.text]
+        joined = "\n".join(texts)
+
+        self.assertIn("FRESH-REPO", texts)
+        self.assertIn("OLDER-REPO", texts)
+        self.assertLess(texts.index("FRESH-REPO"), texts.index("OLDER-REPO"))
+        self.assertNotIn("chore: sync workspace day/night theme (day)", joined)
+        self.assertIn("CAST: 3 COMMITS  •  3 REPOS", joined)
 
 
 if __name__ == "__main__":

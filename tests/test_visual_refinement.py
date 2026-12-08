@@ -33,8 +33,15 @@ class VisualRefinementAndGalaxyTests(unittest.TestCase):
         svg = build_workspace_svg(self.commits_data, self.config)
         validate_svg_document(svg)
 
-        # Verify movie credits remain intact and real commits render
-        for token in ("@keyframes scrollCredits", "#credits-track", "CLEAR-CUT-", "THE JOURNEY CONTINUES."):
+        # Verify movie credits remain intact and real commits render (newest-first, matching commits.json)
+        expected_tokens = ["@keyframes scrollCredits", "#credits-track", "THE JOURNEY CONTINUES."]
+        if self.commits_data.get("commits"):
+            newest_repo = max(
+                self.commits_data["commits"],
+                key=lambda c: str(c.get("committed_at") or ""),
+            )["repository_name"]
+            expected_tokens.append(newest_repo.upper()[:28])
+        for token in expected_tokens:
             self.assertIn(token, svg)
 
         # Verify secondary subtle animations & static prefers-reduced-motion fallback exist
@@ -75,7 +82,9 @@ class VisualRefinementAndGalaxyTests(unittest.TestCase):
         self.assertIn("REPO GALAXY", svg)
         self.assertIn("@Eshtiaq-a", svg)
         self.assertIn("ARM / LANGUAGE", svg)
-        self.assertIn("stash-money-manager", svg)
+        for node in galaxy.nodes:
+            if node.show_label:
+                self.assertIn(node.display_label, svg)
         self.assertNotIn("=-cc**sss", svg)
         self.assertIn("gxCoreSpin", svg)
         self.assertIn("prefers-reduced-motion: reduce", svg)
@@ -106,26 +115,28 @@ class VisualRefinementAndGalaxyTests(unittest.TestCase):
         extended_repos["total_public_repositories"] = len(extended_repos["repositories"])
 
         base_count = len(self.repos_data["repositories"])
+        base_stars = sum(int(r.get("stars") or 0) for r in self.repos_data["repositories"])
         model_added = build_neofetch_model(self.profile_data, extended_repos, self.commits_data, self.config_raw)
         self.assertEqual(model_added.galaxy.repo_count, base_count + 1)
-        self.assertEqual(model_added.galaxy.total_stars, 42)
+        self.assertEqual(model_added.galaxy.total_stars, base_stars + 42)
         names_added = {n.name for n in model_added.galaxy.nodes}
         self.assertIn("quantum-search-engine", names_added)
 
         svg_added = build_neofetch_svg(model_added)
         validate_svg_document(svg_added)
         self.assertIn("quantum-search-engine", svg_added)
-        self.assertIn("42 Stars", svg_added)
+        self.assertIn(f"{base_stars + 42} Stars", svg_added)
 
         # Removing a repo removes it cleanly from the galaxy
         shrunk_repos = copy.deepcopy(self.repos_data)
+        removed_name = shrunk_repos["repositories"][-1]["name"]
         shrunk_repos["repositories"] = [
-            r for r in shrunk_repos["repositories"] if r["name"] != "test"
+            r for r in shrunk_repos["repositories"] if r["name"] != removed_name
         ]
         shrunk_repos["total_public_repositories"] = len(shrunk_repos["repositories"])
         model_removed = build_neofetch_model(self.profile_data, shrunk_repos, self.commits_data, self.config_raw)
         self.assertEqual(model_removed.galaxy.repo_count, base_count - 1)
-        self.assertNotIn("test", {n.name for n in model_removed.galaxy.nodes})
+        self.assertNotIn(removed_name, {n.name for n in model_removed.galaxy.nodes})
 
     def test_zero_star_min_size_distinct_language_colors_and_missing_fields(self) -> None:
         self.assertGreaterEqual(compute_node_radius(0), 4.0)

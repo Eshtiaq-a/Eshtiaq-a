@@ -73,7 +73,7 @@ def build_standalone_city_html(city_svg: str, username: str) -> str:
       <span>Intensity: <strong id="ins-level">—</strong></span>
       <span>Calendar: <strong id="ins-week">—</strong></span>
     </div>
-    <p class="hint">Supports mouse hover, touch tap, and Tab keyboard focus · <a href="index.html">Repo Galaxy</a> · <a href="https://github.com/{safe_user}">@{safe_user} on GitHub</a></p>
+    <p class="hint">Supports mouse hover, touch tap, and Tab keyboard focus · <a href="workspace.html">Local-Time Room</a> · <a href="index.html">Repo Galaxy</a> · <a href="https://github.com/{safe_user}">@{safe_user} on GitHub</a></p>
   </main>
   <script>
     (function () {{

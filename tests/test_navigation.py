@@ -296,7 +296,8 @@ class ProjectExplorerAndGalaxyNavigationTests(unittest.TestCase):
             self.assertIn(marker, galaxy_svg)
         standalone_html = build_standalone_galaxy_html(galaxy_svg, "Eshtiaq-a")
         self.assertIn('class="gx-repo-link"', standalone_html)
-        self.assertIn("https://github.com/Eshtiaq-a/Wrechship", standalone_html)
+        if neofetch_model.galaxy.nodes and neofetch_model.galaxy.nodes[0].html_url:
+            self.assertIn(neofetch_model.galaxy.nodes[0].html_url, standalone_html)
 
         # Deterministic README output
         readme_repeat = build_readme_markdown(

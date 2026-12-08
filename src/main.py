@@ -23,6 +23,7 @@ from src.config import (
     REPO_GALAXY_PAGES_HTML_PATH,
     REPOS_CARDS_DIR,
     REPOSITORIES_PATH,
+    WORKSPACE_PAGES_HTML_PATH,
     WORKSPACE_SVG_PATH,
     atomic_write_text,
     load_profile_config,
@@ -42,7 +43,7 @@ from src.stats_builder import build_profile_data_payload, write_profile_data_jso
 from src.svg_city import write_standalone_city_page
 from src.svg_explorer import write_explorer_slices
 from src.svg_neofetch import build_neofetch_svg, write_repo_galaxy_cards, write_standalone_galaxy_page
-from src.svg_workspace import build_workspace_svg
+from src.svg_workspace import build_workspace_svg, write_standalone_workspace_page
 from src.validators import (
     validate_commits_payload,
     validate_contributions_payload,
@@ -83,6 +84,18 @@ def _render_and_validate_profile_assets(
 
     workspace_svg = build_workspace_svg(commits_payload, profile_cfg, theme=workspace_theme)
     validate_svg_document(workspace_svg)
+    workspace_day_svg = (
+        workspace_svg
+        if workspace_theme == "day"
+        else build_workspace_svg(commits_payload, profile_cfg, theme="day")
+    )
+    workspace_night_svg = (
+        workspace_svg
+        if workspace_theme == "night"
+        else build_workspace_svg(commits_payload, profile_cfg, theme="night")
+    )
+    validate_svg_document(workspace_day_svg)
+    validate_svg_document(workspace_night_svg)
 
     neofetch_model = build_neofetch_model(
         profile_data=profile_payload,
@@ -124,6 +137,8 @@ def _render_and_validate_profile_assets(
 
     return {
         "workspace_svg": workspace_svg,
+        "workspace_day_svg": workspace_day_svg,
+        "workspace_night_svg": workspace_night_svg,
         "neofetch_svg": neofetch_svg,
         "neofetch_model": neofetch_model,
         "repo_cards": repo_cards,
@@ -196,6 +211,17 @@ def _resolve_city_pages_path(
     return None
 
 
+def _resolve_workspace_pages_path(
+    workspace_pages_path: Path | None,
+    readme_path: Path | None,
+) -> Path | None:
+    if workspace_pages_path is not None:
+        return workspace_pages_path
+    if readme_path == README_PATH:
+        return WORKSPACE_PAGES_HTML_PATH
+    return None
+
+
 def run_phase2_pipeline(
     config_path: Path = CONFIG_PATH,
     repositories_path: Path = REPOSITORIES_PATH,
@@ -203,6 +229,7 @@ def run_phase2_pipeline(
     profile_data_path: Path = PROFILE_DATA_PATH,
     contributions_path: Path | None = None,
     workspace_svg_path: Path = WORKSPACE_SVG_PATH,
+    workspace_pages_path: Path | None = None,
     neofetch_svg_path: Path | None = None,
     repo_cards_dir: Path | None = None,
     galaxy_pages_path: Path | None = None,
@@ -260,6 +287,7 @@ def run_phase2_pipeline(
     effective_pages_path = _resolve_galaxy_pages_path(galaxy_pages_path, readme_path)
     effective_city_svg_path = _resolve_city_svg_path(contribution_city_svg_path, readme_path)
     effective_city_pages_path = _resolve_city_pages_path(city_pages_path, readme_path)
+    effective_workspace_pages_path = _resolve_workspace_pages_path(workspace_pages_path, readme_path)
 
     if not dry_run:
         write_repositories_json(repos_payload, repositories_path)
@@ -267,6 +295,13 @@ def run_phase2_pipeline(
         write_profile_data_json(profile_payload, profile_data_path)
         write_contributions_json(contributions_payload, effective_contributions_path)
         atomic_write_text(workspace_svg_path, rendered["workspace_svg"])
+        if effective_workspace_pages_path is not None:
+            write_standalone_workspace_page(
+                rendered["workspace_day_svg"],
+                rendered["workspace_night_svg"],
+                profile_cfg.username,
+                output_path=effective_workspace_pages_path,
+            )
         if neofetch_svg_path is not None:
             atomic_write_text(neofetch_svg_path, rendered["neofetch_svg"])
         if effective_cards_dir is not None:
@@ -316,6 +351,7 @@ def run_full_profile_pipeline(
     profile_data_path: Path = PROFILE_DATA_PATH,
     contributions_path: Path | None = None,
     workspace_svg_path: Path = WORKSPACE_SVG_PATH,
+    workspace_pages_path: Path | None = None,
     neofetch_svg_path: Path = NEOFETCH_SVG_PATH,
     repo_cards_dir: Path | None = None,
     galaxy_pages_path: Path | None = None,
@@ -341,6 +377,7 @@ def run_full_profile_pipeline(
             profile_data_path=profile_data_path,
             contributions_path=contributions_path,
             workspace_svg_path=workspace_svg_path,
+            workspace_pages_path=workspace_pages_path,
             neofetch_svg_path=neofetch_svg_path,
             repo_cards_dir=repo_cards_dir,
             galaxy_pages_path=galaxy_pages_path,
@@ -388,11 +425,19 @@ def run_full_profile_pipeline(
     effective_pages_path = _resolve_galaxy_pages_path(galaxy_pages_path, readme_path)
     effective_city_svg_path = _resolve_city_svg_path(contribution_city_svg_path, readme_path)
     effective_city_pages_path = _resolve_city_pages_path(city_pages_path, readme_path)
+    effective_workspace_pages_path = _resolve_workspace_pages_path(workspace_pages_path, readme_path)
 
     if not dry_run:
         if not effective_contributions_path.exists():
             write_contributions_json(contributions_payload, effective_contributions_path)
         atomic_write_text(workspace_svg_path, rendered["workspace_svg"])
+        if effective_workspace_pages_path is not None:
+            write_standalone_workspace_page(
+                rendered["workspace_day_svg"],
+                rendered["workspace_night_svg"],
+                profile_cfg.username,
+                output_path=effective_workspace_pages_path,
+            )
         atomic_write_text(neofetch_svg_path, rendered["neofetch_svg"])
         if effective_cards_dir is not None:
             write_repo_galaxy_cards(rendered["neofetch_model"].galaxy, cards_dir=effective_cards_dir)

@@ -57,7 +57,8 @@ class ExplorerAndReadmeTests(unittest.TestCase):
         for repo in self.repos_data["repositories"]:
             self.assertIn(repo["html_url"], svg)
             self.assertIn(repo["name"], svg)
-        self.assertIn("stash-money-manager/", svg)
+        for row in model.rows:
+            self.assertIn(row.display_name, svg)
 
         # Default updated sorting places most recently updated repository first
         expected_order = [
@@ -147,14 +148,15 @@ class ExplorerAndReadmeTests(unittest.TestCase):
         self.assertIn("+1", svg_added)
 
         removed_repos = copy.deepcopy(added_repos)
+        removed_target = self.repos_data["repositories"][-1]
         removed_repos["repositories"] = [
-            r for r in removed_repos["repositories"] if r["name"] != "test"
+            r for r in removed_repos["repositories"] if r["name"] != removed_target["name"]
         ]
         model_removed = build_explorer_model(removed_repos, self.commits_data, self.config_raw)
         svg_removed = build_explorer_svg(model_removed)
         validate_svg_document(svg_removed)
         self.assertEqual(model_removed.total_repositories, base_count)
-        self.assertNotIn("https://github.com/Eshtiaq-a/test", svg_removed)
+        self.assertNotIn(removed_target["html_url"], svg_removed)
 
     def test_missing_fields_escaping_long_descriptions_empty_dataset_and_compact_layout(self) -> None:
         # Unknown language returns neutral DIR badge without crashing

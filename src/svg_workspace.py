@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 from datetime import datetime
 from pathlib import Path
@@ -404,6 +405,157 @@ def generate_workspace_svg_file(
     payload = json.loads(source_path.read_text(encoding="utf-8"))
     svg_text = build_workspace_svg(payload, config, theme=theme)
     return atomic_write_text(output_path, svg_text)
+
+
+def build_standalone_workspace_html(
+    day_svg: str,
+    night_svg: str,
+    username: str,
+) -> str:
+    """Render standalone GitHub Pages HTML switching Day/Night by each visitor's local clock."""
+    safe_user = html.escape(username or "Eshtiaq-a", quote=True)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{safe_user} — Local-Timezone Pixel Workspace</title>
+  <style>
+    :root {{ color-scheme: dark; }}
+    body {{
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #080c18;
+      color: #dce6ff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      padding: 20px;
+      box-sizing: border-box;
+    }}
+    main {{ width: min(100%, 1040px); }}
+    #ws-stage svg {{ width: 100%; height: auto; display: block; }}
+    .controls {{
+      margin-top: 12px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: #0d1324;
+      border: 1px solid #243a6b;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+    }}
+    .controls strong {{ color: #7ef9ff; }}
+    .btn-group {{ display: flex; gap: 6px; }}
+    .mode-btn {{
+      background: #121c36;
+      color: #b8c4db;
+      border: 1px solid #2a3c70;
+      border-radius: 5px;
+      padding: 5px 10px;
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }}
+    .mode-btn[aria-pressed="true"] {{
+      background: #1b3664;
+      color: #7ef9ff;
+      border-color: #5aa9ff;
+    }}
+    .hint {{
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      color: #8b96ad;
+    }}
+    .hint a {{ color: #5aa9ff; text-decoration: none; }}
+    .hint a:hover {{ text-decoration: underline; }}
+  </style>
+</head>
+<body>
+  <main>
+    <div id="ws-stage" aria-live="polite"></div>
+    <template id="tpl-day">{day_svg}</template>
+    <template id="tpl-night">{night_svg}</template>
+
+    <div class="controls">
+      <span>Visitor Local Time: <strong id="ws-clock">Detecting...</strong> · Active Scene: <strong id="ws-mode-label">Auto</strong></span>
+      <div class="btn-group" role="group" aria-label="Workspace lighting mode">
+        <button type="button" class="mode-btn" data-mode="auto" aria-pressed="true">Auto (6 AM / 6 PM)</button>
+        <button type="button" class="mode-btn" data-mode="day" aria-pressed="false">Day</button>
+        <button type="button" class="mode-btn" data-mode="night" aria-pressed="false">Night</button>
+      </div>
+    </div>
+    <p class="hint">Switches automatically between sunny Day (06:00–17:59) and cozy Night (18:00–05:59) in your browser's local timezone · <a href="index.html">Repo Galaxy</a> · <a href="city.html">3D Contribution City</a> · <a href="https://github.com/{safe_user}">@{safe_user} on GitHub</a></p>
+  </main>
+  <script>
+    (function () {{
+      var stage = document.getElementById("ws-stage");
+      var clockEl = document.getElementById("ws-clock");
+      var modeLabel = document.getElementById("ws-mode-label");
+      var tplDay = document.getElementById("tpl-day");
+      var tplNight = document.getElementById("tpl-night");
+      var buttons = document.querySelectorAll(".mode-btn");
+      var overrideMode = "auto";
+      var renderedTheme = "";
+
+      function resolveIsDay(now) {{
+        if (overrideMode === "day") return true;
+        if (overrideMode === "night") return false;
+        var hour = now.getHours();
+        return hour >= 6 && hour < 18;
+      }}
+
+      function updateScene() {{
+        var now = new Date();
+        var tz = "";
+        try {{
+          tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+        }} catch (e) {{}}
+        var timeStr = now.toLocaleTimeString([], {{ hour: "2-digit", minute: "2-digit" }});
+        clockEl.textContent = tz ? timeStr + " (" + tz + ")" : timeStr;
+
+        var isDay = resolveIsDay(now);
+        var targetTheme = isDay ? "day" : "night";
+        modeLabel.textContent = (isDay ? "Day (Sunny, Lamp Off)" : "Night (Stars, Lamp On)") + (overrideMode === "auto" ? " · Auto" : " · Manual");
+
+        if (renderedTheme !== targetTheme) {{
+          renderedTheme = targetTheme;
+          var tpl = isDay ? tplDay : tplNight;
+          stage.replaceChildren(tpl.content.cloneNode(true));
+        }}
+      }}
+
+      for (var i = 0; i < buttons.length; i++) {{
+        buttons[i].addEventListener("click", function () {{
+          overrideMode = this.getAttribute("data-mode") || "auto";
+          for (var j = 0; j < buttons.length; j++) {{
+            buttons[j].setAttribute("aria-pressed", buttons[j] === this ? "true" : "false");
+          }}
+          updateScene();
+        }});
+      }}
+
+      updateScene();
+      window.setInterval(updateScene, 30000);
+    }})();
+  </script>
+</body>
+</html>
+"""
+
+
+def write_standalone_workspace_page(
+    day_svg: str,
+    night_svg: str,
+    username: str,
+    output_path: Path,
+) -> Path:
+    """Persist standalone visitor-timezone workspace HTML atomically."""
+    return atomic_write_text(output_path, build_standalone_workspace_html(day_svg, night_svg, username))
 
 
 if __name__ == "__main__":
