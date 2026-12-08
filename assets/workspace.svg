@@ -48,13 +48,13 @@
     .workspace-day-layer {
       opacity: 1;
       animation: workspaceDayCycle 86400s linear infinite;
-      animation-delay: -24008.484s;
+      animation-delay: -30803.010s;
       pointer-events: none;
     }
     .workspace-night-layer {
       opacity: 0;
       animation: workspaceNightCycle 86400s linear infinite;
-      animation-delay: -24008.484s;
+      animation-delay: -30803.010s;
       pointer-events: none;
     }
     /* Safety valve: morning Actions may bake a day SVG then dusk cron is dropped.
@@ -2957,7 +2957,7 @@
       <text x="552" y="15630" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-01-09  •  Eshtiaq-a</text>
       <line x1="484" y1="15657" x2="620" y2="15657" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
       <text x="552" y="15675" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="15688" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 467 COMMITS  •  10 REPOS</text>
+      <text x="552" y="15688" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 469 COMMITS  •  10 REPOS</text>
       <text x="552" y="15710" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
       <text x="552" y="15725" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
       <line x1="484" y1="15745" x2="620" y2="15745" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
@@ -4189,7 +4189,7 @@
       <text x="552" y="15630" text-anchor="middle" font-size="6.6" fill="#88a8b5">2026-01-09  •  Eshtiaq-a</text>
       <line x1="484" y1="15657" x2="620" y2="15657" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />
       <text x="552" y="15675" text-anchor="middle" font-size="6.8" fill="#88a8b5" letter-spacing="0.6">FILMED IN DHAKA, BANGLADESH</text>
-      <text x="552" y="15688" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 467 COMMITS  •  10 REPOS</text>
+      <text x="552" y="15688" text-anchor="middle" font-size="6.8" fill="#93c8b2" letter-spacing="0.5">CAST: 469 COMMITS  •  10 REPOS</text>
       <text x="552" y="15710" text-anchor="middle" font-size="10.5" fill="#f2cb62" font-weight="700" letter-spacing="1.4">THE END?</text>
       <text x="552" y="15725" text-anchor="middle" font-size="8.6" fill="#f3e8d4" font-weight="700" letter-spacing="0.9">THE JOURNEY CONTINUES.</text>
       <line x1="484" y1="15745" x2="620" y2="15745" stroke="#2c4966" stroke-width="1" stroke-dasharray="3 2" />

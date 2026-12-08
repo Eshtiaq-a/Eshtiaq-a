@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T06:39:52Z",
+  "generated_at": "2026-12-08T08:33:22Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
   "directly_sourced_profile": {
@@ -14,7 +14,7 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/251981857?v=4",
     "public_repos": 10,
     "public_gists": 0,
-    "followers": 10,
+    "followers": 11,
     "following": 8,
     "created_at": "2025-12-29T09:03:03Z",
     "updated_at": "2026-12-07T08:09:47Z"
@@ -27,36 +27,36 @@
     "non_fork_repositories": 10,
     "empty_repositories": 0,
     "archived_repositories": 0,
-    "unique_public_commits_collected": 467,
+    "unique_public_commits_collected": 469,
     "public_commit_active_days": 24,
     "repositories_processed_for_commits": 10,
     "branches_processed_for_commits": 58,
-    "total_language_bytes": 5625516,
+    "total_language_bytes": 5637924,
     "languages": [
       {
         "language": "HTML",
         "bytes": 2898112,
-        "percentage": 51.52
+        "percentage": 51.4
       },
       {
         "language": "TypeScript",
         "bytes": 1505417,
-        "percentage": 26.76
+        "percentage": 26.7
       },
       {
         "language": "Python",
-        "bytes": 584678,
-        "percentage": 10.39
+        "bytes": 597086,
+        "percentage": 10.59
       },
       {
         "language": "Rust",
         "bytes": 232763,
-        "percentage": 4.14
+        "percentage": 4.13
       },
       {
         "language": "CSS",
         "bytes": 203398,
-        "percentage": 3.62
+        "percentage": 3.61
       },
       {
         "language": "PLpgSQL",
