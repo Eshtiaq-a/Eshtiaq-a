@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T11:22:13Z",
+  "generated_at": "2026-12-09T21:39:02Z",
   "username": "Eshtiaq-a",
   "scope": "all_accessible_public_branches",
   "is_sample_data": false,
-  "total_unique_commits": 507,
+  "total_unique_commits": 527,
   "repositories_processed": 10,
   "repositories_skipped": 0,
-  "branches_processed": 59,
+  "branches_processed": 60,
   "branches_skipped": 0,
   "complete_coverage": true,
   "collection_warnings": [],
@@ -321,6 +321,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -350,6 +351,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -379,6 +381,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -408,6 +411,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -437,6 +441,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -466,6 +471,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -495,6 +501,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -524,6 +531,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -553,6 +561,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -582,6 +591,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -611,6 +621,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -640,6 +651,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -669,6 +681,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -698,6 +711,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -727,6 +741,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -756,6 +771,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -785,6 +801,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -814,6 +831,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -843,6 +861,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -872,6 +891,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -901,6 +921,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -930,6 +951,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -959,6 +981,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -988,6 +1011,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1017,6 +1041,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1046,6 +1071,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1075,6 +1101,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1104,6 +1131,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1133,6 +1161,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1162,6 +1191,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -1191,6 +1221,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -2942,6 +2973,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -2971,6 +3003,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3000,6 +3033,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3029,6 +3063,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3058,6 +3093,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3087,6 +3123,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3116,6 +3153,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3145,6 +3183,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3173,6 +3212,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/gtm-tag-c907",
@@ -3201,6 +3241,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3228,6 +3269,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3255,6 +3297,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3282,6 +3325,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3309,6 +3353,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3336,6 +3381,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3363,6 +3409,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/homepage-nav-fonts-c907",
@@ -3390,6 +3437,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/readme-c907",
@@ -3473,6 +3521,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/readme-c907",
@@ -3498,6 +3547,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/seo-discovery-growth-17ce",
@@ -3522,6 +3572,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3545,6 +3596,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3568,6 +3620,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3591,6 +3644,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3614,6 +3668,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3637,6 +3692,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -3660,6 +3716,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5485,6 +5542,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5504,6 +5562,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5523,6 +5582,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5542,6 +5602,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5590,6 +5651,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5609,6 +5671,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5628,6 +5691,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5647,6 +5711,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "cursor/seo-discovery-growth-17ce",
         "main"
@@ -5666,6 +5731,7 @@
         "chore/auto-wrecks-20261206-142637",
         "chore/auto-wrecks-20261207-170029",
         "chore/auto-wrecks-20261208-164409",
+        "chore/auto-wrecks-20261209-185901",
         "chore/wikidata-ingest-20261207-175757",
         "main"
       ],
@@ -9790,6 +9856,286 @@
       "author_login": "github-actions[bot]",
       "committed_at": "2026-12-09T11:20:06Z",
       "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/e2410a8915d3cb92cae672b3868052d50c27291c",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "9e85d19709d5070e681c00fcef77c87a2c9e3539",
+      "commit_message": "chore: auto-update profile [10 repos, 507 commits]\n\nGenerated by GitHub Actions on 2026-12-09T11:22:14Z\nWorkflow: Update Profile / Run #31\nTrigger: schedule",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-09T11:22:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/9e85d19709d5070e681c00fcef77c87a2c9e3539",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "7b4dac86442bd595df4e7a621e117ccd146b9c78",
+      "commit_message": "chore: sync workspace day/night theme (day)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-09T11:22:38Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/7b4dac86442bd595df4e7a621e117ccd146b9c78",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "909b42a6183648645856cfc929e9dcb570ae0d75",
+      "commit_message": "chore: sync workspace day/night theme (day)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-09T11:52:36Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/909b42a6183648645856cfc929e9dcb570ae0d75",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "e71cbcff3690fe51c47d088fa5007e5ceb2d4c4e",
+      "commit_message": "chore: sync workspace day/night theme (day)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-09T11:58:31Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/e71cbcff3690fe51c47d088fa5007e5ceb2d4c4e",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "9d198431c6f26cdb27ded9a6c5bed93f4d714dfb",
+      "commit_message": "feat(local-engine): upgrade to weivgraph-local-v2 with topic clustering, semantic triples, and smarter assist",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T12:41:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/9d198431c6f26cdb27ded9a6c5bed93f4d714dfb",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "9ec00f3c68cc5fd15d5e973c88bfd2495939dff5",
+      "commit_message": "feat(local-engine): add layout-aware Vision OCR reconstruction and Rust NLP toolkit",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T12:41:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/9ec00f3c68cc5fd15d5e973c88bfd2495939dff5",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "4bf7b091411dfaf39a6a5e581ac38194cd314af8",
+      "commit_message": "fix(canvas): enable click-drag & trackpad panning, smooth zoom animations, and interactive minimap",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T13:53:39Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/4bf7b091411dfaf39a6a5e581ac38194cd314af8",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "a2cdc3808debdf6d1cb7be0e0082b62dcd89b592",
+      "commit_message": "feat(local-engine): integrate trained ML salience gate (weivgraph-local-ml-v3) with code distillation",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:03:31Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/a2cdc3808debdf6d1cb7be0e0082b62dcd89b592",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "fbad8e03f94a40719a30638de9fcf83bcee05068",
+      "commit_message": "feat(local-ml): train 24-feature Logistic Regression concept classifier and code summarizer",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:03:31Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/fbad8e03f94a40719a30638de9fcf83bcee05068",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "03cc290298efbd88444f4a4c0987251e96cab3b5",
+      "commit_message": "feat(local-ml): train 32-feature 5-fold CV model (weivgraph-local-ml-v4) filtering citations, headers, and UI/filler noise",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:13:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/03cc290298efbd88444f4a4c0987251e96cab3b5",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "7c9230f13578f3441e554fb0ef0313a693202097",
+      "commit_message": "feat(local-ml): train weivgraph-local-ml-v5 on academic PDFs with end-to-end student paper tests",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:18:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/7c9230f13578f3441e554fb0ef0313a693202097",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "c1bce56431b63b74c414b7362c3e37a88dd0fca0",
+      "commit_message": "feat(pdf): add native macOS PDFKit + Vision OCR reader and Academic PDF Structure Normalizer",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:18:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/c1bce56431b63b74c414b7362c3e37a88dd0fca0",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1464649376,
+      "repository_name": "Eshtiaq_Ai",
+      "commit_sha": "c36eacfa0458c988fe27a7686bf575ea0bbc3517",
+      "commit_message": "chore: sync curated projects and day/night workspace SVGs",
+      "author_name": "Eshtiaq Ahmad",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T14:58:07Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq_Ai/commit/c36eacfa0458c988fe27a7686bf575ea0bbc3517",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "c9bd196dec75d718de11076281e6dd91dc2f06ab",
+      "commit_message": "docs,release: release WeivGraph v0.4.1",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T16:02:47Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/c9bd196dec75d718de11076281e6dd91dc2f06ab",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "d7f90794e616c6203bf0842eb1b483a535298aca",
+      "commit_message": "feat(release): add Homebrew Cask, SHA-256 verified macOS installer, and verifiable build release notes",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T16:02:47Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/d7f90794e616c6203bf0842eb1b483a535298aca",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "c44c701ac0971b9b6a0c3b489275f4935e622838",
+      "commit_message": "feat(settings): add curated NIM & Gemini model picker with recommendations and custom ID fallback",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T16:30:46Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/c44c701ac0971b9b6a0c3b489275f4935e622838",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "415a1a3e7f4084f977bb844f03cd9561e74619ba",
+      "commit_message": "fix(nim): remove unsupported guided_json, retry without response_format, fix default models, and enable fallback",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T16:42:34Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/415a1a3e7f4084f977bb844f03cd9561e74619ba",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1485064080,
+      "repository_name": "weivgraph",
+      "commit_sha": "6ffd68d9ff603440bd548c716f4d62dfefc21687",
+      "commit_message": "docs,release: release WeivGraph v0.4.2",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T16:49:08Z",
+      "commit_url": "https://github.com/Eshtiaq-a/weivgraph/commit/6ffd68d9ff603440bd548c716f4d62dfefc21687",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "ed1af58e3d2f482d63f430863730a84a800612b3",
+      "commit_message": "chore: auto-ingest newly documented shipwrecks",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-09T18:59:01Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ed1af58e3d2f482d63f430863730a84a800612b3",
+      "branch_names": [
+        "chore/auto-wrecks-20261209-185901"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "02e414b9fbdccf1cee8e21c805d91f975a47113c",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-09T21:22:57Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/02e414b9fbdccf1cee8e21c805d91f975a47113c",
       "branch_names": [
         "main"
       ],
