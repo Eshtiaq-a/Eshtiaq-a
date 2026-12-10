@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T09:57:42Z",
+  "generated_at": "2026-12-10T18:10:21Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
   "directly_sourced_profile": {
@@ -14,64 +14,64 @@
     "avatar_url": "https://avatars.githubusercontent.com/u/251981857?v=4",
     "public_repos": 10,
     "public_gists": 0,
-    "followers": 12,
+    "followers": 13,
     "following": 8,
     "created_at": "2025-12-29T09:03:03Z",
     "updated_at": "2026-12-08T18:21:12Z"
   },
   "calculated_metrics": {
     "uptime_months": 11,
-    "total_stars": 7,
+    "total_stars": 11,
     "total_forks": 0,
     "owned_public_repositories": 10,
     "non_fork_repositories": 10,
     "empty_repositories": 0,
     "archived_repositories": 0,
-    "unique_public_commits_collected": 543,
+    "unique_public_commits_collected": 566,
     "public_commit_active_days": 26,
     "repositories_processed_for_commits": 10,
     "branches_processed_for_commits": 60,
-    "total_language_bytes": 6408851,
+    "total_language_bytes": 6768652,
     "languages": [
       {
         "language": "HTML",
         "bytes": 2898112,
-        "percentage": 45.22
+        "percentage": 42.82
       },
       {
         "language": "TypeScript",
-        "bytes": 1843031,
-        "percentage": 28.76
+        "bytes": 2202655,
+        "percentage": 32.54
       },
       {
         "language": "Python",
         "bytes": 650333,
-        "percentage": 10.15
+        "percentage": 9.61
       },
       {
         "language": "Rust",
-        "bytes": 604463,
-        "percentage": 9.43
+        "bytes": 604640,
+        "percentage": 8.93
       },
       {
         "language": "CSS",
         "bytes": 209340,
-        "percentage": 3.27
+        "percentage": 3.09
       },
       {
         "language": "PLpgSQL",
         "bytes": 99823,
-        "percentage": 1.56
+        "percentage": 1.47
       },
       {
         "language": "JavaScript",
         "bytes": 98152,
-        "percentage": 1.53
+        "percentage": 1.45
       },
       {
         "language": "Shell",
         "bytes": 3625,
-        "percentage": 0.06
+        "percentage": 0.05
       },
       {
         "language": "Ruby",
@@ -93,7 +93,7 @@
   "contribution_stats": {
     "available": true,
     "source": "github_graphql_contributions_collection",
-    "total_contributions": 454,
+    "total_contributions": 471,
     "active_days": 30,
     "current_streak_days": 15,
     "best_streak_days": 15
