@@ -48,13 +48,13 @@
     .workspace-day-layer {
       opacity: 1;
       animation: workspaceDayCycle 86400s linear infinite;
-      animation-delay: -33426.177s;
+      animation-delay: -39439.630s;
       pointer-events: none;
     }
     .workspace-night-layer {
       opacity: 0;
       animation: workspaceNightCycle 86400s linear infinite;
-      animation-delay: -33426.177s;
+      animation-delay: -39439.630s;
       pointer-events: none;
     }
     /* Safety valve: morning Actions may bake a day SVG then dusk cron is dropped.
