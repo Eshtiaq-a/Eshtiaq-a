@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T18:22:59Z",
+  "generated_at": "2026-12-28T17:14:51Z",
   "username": "Eshtiaq-a",
   "is_sample_data": false,
-  "total_public_repositories": 10,
+  "total_public_repositories": 11,
   "non_empty_repositories": 10,
   "archived_repositories": 0,
   "collection_warnings": [],
@@ -18,19 +18,49 @@
         "Python": 460756,
         "CSS": 3622
       },
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "html_url": "https://github.com/Eshtiaq-a/Eshtiaq-a",
       "homepage": null,
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 1879,
+      "size_kb": 2407,
       "default_branch": "main",
       "topics": [],
       "created_at": "2026-11-26T15:45:28Z",
-      "updated_at": "2026-12-10T17:46:51Z",
-      "pushed_at": "2026-12-13T18:01:04Z"
+      "updated_at": "2026-12-13T18:31:06Z",
+      "pushed_at": "2026-12-28T17:13:47Z"
+    },
+    {
+      "repository_id": 1310903603,
+      "name": "Wrechship",
+      "full_name": "Eshtiaq-a/Wrechship",
+      "description": "WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.",
+      "primary_language": "HTML",
+      "languages": {
+        "HTML": 195816360,
+        "JavaScript": 12817770,
+        "CSS": 1155529,
+        "Python": 917051
+      },
+      "stars": 3,
+      "forks": 0,
+      "html_url": "https://github.com/Eshtiaq-a/Wrechship",
+      "homepage": "https://wrechship.pages.dev/",
+      "archived": false,
+      "is_fork": false,
+      "is_empty": false,
+      "size_kb": 179152,
+      "default_branch": "main",
+      "topics": [
+        "ship",
+        "ship-crash",
+        "shipping"
+      ],
+      "created_at": "2026-07-24T10:12:50Z",
+      "updated_at": "2026-12-17T20:10:18Z",
+      "pushed_at": "2026-12-28T15:11:24Z"
     },
     {
       "repository_id": 1464649376,
@@ -44,49 +74,19 @@
         "JavaScript": 9554,
         "HTML": 493
       },
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "html_url": "https://github.com/Eshtiaq-a/Eshtiaq_Ai",
       "homepage": "https://portfolio-main-gilt-nu.vercel.app",
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 22875,
+      "size_kb": 22900,
       "default_branch": "main",
       "topics": [],
       "created_at": "2026-11-19T20:49:27Z",
-      "updated_at": "2026-12-10T17:46:49Z",
-      "pushed_at": "2026-12-13T16:06:21Z"
-    },
-    {
-      "repository_id": 1310903603,
-      "name": "Wrechship",
-      "full_name": "Eshtiaq-a/Wrechship",
-      "description": "WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.",
-      "primary_language": "HTML",
-      "languages": {
-        "HTML": 2871831,
-        "Python": 111490,
-        "JavaScript": 34566,
-        "CSS": 12741
-      },
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/Eshtiaq-a/Wrechship",
-      "homepage": "https://www.wreckship.me/",
-      "archived": false,
-      "is_fork": false,
-      "is_empty": false,
-      "size_kb": 9951,
-      "default_branch": "main",
-      "topics": [
-        "ship",
-        "ship-crash",
-        "shipping"
-      ],
-      "created_at": "2026-07-24T10:12:50Z",
-      "updated_at": "2026-12-10T08:18:57Z",
-      "pushed_at": "2026-12-12T20:45:28Z"
+      "updated_at": "2026-12-13T18:31:07Z",
+      "pushed_at": "2026-12-28T09:53:43Z"
     },
     {
       "repository_id": 1464469266,
@@ -95,24 +95,24 @@
       "description": "a platform where you can see discounted products from many companies around the globe",
       "primary_language": "TypeScript",
       "languages": {
-        "TypeScript": 1018534,
-        "PLpgSQL": 99823,
-        "CSS": 97502,
-        "JavaScript": 465
+        "TypeScript": 1452542,
+        "PLpgSQL": 140545,
+        "CSS": 127479,
+        "JavaScript": 2664
       },
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "html_url": "https://github.com/Eshtiaq-a/Clear-Cart",
       "homepage": "https://www.clearcart.live/",
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 3464,
+      "size_kb": 3696,
       "default_branch": "main",
       "topics": [],
       "created_at": "2026-11-19T17:38:53Z",
-      "updated_at": "2026-12-10T17:46:52Z",
-      "pushed_at": "2026-12-10T14:09:16Z"
+      "updated_at": "2026-12-13T18:31:11Z",
+      "pushed_at": "2026-12-16T06:10:35Z"
     },
     {
       "repository_id": 1485064080,
@@ -122,7 +122,7 @@
       "primary_language": "TypeScript",
       "languages": {
         "TypeScript": 710285,
-        "Rust": 604640,
+        "Rust": 605178,
         "Python": 53247,
         "CSS": 12780,
         "JavaScript": 1607,
@@ -130,19 +130,19 @@
         "HTML": 1046,
         "Ruby": 869
       },
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "html_url": "https://github.com/Eshtiaq-a/weivgraph",
       "homepage": null,
       "archived": false,
       "is_fork": false,
       "is_empty": false,
-      "size_kb": 1458,
+      "size_kb": 1448,
       "default_branch": "main",
       "topics": [],
       "created_at": "2026-12-05T19:58:36Z",
-      "updated_at": "2026-12-10T17:46:53Z",
-      "pushed_at": "2026-12-10T10:27:32Z"
+      "updated_at": "2026-12-13T18:31:13Z",
+      "pushed_at": "2026-12-15T11:33:18Z"
     },
     {
       "repository_id": 1474232360,
@@ -268,6 +268,27 @@
       "created_at": "2026-01-09T12:47:24Z",
       "updated_at": "2026-01-09T12:49:24Z",
       "pushed_at": "2026-01-09T12:49:20Z"
+    },
+    {
+      "repository_id": 1503745096,
+      "name": "Ops-Room-",
+      "full_name": "Eshtiaq-a/Ops-Room-",
+      "description": "Overlooking  center for agents working together",
+      "primary_language": null,
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/Eshtiaq-a/Ops-Room-",
+      "homepage": null,
+      "archived": false,
+      "is_fork": false,
+      "is_empty": true,
+      "size_kb": 0,
+      "default_branch": "main",
+      "topics": [],
+      "created_at": "2026-12-19T22:15:44Z",
+      "updated_at": "2026-12-19T22:15:46Z",
+      "pushed_at": "2026-12-19T22:15:46Z"
     }
   ]
 }
