@@ -182,19 +182,18 @@ class VisualAuditFixesTests(unittest.TestCase):
             [(n.name, n.ring_index, n.commit_count) for n in model.galaxy.nodes],
         )
 
-        # Verify real commit_count tooltip tracks live commits.json (not a frozen literal)
-        # so Update Profile keeps working after new commits land on owned repos.
-        wrechship_commits = sum(
-            1
-            for c in (self.commits_data.get("commits") or [])
-            if isinstance(c, dict) and c.get("repository_name") == "Wrechship"
-        )
-        self.assertGreater(wrechship_commits, 0)
-        wrechship_label = (
-            f"{wrechship_commits} commit" if wrechship_commits == 1 else f"{wrechship_commits} commits"
-        )
-        self.assertIn("Wrechship", compact_svg)
-        self.assertIn(wrechship_label, compact_svg)
+        # Verify real commit_count tooltip tracks live commits.json (not a hardcoded repo name)
+        # so Update Profile keeps working if any repository is renamed, deleted, or made private.
+        commit_counts: dict[str, int] = {}
+        for c in self.commits_data.get("commits") or []:
+            if isinstance(c, dict) and c.get("repository_name"):
+                name = str(c["repository_name"])
+                commit_counts[name] = commit_counts.get(name, 0) + 1
+        self.assertTrue(commit_counts, "Expected at least one repository with commits in commits.json")
+        top_repo, top_commits = max(commit_counts.items(), key=lambda kv: kv[1])
+        top_label = f"{top_commits} commit" if top_commits == 1 else f"{top_commits} commits"
+        self.assertIn(top_repo, compact_svg)
+        self.assertIn(top_label, compact_svg)
 
         def _extract_node_rings(root: ET.Element) -> dict[str, tuple[str, str]]:
             mapping: dict[str, tuple[str, str]] = {}

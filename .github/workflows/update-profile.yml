@@ -323,7 +323,13 @@ jobs:
           git pull --rebase -X theirs origin main
           git push origin HEAD:main
 
-      # ── 12. Summary ─────────────────────────────────────────────────────────
+      # ── 12. Failure annotation ──────────────────────────────────────────────
+      - name: Emit failure alert
+        if: failure()
+        run: |
+          echo "::error title=Update Profile Failed::Automated profile sync failed on run #${{ github.run_number }} (trigger: ${{ github.event_name }}). Inspect: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+      # ── 13. Summary ─────────────────────────────────────────────────────────
       - name: Print run summary
         if: always()
         run: |
