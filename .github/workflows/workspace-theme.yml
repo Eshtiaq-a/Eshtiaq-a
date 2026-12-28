@@ -8,34 +8,36 @@
 #   ~11:00 local then sat unchanged all night.
 #
 # Permanent mitigation (defense in depth):
-#   1. assets/workspace.svg now dual-layers Day+Night with a 24h CSS cycle and
-#      prefers-color-scheme: dark safety valve (see src/svg_workspace.py).
-#   2. This workflow targets the Asia/Dhaka flip hours with redundant crons
-#      plus mid-window catch-ups, and cache-busts the README <img> query so
-#      GitHub Camo cannot keep serving a stale day render.
+#   1. assets/workspace.svg dual-layers Day+Night with a 24h CSS cycle anchored
+#      to 08:00–19:00 Asia/Dhaka (no prefers-color-scheme override forcing night
+#      during daytime).
+#   2. This workflow targets the Asia/Dhaka flip hours (08:00 AM = 02:00 UTC,
+#      07:00 PM = 13:00 UTC) with redundant crons plus mid-window catch-ups,
+#      and cache-busts the README <img> query so GitHub Camo cannot serve a
+#      stale render.
 # ═══════════════════════════════════════════════════════════════════════════════
 
 name: Sync Workspace Theme
 
 on:
   schedule:
-    # Night flip ≈ 18:00 Asia/Dhaka = 12:00 UTC — four staggered shots
-    - cron: "7 12 * * *"
-    - cron: "19 12 * * *"
-    - cron: "31 12 * * *"
-    - cron: "43 12 * * *"
-    # Day flip ≈ 06:00 Asia/Dhaka = 00:00 UTC — four staggered shots
-    - cron: "7 0 * * *"
-    - cron: "19 0 * * *"
-    - cron: "31 0 * * *"
-    - cron: "43 0 * * *"
+    # Night flip = 19:00 Asia/Dhaka = 13:00 UTC — four staggered shots
+    - cron: "7 13 * * *"
+    - cron: "19 13 * * *"
+    - cron: "31 13 * * *"
+    - cron: "43 13 * * *"
+    # Day flip = 08:00 Asia/Dhaka = 02:00 UTC — four staggered shots
+    - cron: "7 2 * * *"
+    - cron: "19 2 * * *"
+    - cron: "31 2 * * *"
+    - cron: "43 2 * * *"
     # Mid-window catch-ups if every transition shot was dropped
-    - cron: "19 3,6,9,15,18,21 * * *"
+    - cron: "19 5,8,11,16,19,22 * * *"
 
   workflow_dispatch:
     inputs:
       workspace_theme:
-        description: "Force workspace lighting theme (blank = auto 6AM/6PM Asia/Dhaka)"
+        description: "Force workspace lighting theme (blank = auto 8AM/7PM Asia/Dhaka)"
         required: false
         default: "auto"
         type: choice
@@ -112,8 +114,10 @@ jobs:
 
           if 'class="workspace-day-layer"' not in svg or 'class="workspace-night-layer"' not in svg:
               raise SystemExit("workspace.svg missing dual day/night layers")
-          if "workspaceDayCycle" not in svg or "prefers-color-scheme: dark" not in svg:
-              raise SystemExit("workspace.svg missing dual-theme CSS cycle / dark-scheme valve")
+          if "workspaceDayCycle" not in svg or "workspaceNightCycle" not in svg:
+              raise SystemExit("workspace.svg missing dual-theme CSS cycle")
+          if "prefers-color-scheme: dark" in svg:
+              raise SystemExit("workspace.svg must not force night mode via prefers-color-scheme: dark")
 
           # Cache-bust Camo: relative README img URL must change when theme phase changes.
           readme = Path("README.md")

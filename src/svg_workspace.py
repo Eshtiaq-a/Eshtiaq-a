@@ -24,6 +24,7 @@ from src.config import (
 from src.credits_formatter import build_credit_sequence, render_credit_lines_svg
 from src.validators import validate_commits_payload, validate_svg_document
 from src.workspace_scene import (
+    DAY_DURATION_PCT,
     SECONDS_PER_DAY,
     WorkspaceTheme,
     render_workspace_room_layers,
@@ -33,25 +34,26 @@ from src.workspace_scene import (
 
 
 def _dual_theme_css(timezone_name: str, now: datetime | None) -> str:
-    """Live Day/Night layers: OS color-scheme override + 24h Asia/Dhaka cycle fallback.
+    """Live Day/Night layers synced to Asia/Dhaka 08:00–19:00 schedule.
 
-    GitHub drops most "hourly" Actions schedules (this repo saw ~1 theme sync/day), which
-    left a morning-baked day SVG stuck all night. `prefers-color-scheme` is evaluated on
-    every README <img> load in modern browsers, so dark-mode viewers get night immediately
-    without waiting for cron. The 24h cycle covers contexts where the media query is absent.
+    Uses a 24h CSS cycle anchored to 08:00 Asia/Dhaka (day = 11h / 45.833%, night = 13h)
+    with NO `prefers-color-scheme: dark` override, so viewers in GitHub Dark Mode still
+    see the sunny daytime scene between 8:00 AM and 6:59 PM Asia/Dhaka.
     """
     offset = theme_cycle_offset_sec(timezone_name=timezone_name, now=now)
     is_daytime = resolve_is_daytime(timezone_name=timezone_name, theme="auto", now=now)
     day_static = "1" if is_daytime else "0"
     night_static = "0" if is_daytime else "1"
+    day_end_pct = f"{DAY_DURATION_PCT:.3f}%"
+    day_hold_pct = f"{DAY_DURATION_PCT - 0.001:.3f}%"
     return f"""
     @keyframes workspaceDayCycle {{
-      0%, 49.999% {{ opacity: 1; }}
-      50%, 100% {{ opacity: 0; }}
+      0%, {day_hold_pct} {{ opacity: 1; }}
+      {day_end_pct}, 100% {{ opacity: 0; }}
     }}
     @keyframes workspaceNightCycle {{
-      0%, 49.999% {{ opacity: 0; }}
-      50%, 100% {{ opacity: 1; }}
+      0%, {day_hold_pct} {{ opacity: 0; }}
+      {day_end_pct}, 100% {{ opacity: 1; }}
     }}
     .workspace-day-layer {{
       opacity: {day_static};
@@ -64,18 +66,6 @@ def _dual_theme_css(timezone_name: str, now: datetime | None) -> str:
       animation: workspaceNightCycle {SECONDS_PER_DAY}s linear infinite;
       animation-delay: -{offset:.3f}s;
       pointer-events: none;
-    }}
-    /* Safety valve: morning Actions may bake a day SVG then dusk cron is dropped.
-       Dark-scheme viewers (typical on github.com) flip to night on every image load. */
-    @media (prefers-color-scheme: dark) {{
-      .workspace-day-layer {{
-        animation: none !important;
-        opacity: 0 !important;
-      }}
-      .workspace-night-layer {{
-        animation: none !important;
-        opacity: 1 !important;
-      }}
     }}
 """
 
@@ -484,12 +474,12 @@ def build_standalone_workspace_html(
     <div class="controls">
       <span>Visitor Local Time: <strong id="ws-clock">Detecting...</strong> · Active Scene: <strong id="ws-mode-label">Auto</strong></span>
       <div class="btn-group" role="group" aria-label="Workspace lighting mode">
-        <button type="button" class="mode-btn" data-mode="auto" aria-pressed="true">Auto (6 AM / 6 PM)</button>
+        <button type="button" class="mode-btn" data-mode="auto" aria-pressed="true">Auto (8 AM / 7 PM)</button>
         <button type="button" class="mode-btn" data-mode="day" aria-pressed="false">Day</button>
         <button type="button" class="mode-btn" data-mode="night" aria-pressed="false">Night</button>
       </div>
     </div>
-    <p class="hint">Switches automatically between sunny Day (06:00–17:59) and cozy Night (18:00–05:59) in your browser's local timezone · <a href="index.html">Repo Galaxy</a> · <a href="city.html">3D Contribution City</a> · <a href="https://github.com/{safe_user}">@{safe_user} on GitHub</a></p>
+    <p class="hint">Switches automatically between sunny Day (08:00–18:59) and cozy Night (19:00–07:59) in your browser's local timezone · <a href="index.html">Repo Galaxy</a> · <a href="city.html">3D Contribution City</a> · <a href="https://github.com/{safe_user}">@{safe_user} on GitHub</a></p>
   </main>
   <script>
     (function () {{
@@ -506,7 +496,7 @@ def build_standalone_workspace_html(
         if (overrideMode === "day") return true;
         if (overrideMode === "night") return false;
         var hour = now.getHours();
-        return hour >= 6 && hour < 18;
+        return hour >= 8 && hour < 19;
       }}
 
       function updateScene() {{

@@ -12,6 +12,7 @@ from typing import Any
 from src.config import MONITOR_SCREEN_BOX, WORKSPACE_PALETTE
 
 CONTROL_CHARS_RE = re.compile(r"[\x00-\x1f\x7f]")
+MAX_CREDIT_COMMITS = 180
 _BOT_MAINTENANCE_PREFIXES = (
     "chore: sync workspace day/night theme",
     "chore: auto-update profile",
@@ -82,6 +83,7 @@ def _is_bot_maintenance_commit(commit: dict[str, Any]) -> bool:
 def build_credit_sequence(
     payload: dict[str, Any],
     scroll_speed_px_per_sec: float = 20.0,
+    max_display_commits: int = MAX_CREDIT_COMMITS,
 ) -> tuple[list[CreditLine], int, float]:
     """Convert commit JSON payload into a timed, centered movie-credit line sequence."""
     commits: list[dict[str, Any]] = payload["commits"]
@@ -171,6 +173,8 @@ def build_credit_sequence(
                 reverse=True,
             )
         ]
+        if max_display_commits > 0 and len(ordered_for_display) > max_display_commits:
+            ordered_for_display = ordered_for_display[:max_display_commits]
         # Reverse-Chronological Credit Roll Grouped by Consecutive Repository
         current_repo: str | None = None
         for commit in ordered_for_display:

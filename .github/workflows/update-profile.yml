@@ -3,8 +3,7 @@
 # ═══════════════════════════════════════════════════════════════════════════════
 #
 # Triggers:
-#   • Scheduled: hourly at :41 UTC (adjustable below; was every 6h — too easy for
-#     GitHub to drop, which froze Repo Galaxy commit counts)
+#   • Scheduled: every 5 hours at :17 UTC
 #   • Manual:    workflow_dispatch with optional sort_by override
 #
 # Architecture:
@@ -23,11 +22,9 @@ name: Update Profile
 
 on:
   schedule:
-    # Hourly at an off-peak minute (:41) plus a staggered 3-hour backup (:13).
-    # GitHub frequently delays or drops single cron slots; staggered off-peak
-    # shots ensure Repo Galaxy, Contribution City, and monitor commits keep syncing.
-    - cron: "41 * * * *"
-    - cron: "13 */3 * * *"
+    # Check GitHub activity, contributions, repos, and commits every 5 hours
+    # at an off-peak minute (:17) to avoid peak :00/:05 UTC cron congestion.
+    - cron: "17 */5 * * *"
 
   push:
     branches:
@@ -51,7 +48,7 @@ on:
           - stars
           - name
       workspace_theme:
-        description: "Workspace lighting theme (blank = auto 6AM/6PM Asia/Dhaka)"
+        description: "Workspace lighting theme (blank = auto 8AM/7PM Asia/Dhaka)"
         required: false
         default: ""
         type: choice

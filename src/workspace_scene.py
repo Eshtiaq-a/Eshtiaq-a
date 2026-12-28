@@ -17,10 +17,10 @@ from src.config import (
 WorkspaceTheme = Literal["auto", "day", "night"]
 
 
-DAY_START_HOUR = 6
-NIGHT_START_HOUR = 18
+DAY_START_HOUR = 8
+NIGHT_START_HOUR = 19
 SECONDS_PER_DAY = 86_400
-SECONDS_PER_HALF_DAY = 43_200
+DAY_DURATION_PCT = round(((NIGHT_START_HOUR - DAY_START_HOUR) / 24.0) * 100.0, 3)
 
 
 def _resolve_timezone(timezone_name: str) -> timezone | ZoneInfo:
@@ -50,7 +50,7 @@ def resolve_is_daytime(
     theme: WorkspaceTheme = "auto",
     now: datetime | None = None,
 ) -> bool:
-    """Return True from 06:00 through 17:59 in the configured timezone (or forced theme)."""
+    """Return True from 08:00 through 18:59 in the configured timezone (or forced theme)."""
     if theme == "day":
         return True
     if theme == "night":
@@ -64,10 +64,10 @@ def theme_cycle_offset_sec(
     timezone_name: str = "Asia/Dhaka",
     now: datetime | None = None,
 ) -> float:
-    """Seconds since today's 06:00 local (dawn), in [0, 86400).
+    """Seconds since today's 08:00 local (morning start), in [0, 86400).
 
     Used as a negative CSS animation-delay so a dual day/night SVG starts at the
-    correct point in a 24h cycle even though GitHub Actions schedules are unreliable.
+    correct point in a 24h cycle even if GitHub Actions schedules are delayed.
     """
     local_dt = local_wall_time(timezone_name=timezone_name, now=now)
     dawn = local_dt.replace(hour=DAY_START_HOUR, minute=0, second=0, microsecond=0)

@@ -114,11 +114,11 @@ class WorkspaceSvgTests(unittest.TestCase):
             self.assertIn("translateY", block)
 
     def test_day_night_schedule_switches_window_and_desk_lamp_cleanly(self) -> None:
-        # Asia/Dhaka = UTC+6: 00:00 UTC -> 06:00 AM (day); 12:00 UTC -> 06:00 PM (night)
-        self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 26, 23, 59, tzinfo=timezone.utc)))
-        self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 0, 0, tzinfo=timezone.utc)))
-        self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 11, 59, tzinfo=timezone.utc)))
-        self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 12, 0, tzinfo=timezone.utc)))
+        # Asia/Dhaka = UTC+6: 02:00 UTC -> 08:00 AM (day); 13:00 UTC -> 07:00 PM (night)
+        self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 1, 59, tzinfo=timezone.utc)))
+        self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 2, 0, tzinfo=timezone.utc)))
+        self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 12, 59, tzinfo=timezone.utc)))
+        self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", datetime(2026, 11, 27, 13, 0, tzinfo=timezone.utc)))
 
         day_svg = build_workspace_svg(self.payload, self.config, theme="day")
         night_svg = build_workspace_svg(self.payload, self.config, theme="night")
@@ -146,25 +146,25 @@ class WorkspaceSvgTests(unittest.TestCase):
         # <clipPath id="win-sky-clip"> lives inside <defs> and cat tail pivots continuously around its root
         self.assertLess(day_svg.index('id="win-sky-clip"'), day_svg.index("</defs>"))
 
-        # Standalone visitor-timezone HTML embeds both scenes & switches by visitor browser local hour (6 AM - 6 PM)
+        # Standalone visitor-timezone HTML embeds both scenes & switches by visitor browser local hour (8 AM - 7 PM)
         standalone_html = build_standalone_workspace_html(day_svg, night_svg, "Eshtiaq-a")
         self.assertIn('<template id="tpl-day">', standalone_html)
         self.assertIn('<template id="tpl-night">', standalone_html)
         self.assertIn("now.getHours()", standalone_html)
-        self.assertIn("hour >= 6 && hour < 18", standalone_html)
+        self.assertIn("hour >= 8 && hour < 19", standalone_html)
         self.assertIn('href="city.html"', standalone_html)
         self.assertIn('href="index.html"', standalone_html)
         self.assertIn("transform-box: fill-box;", day_svg)
         self.assertIn("transform-origin: 100% 50%;", day_svg)
 
-    def test_auto_theme_bakes_dual_layers_with_live_dark_scheme_valve(self) -> None:
-        """auto must embed both skies so dusk works even when Actions cron is dropped."""
+    def test_auto_theme_bakes_dual_layers_without_dark_mode_override(self) -> None:
+        """auto must embed both skies on 08:00-19:00 Asia/Dhaka cycle and never force night via dark mode."""
         night_now = datetime(2026, 12, 3, 17, 0, tzinfo=timezone.utc)  # 23:00 Asia/Dhaka
         day_now = datetime(2026, 12, 3, 5, 0, tzinfo=timezone.utc)  # 11:00 Asia/Dhaka
 
         self.assertFalse(resolve_is_daytime("Asia/Dhaka", "auto", night_now))
         self.assertTrue(resolve_is_daytime("Asia/Dhaka", "auto", day_now))
-        self.assertGreaterEqual(theme_cycle_offset_sec("Asia/Dhaka", night_now), 12 * 3600)
+        self.assertGreaterEqual(theme_cycle_offset_sec("Asia/Dhaka", night_now), 11 * 3600)
 
         auto_night = build_workspace_svg(self.payload, self.config, theme="auto", now=night_now)
         auto_day = build_workspace_svg(self.payload, self.config, theme="auto", now=day_now)
@@ -176,7 +176,8 @@ class WorkspaceSvgTests(unittest.TestCase):
             self.assertIn('class="workspace-night-layer"', svg)
             self.assertIn("workspaceDayCycle", svg)
             self.assertIn("workspaceNightCycle", svg)
-            self.assertIn("prefers-color-scheme: dark", svg)
+            self.assertIn("45.833%", svg)
+            self.assertNotIn("prefers-color-scheme: dark", svg)
             self.assertIn('<polygon class="day-sunbeam"', svg)
             self.assertIn('<polygon class="lamp-glow-cone"', svg)
             self.assertIn('<g class="cloud-drift-1">', svg)
@@ -185,6 +186,37 @@ class WorkspaceSvgTests(unittest.TestCase):
         self.assertIn("animation-delay:", auto_night)
         self.assertIn("opacity: 0;", auto_night)  # day layer static opacity at night
         self.assertIn("opacity: 1;", auto_night)  # night layer static opacity at night
+
+    def test_large_commit_history_stays_under_svg_size_budget(self) -> None:
+        """Even with 800+ commits, workspace.svg caps displayed roll and stays under MAX_SVG_BYTES."""
+        commits = [
+            {
+                "repository_id": 1,
+                "repository_name": f"repo-{i % 5}",
+                "commit_sha": f"{i:040x}",
+                "commit_message": f"feat: commit number {i} with a reasonably descriptive message",
+                "author_name": "Eshtiaq Ahmad",
+                "author_login": "Eshtiaq-a",
+                "committed_at": f"2026-12-{(i % 28) + 1:02d}T{(i % 24):02d}:00:00Z",
+                "commit_url": f"https://github.com/Eshtiaq-a/repo-{i % 5}/commit/{i:040x}",
+                "branch_names": ["main"],
+            }
+            for i in range(850)
+        ]
+        payload = {
+            "schema_version": "1.0.0",
+            "generated_at": "2026-12-28T00:00:00Z",
+            "username": "Eshtiaq-a",
+            "total_unique_commits": len(commits),
+            "repositories_processed": 5,
+            "branches_processed": 5,
+            "collection_warnings": [],
+            "is_sample_data": False,
+            "commits": commits,
+        }
+        svg = build_workspace_svg(payload, self.config)
+        validate_svg_document(svg)
+        self.assertIn("CAST: 850 COMMITS  •  5 REPOS", svg)
 
     def test_credit_sequence_displays_newest_commits_first_and_filters_bot_sync_noise(self) -> None:
         payload = {
