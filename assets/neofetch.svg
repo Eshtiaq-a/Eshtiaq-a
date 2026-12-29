@@ -273,7 +273,7 @@
           </g>
           <circle cx="0" cy="0" r="42.6" fill="none" stroke="#4b8bbe" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="62.6" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
-      <circle cx="0" cy="0" r="83.9" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
+      <circle cx="0" cy="0" r="83.9" fill="none" stroke="#e3623a" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="105.2" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="125.2" fill="none" stroke="#7b9ec9" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
           <g class="gx-ring-spin" pointer-events="none">
@@ -298,7 +298,7 @@
           <g class="gx-orbit-0" pointer-events="none">
           <g transform="rotate(30.00) translate(42.6, 0)" pointer-events="none">
             <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Eshtiaq-a" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Eshtiaq-a repository on GitHub">
-              <title>Eshtiaq-a · Python · 4★ · 327 commits — No description provided yet.</title>
+              <title>Eshtiaq-a · Python · 4★ · 330 commits — No description provided yet.</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="17.2" fill="#080c18" fill-opacity="0.001" />
               <circle class="gx-node-halo" cx="0" cy="0" r="20.81" fill="#4b8bbe" />
               <circle class="gx-node-dot" cx="0" cy="0" r="9.68" fill="#4b8bbe" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
@@ -325,6 +325,20 @@
         </g>
       <g class="gx-orbit-2" pointer-events="none">
           <g transform="rotate(215.00) translate(83.9, 0)" pointer-events="none">
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
+              <title>Wrechship · HTML · 3★ · 173 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
+              <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
+              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#e3623a" />
+              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#e3623a" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
+              <circle cx="-2.52" cy="-2.52" r="2.16" fill="#ffffff" fill-opacity="0.7" />
+              <g class="gx-counter-2">
+                <g transform="rotate(-215.00)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
+              </g>
+            </a>
+          </g>
+        </g>
+      <g class="gx-orbit-2" pointer-events="none">
+          <g transform="rotate(35.00) translate(83.9, 0)" pointer-events="none">
             <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Clear-Cart" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Clear-Cart repository on GitHub">
               <title>Clear-Cart · TypeScript · 3★ · 171 commits — a platform where you can see discounted products from many companies around the globe</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
@@ -332,21 +346,7 @@
               <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-2.52" cy="-2.52" r="2.16" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-2">
-                <g transform="rotate(-215.00)"><rect class="gx-label-hit" x="-32.5" y="9.3" width="65.0" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-30.5" y="11.3" width="61.0" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Clear-Cart</text></g>
-              </g>
-            </a>
-          </g>
-        </g>
-      <g class="gx-orbit-2" pointer-events="none">
-          <g transform="rotate(35.00) translate(83.9, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
-              <title>Wrechship · HTML · 3★ · 168 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
-              <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
-              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#e3623a" />
-              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#e3623a" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
-              <circle cx="-2.52" cy="-2.52" r="2.16" fill="#ffffff" fill-opacity="0.7" />
-              <g class="gx-counter-2">
-                <g transform="rotate(-35.00)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
+                <g transform="rotate(-35.00)"><rect class="gx-label-hit" x="-32.5" y="9.3" width="65.0" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-30.5" y="11.3" width="61.0" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Clear-Cart</text></g>
               </g>
             </a>
           </g>
@@ -354,7 +354,7 @@
       <g class="gx-orbit-3" pointer-events="none">
           <g transform="rotate(125.00) translate(105.2, 0)" pointer-events="none">
             <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Eshtiaq_Ai" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Eshtiaq_Ai repository on GitHub">
-              <title>Eshtiaq_Ai · TypeScript · 3★ · 47 commits — this is my portfolio site where ill be sharing my works</title>
+              <title>Eshtiaq_Ai · TypeScript · 3★ · 121 commits — this is my portfolio site where ill be sharing my works</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
               <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#3b82f6" />
               <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
@@ -453,11 +453,11 @@
         </g>
         <line x1="40.0" y1="474.0" x2="430.0" y2="474.0" stroke="#1d2b53" stroke-width="1" stroke-dasharray="3 3" pointer-events="none" />
         <text x="42.0" y="490.0" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#6f7c99" pointer-events="none">ARM / LANGUAGE</text>
-        <circle cx="46.0" cy="504.5" r="3.6" fill="#e3623a" pointer-events="none" /><text x="55.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">HTML <tspan fill="#75819c">· 91.1%</tspan></text>
+        <circle cx="46.0" cy="504.5" r="3.6" fill="#e3623a" pointer-events="none" /><text x="55.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">HTML <tspan fill="#75819c">· 90.9%</tspan></text>
     <circle cx="239.0" cy="504.5" r="3.6" fill="#f1e05a" pointer-events="none" /><text x="248.0" y="508.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">JavaScript <tspan fill="#75819c">· 6.0%</tspan></text>
-    <circle cx="46.0" cy="521.5" r="3.6" fill="#3b82f6" pointer-events="none" /><text x="55.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">TypeScript <tspan fill="#75819c">· 1.2%</tspan></text>
+    <circle cx="46.0" cy="521.5" r="3.6" fill="#3b82f6" pointer-events="none" /><text x="55.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">TypeScript <tspan fill="#75819c">· 1.4%</tspan></text>
     <circle cx="239.0" cy="521.5" r="3.6" fill="#4b8bbe" pointer-events="none" /><text x="248.0" y="525.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">Python <tspan fill="#75819c">· 0.7%</tspan></text>
-    <circle cx="46.0" cy="538.5" r="3.6" fill="#8b5cf6" pointer-events="none" /><text x="55.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">CSS <tspan fill="#75819c">· 0.6%</tspan></text>
+    <circle cx="46.0" cy="538.5" r="3.6" fill="#8b5cf6" pointer-events="none" /><text x="55.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">CSS <tspan fill="#75819c">· 0.7%</tspan></text>
     <circle cx="239.0" cy="538.5" r="3.6" fill="#dea584" pointer-events="none" /><text x="248.0" y="542.0" font-size="10.0" fill="#cdd7ec" pointer-events="none">Rust <tspan fill="#75819c">· 0.3%</tspan></text>
       </g>
     </g>
@@ -472,7 +472,7 @@
       <text x="468.0" y="160.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Role: </tspan><tspan fill="#6e737d">..........................</tspan><tspan fill="#ebf0f4"> Software Engineering Student @ DIU</tspan></text>
       <text x="468.0" y="177.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Focus: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> Python, Data Science &amp; AI/ML Engineering</tspan></text>
       <text x="468.0" y="195.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Location: </tspan><tspan fill="#6e737d">.......................................</tspan><tspan fill="#ebf0f4"> dhaka, bangladesh</tspan></text>
-      <text x="468.0" y="212.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Uptime: </tspan><tspan fill="#6e737d">.......................................</tspan><tspan fill="#ebf0f4"> 11 months on GitHub</tspan></text>
+      <text x="468.0" y="212.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Uptime: </tspan><tspan fill="#6e737d">.......................................</tspan><tspan fill="#ebf0f4"> 12 months on GitHub</tspan></text>
       <text x="468.0" y="230.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Packages: </tspan><tspan fill="#6e737d">..................................</tspan><tspan fill="#ebf0f4"> 11 public repositories</tspan></text>
       <text x="468.0" y="247.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Languages: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> HTML, JavaScript, TypeScript, Python</tspan></text>
       <text x="468.0" y="271.0" font-size="12.2" font-weight="700" fill="#5aa9ff" xml:space="preserve"><tspan fill="#73b88d">-</tspan> About</text>
@@ -486,10 +486,10 @@
       <text x="468.0" y="390.0" font-size="12.2" font-weight="700" fill="#5aa9ff" xml:space="preserve"><tspan fill="#73b88d">-</tspan> GitHub Stats</text>
     <line x1="585.6" y1="386.0" x2="978.0" y2="386.0" stroke="#41444b" stroke-width="1" />
       <text x="468.0" y="408.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Repos: </tspan><tspan fill="#6e737d">.....................</tspan><tspan fill="#ebf0f4"> 11</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Stars: </tspan><tspan fill="#6e737d">.....................</tspan><tspan fill="#ebf0f4"> 16</tspan></text>
-      <text x="468.0" y="426.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 940</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 72</tspan></text>
+      <text x="468.0" y="426.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">.................</tspan><tspan fill="#ebf0f4"> 1022</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 72</tspan></text>
       <text x="468.0" y="443.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Followers: </tspan><tspan fill="#6e737d">.................</tspan><tspan fill="#ebf0f4"> 14</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Following: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 9</tspan></text>
-      <text x="468.0" y="461.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">............</tspan><tspan fill="#ebf0f4"> 630</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 48</tspan></text>
-      <text x="468.0" y="478.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> 33d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">..............</tspan><tspan fill="#ebf0f4"> 33d</tspan></text>
+      <text x="468.0" y="461.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">............</tspan><tspan fill="#ebf0f4"> 709</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 49</tspan></text>
+      <text x="468.0" y="478.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> 34d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">..............</tspan><tspan fill="#ebf0f4"> 34d</tspan></text>
       <rect x="468.0" y="506.0" width="24" height="12" rx="2" fill="#1d2333" />
       <rect x="496.0" y="506.0" width="24" height="12" rx="2" fill="#e3623a" />
       <rect x="524.0" y="506.0" width="24" height="12" rx="2" fill="#73b88d" />
