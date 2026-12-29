@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T13:39:27Z",
+  "generated_at": "2026-12-29T21:54:18Z",
   "username": "Eshtiaq-a",
   "scope": "all_accessible_public_branches",
   "is_sample_data": false,
-  "total_unique_commits": 1030,
+  "total_unique_commits": 1061,
   "repositories_processed": 10,
   "repositories_skipped": 1,
-  "branches_processed": 73,
+  "branches_processed": 74,
   "branches_skipped": 0,
   "complete_coverage": true,
   "collection_warnings": [
@@ -360,7 +360,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -413,7 +414,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -466,7 +468,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -519,7 +522,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -572,7 +576,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -625,7 +630,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -678,7 +684,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -731,7 +738,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -784,7 +792,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -837,7 +846,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -890,7 +900,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -943,7 +954,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -996,7 +1008,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1049,7 +1062,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1102,7 +1116,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1155,7 +1170,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1208,7 +1224,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1261,7 +1278,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1314,7 +1332,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1367,7 +1386,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1420,7 +1440,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1473,7 +1494,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1526,7 +1548,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1579,7 +1602,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1632,7 +1656,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1685,7 +1710,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1738,7 +1764,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1791,7 +1818,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1844,7 +1872,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1897,7 +1926,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -1950,7 +1980,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -3877,7 +3908,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -3930,7 +3962,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -3983,7 +4016,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4036,7 +4070,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4089,7 +4124,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4142,7 +4178,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4195,7 +4232,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4247,7 +4285,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": true
     },
@@ -4299,7 +4338,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4350,7 +4390,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": true
     },
@@ -4401,7 +4442,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4452,7 +4494,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4503,7 +4546,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4554,7 +4598,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4605,7 +4650,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4656,7 +4702,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4706,7 +4753,8 @@
         "cursor/readme-c907",
         "cursor/security-hardening-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4812,7 +4860,8 @@
         "cursor/auto-wreck-pipeline-c907",
         "cursor/readme-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4860,7 +4909,8 @@
         "chore/wikidata-ingest-20261228-151121",
         "cursor/auto-wreck-pipeline-c907",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4907,7 +4957,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -4954,7 +5005,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -5001,7 +5053,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -5048,7 +5101,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -5095,7 +5149,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -5142,7 +5197,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -5189,7 +5245,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7286,7 +7343,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7329,7 +7387,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7372,7 +7431,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7415,7 +7475,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7487,7 +7548,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7530,7 +7592,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7573,7 +7636,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7616,7 +7680,8 @@
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
         "cursor/seo-discovery-growth-17ce",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -7658,7 +7723,8 @@
         "chore/wikidata-ingest-20261214-235825",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -11293,7 +11359,8 @@
         "chore/wikidata-ingest-20261214-235825",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14146,7 +14213,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14175,7 +14243,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14204,7 +14273,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14233,7 +14303,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14262,7 +14333,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14291,7 +14363,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14320,7 +14393,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14349,7 +14423,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14378,7 +14453,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14407,7 +14483,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14436,7 +14513,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14465,7 +14543,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14494,7 +14573,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14523,7 +14603,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14552,7 +14633,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14581,7 +14663,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14610,7 +14693,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14639,7 +14723,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14668,7 +14753,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14697,7 +14783,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14726,7 +14813,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14755,7 +14843,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14784,7 +14873,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14813,7 +14903,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14842,7 +14933,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14871,7 +14963,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14900,7 +14993,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14943,7 +15037,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -14972,7 +15067,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15001,7 +15097,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15030,7 +15127,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15059,7 +15157,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15088,7 +15187,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15117,7 +15217,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15202,7 +15303,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15245,7 +15347,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15274,7 +15377,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15303,7 +15407,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15332,7 +15437,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15361,7 +15467,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15417,7 +15524,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15445,7 +15553,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15487,7 +15596,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15543,7 +15653,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15585,7 +15696,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15613,7 +15725,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15641,7 +15754,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15669,7 +15783,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15711,7 +15826,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15739,7 +15855,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15767,7 +15884,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -15795,7 +15913,8 @@
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261221-135231",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16179,7 +16298,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16199,7 +16319,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16219,7 +16340,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16253,7 +16375,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16735,7 +16858,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16853,7 +16977,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16873,7 +16998,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16893,7 +17019,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -16913,7 +17040,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17199,7 +17327,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17219,7 +17348,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": true
     },
@@ -17239,7 +17369,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17259,7 +17390,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17447,7 +17579,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17467,7 +17600,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17487,7 +17621,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17507,7 +17642,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -17527,7 +17663,8 @@
         "chore/auto-wrecks-20261228-141715",
         "chore/auto-wrecks-20261229-133253",
         "chore/wikidata-ingest-20261228-151121",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": true
     },
@@ -18256,7 +18393,8 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/66cf25db6518ce2f2d9efc40a8a1499dd97bdced",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -18271,7 +18409,8 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/90515706cb12be92587f582176aec270407eb608",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -18286,7 +18425,8 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/0d8202296c84bb2ac66091a665e5ac68a5ad630c",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -18357,7 +18497,8 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/fb839de242bf856d1e8a86b60a831c182996e3ec",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": true
     },
@@ -18414,7 +18555,8 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/b807f9703a2211d3b4d89e3c0feddc91e9c1e672",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253",
-        "main"
+        "main",
+        "phase2l/live-enrichment-100"
       ],
       "is_merge": false
     },
@@ -19423,6 +19565,442 @@
       "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2719f874a51a7b98e8c074427dd73cf7e2322ed9",
       "branch_names": [
         "chore/auto-wrecks-20261229-133253"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "a18e818658d237d1131aee881df0e89c0b4142d1",
+      "commit_message": "chore: auto-update profile [11 repos, 1030 commits]\n\nGenerated by GitHub Actions on 2026-12-29T13:39:28Z\nWorkflow: Update Profile / Run #146\nTrigger: schedule",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T13:39:29Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/a18e818658d237d1131aee881df0e89c0b4142d1",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "d35de6e18c9d1f68929850029baae701c668bde5",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T13:39:49Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/d35de6e18c9d1f68929850029baae701c668bde5",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "1b9495c9061fcfddb050173bfa4d5eb678cca948",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T13:40:06Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/1b9495c9061fcfddb050173bfa4d5eb678cca948",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "de222926c8314a80895c4cd52c0282b1e4235545",
+      "commit_message": "Phase 2L: first controlled live enrichment — 100 shipwreck records, severity-driven gate outcomes, full audit suite\n\n- 100 unique records live through FreeLLMAPI (pv-2), 60 quarantined / 40 rejected / 0 processed\n- Full gate chain: validate_output(pv-2) → G1 audit_evidence → G2 provenance → G3 quality_gate → process_slug routing\n- K14-QF-02 invariants held: pending_human_review / human_approval_required / auto_approved=false on all 100 artifacts\n- No catalogue writes; data/incidents.js SHA intact (a079589c…15a8719eb)\n- 12 reports generated in docs/wreckship-improvement/phase2l/\n- Regression suite green: 263/263 (50 gate + 20 k3 + 193 pytest)\n- Cloudflare compat confirmed: dist 7,725 files, no secrets in artifacts, no deploy\n- Code defect noted: write_required_artifacts empty evidence_audit.json / provenance_report.json\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T14:26:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/de222926c8314a80895c4cd52c0282b1e4235545",
+      "branch_names": [
+        "main",
+        "phase2l/live-enrichment-100"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "eb5f8f9d332b89be111cff62c0959910b321a37b",
+      "commit_message": "Phase 2L upgrade: research engine, binary gate, pipeline rewrite (10-step enrichment, PASS/FAIL outcomes, K14-QF-02 invariants, D1 defect fix)\n\n- scripts/research/engine.py: A1/A2/A3 research engine (Wikipedia/Wikidata adapters, caching, rate limits, grounded claim extraction, identity matching)\n- scripts/enrich_research.py: research-first enrichment driver (10-step pipeline, binary PASS/FAIL gate, consolidated artifact emission)\n- scripts/quality_gate.py: binary_outcome() collapsing QUARANTINED to FAIL; G1 error→finding conversion\n- scripts/enrich_pilot.py: D1 defect fix (provenance_summary / evidence_audit_summary populated in results entries)\n- docs/wreckship-improvement/phase2l/PHASE2L_UPGRADE_AUDIT.md: mandatory initial audit\n- docs/wreckship-improvement/phase2l/PHASE2L_FINAL_REPORT_UPGRADE.md: final report A–Q\n- tests/test_research_engine.py: test suite (32 scenarios)\n- tests/famous_ship_regression.py + fixtures: famous-ship acceptance regression\n- tests/fixtures/famous_ships/*.json (7): recorded execution evidence for each vessel",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T18:10:07Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/eb5f8f9d332b89be111cff62c0959910b321a37b",
+      "branch_names": [
+        "main",
+        "phase2l/live-enrichment-100"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "62b9fde30cb0cbacd6b0165d35d5d632063b418a",
+      "commit_message": "Merge pull request #5 from Eshtiaq-a/phase2l/live-enrichment-100\n\nPhase 2L upgrade: research engine, binary gate, pipeline rewrite",
+      "author_name": "Eshtiaq Ahmad",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T18:24:47Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/62b9fde30cb0cbacd6b0165d35d5d632063b418a",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": true
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "2c159a2a96616d73a88af8dca89540b993950477",
+      "commit_message": "seo: domain consolidation, sitemap/robots repair, 301 aliases, AEO JSON-LD & hub linking",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T19:06:38Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2c159a2a96616d73a88af8dca89540b993950477",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "2e7a21995ad1ca672a768af9c5618be690addd8c",
+      "commit_message": "style: apply Driftmap-inspired dark obsidian pill navbar theme to globe and homepage",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T19:15:51Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/2e7a21995ad1ca672a768af9c5618be690addd8c",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "a590617a734405eebed396d9d4bc29f4a7ef5459",
+      "commit_message": "build: run generate_shards.py automatically during npm run build for Cloudflare Pages SSR",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:11:44Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/a590617a734405eebed396d9d4bc29f4a7ef5459",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "af1f79db8e18eb9d4c3381f8c5f9d74d814f6e93",
+      "commit_message": "seo: fix GSC 404s (favicon.ico, /wiki/ 301), remove duplicate *.html in dist, clean _redirects",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:34:32Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/af1f79db8e18eb9d4c3381f8c5f9d74d814f6e93",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "e865a3b9e48eb539c95eb914343c686f89ed3e1d",
+      "commit_message": "docs: update README.md with 20,930-record catalogue, Cloudflare Pages SSR/API, and www.wreckship.me links",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:36:48Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/e865a3b9e48eb539c95eb914343c686f89ed3e1d",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "200a41b5a5f9a16de6fec5dc8ed42cb33a27cd35",
+      "commit_message": "chore: restore favicon.ico, _redirects, build.mjs, and dashboard after README commit",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:37:04Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/200a41b5a5f9a16de6fec5dc8ed42cb33a27cd35",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "073afcaa2175e70882ad4febd795cf131aaeccab",
+      "commit_message": "seo: prevent 404 hero/OG images via fallback and tighten wreck titles/descriptions to SERP length",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:42:03Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/073afcaa2175e70882ad4febd795cf131aaeccab",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "e759063a2b042378550582ecd14381a16c3915d8",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T20:43:19Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/e759063a2b042378550582ecd14381a16c3915d8",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "263f3700618ae25b838ded3a4a31581e837af064",
+      "commit_message": "chore: add binary_outcome to evaluate_enrichment return dict (Phase 2L autonomous verification)\n\n- evaluate_enrichment() now returns binary_outcome alongside gate decision\n- DECISIONS (three-valued) remains as internal diagnostic\n- BINARY_OUTCOMES = (PASS, FAIL) — final record outcomes\n- QUARANTINED collapsed to internal diagnostic; no longer a final outcome\n- PASS requires: identity confirmed + no critical/major gate findings\n- FAIL when: any critical, any major, or identity not confirmed after research\n- Scores (factual_confidence, provenance_quality, evidence_support, overall) advisory-only, cannot upgrade/downgrade decision",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:44:58Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/263f3700618ae25b838ded3a4a31581e837af064",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "9960539498642114e4452975bc7d48a394cfed53",
+      "commit_message": "aeo: add answer-first summaries & semantic fact tables to all 20,930 wrecks + homepage, trim thin sitemap URLs",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T20:46:37Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/9960539498642114e4452975bc7d48a394cfed53",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "79f0e89a3cebfe6fe2eaf7e2419590907c3a5aca",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T20:51:47Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/79f0e89a3cebfe6fe2eaf7e2419590907c3a5aca",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "2303edb3d2f5d971063f3e9029bca1eec225dfb1",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T20:54:09Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/2303edb3d2f5d971063f3e9029bca1eec225dfb1",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1473362581,
+      "repository_name": "Eshtiaq-a",
+      "commit_sha": "6ae33fd6b6c03bf21c00901d9a4c174896b05ddc",
+      "commit_message": "chore: sync workspace day/night theme (night)",
+      "author_name": "github-actions[bot]",
+      "author_login": "github-actions[bot]",
+      "committed_at": "2026-12-29T20:58:02Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Eshtiaq-a/commit/6ae33fd6b6c03bf21c00901d9a4c174896b05ddc",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "787bf424a6cd4904bad624db09d73eaf32f4857b",
+      "commit_message": "seo(v2): add pages.dev noindex middleware, fix SSR scripts/Cache-Control, upgrade 16 pages with AEO schema & tables, complete 11 audit docs",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:03:35Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/787bf424a6cd4904bad624db09d73eaf32f4857b",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "8855170f7fb7239cd484ac80980f676f3a538222",
+      "commit_message": "ui(globe): remove bottom marketing footer and lock /globe/ to full-viewport 3D experience",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:10:47Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/8855170f7fb7239cd484ac80980f676f3a538222",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "ecf7d7de77c38c310154fb4a63385a0e5fd65086",
+      "commit_message": "ui(globe): move search bar into center of top navbar and align right actions",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:16:01Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/ecf7d7de77c38c310154fb4a63385a0e5fd65086",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "4abce1a17373e9385feab99e7f5dd8c6d9827aa5",
+      "commit_message": "style(globe): unify all globe UI fonts with top navbar Plus Jakarta Sans & Inter typography",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:16:14Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/4abce1a17373e9385feab99e7f5dd8c6d9827aa5",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "1ffd4f7db862f5fcc350c3d7f3beae2647ed4f4c",
+      "commit_message": "feat(globe): remove Charting loader and upgrade Near Me with geolocation, fly-to & regional fallback",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:16:45Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/1ffd4f7db862f5fcc350c3d7f3beae2647ed4f4c",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "eb9d4d5b4a7b5c7b243812e745a4cb6fc4dc8f58",
+      "commit_message": "feat(motion): add smooth 1.7s cinematic zoom-into-globe transition from landing page to /globe/",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:17:45Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/eb9d4d5b4a7b5c7b243812e745a4cb6fc4dc8f58",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "92616e945f3ed1c9448b7b3e26735866d7dc616b",
+      "commit_message": "fix(nav): clear globe zoom transition overlays on pageshow/bfcache to prevent back-button black screen",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:19:33Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/92616e945f3ed1c9448b7b3e26735866d7dc616b",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "875cda569008793830b5fe1010c6326446c8c78f",
+      "commit_message": "fix(globe): restore mobile search, sync activeFilters, fix preFlyZoom order, drag-click guard & HUD fade selectors",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:22:46Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/875cda569008793830b5fe1010c6326446c8c78f",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "8d87c945af12e10565538a7435b3b00ead9833fa",
+      "commit_message": "fix(seo): filter 2,198 SSR-404 orphan slugs from sitemap-wrecks, remove 404 peek-list preload & add GPX canonical link",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:22:46Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/8d87c945af12e10565538a7435b3b00ead9833fa",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "d09a8d03895a2e0f13b8b737a2194f3880b4f370",
+      "commit_message": "fix(ui): resolve Near Me pulsing status pill and Compare badge/winner/chart label bugs",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:22:46Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/d09a8d03895a2e0f13b8b737a2194f3880b4f370",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "51cfe89f9d319cb05cd6c041794b61b4e64ad978",
+      "commit_message": "style(globe): add breathing room between About nav link and centered search pill",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:26:41Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/51cfe89f9d319cb05cd6c041794b61b4e64ad978",
+      "branch_names": [
+        "main"
+      ],
+      "is_merge": false
+    },
+    {
+      "repository_id": 1310903603,
+      "repository_name": "Wrechship",
+      "commit_sha": "eefcfc654e067c79f5e5732f2d97e556723f55d9",
+      "commit_message": "fix(wreck): remove dead data-moment=peek-list attribute causing 404 moment.js/css",
+      "author_name": "Eshtiaq_Ah",
+      "author_login": "Eshtiaq-a",
+      "committed_at": "2026-12-29T21:26:41Z",
+      "commit_url": "https://github.com/Eshtiaq-a/Wrechship/commit/eefcfc654e067c79f5e5732f2d97e556723f55d9",
+      "branch_names": [
+        "main"
       ],
       "is_merge": false
     }
