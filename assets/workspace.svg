@@ -48,13 +48,13 @@
     .workspace-day-layer {
       opacity: 0;
       animation: workspaceDayCycle 86400s linear infinite;
-      animation-delay: -41968.658s;
+      animation-delay: -41989.047s;
       pointer-events: none;
     }
     .workspace-night-layer {
       opacity: 1;
       animation: workspaceNightCycle 86400s linear infinite;
-      animation-delay: -41968.658s;
+      animation-delay: -41989.047s;
       pointer-events: none;
     }
 
