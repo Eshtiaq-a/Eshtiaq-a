@@ -272,8 +272,8 @@
             <path d="M 0,0 C -16,-26 -10,-60 -44,-92" fill="none" stroke="#e3623a" stroke-width="1.5" stroke-opacity="0.10" stroke-linecap="round" />
           </g>
           <circle cx="0" cy="0" r="42.6" fill="none" stroke="#4b8bbe" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
-      <circle cx="0" cy="0" r="62.6" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
-      <circle cx="0" cy="0" r="83.9" fill="none" stroke="#e3623a" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
+      <circle cx="0" cy="0" r="62.6" fill="none" stroke="#e3623a" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
+      <circle cx="0" cy="0" r="83.9" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="105.2" fill="none" stroke="#3b82f6" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
       <circle cx="0" cy="0" r="125.2" fill="none" stroke="#7b9ec9" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="3 4" pointer-events="none" />
           <g class="gx-ring-spin" pointer-events="none">
@@ -298,7 +298,7 @@
           <g class="gx-orbit-0" pointer-events="none">
           <g transform="rotate(30.00) translate(42.6, 0)" pointer-events="none">
             <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Eshtiaq-a" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Eshtiaq-a repository on GitHub">
-              <title>Eshtiaq-a · Python · 4★ · 343 commits — No description provided yet.</title>
+              <title>Eshtiaq-a · Python · 4★ · 347 commits — No description provided yet.</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="17.2" fill="#080c18" fill-opacity="0.001" />
               <circle class="gx-node-halo" cx="0" cy="0" r="20.81" fill="#4b8bbe" />
               <circle class="gx-node-dot" cx="0" cy="0" r="9.68" fill="#4b8bbe" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
@@ -311,28 +311,28 @@
         </g>
       <g class="gx-orbit-1" pointer-events="none">
           <g transform="rotate(137.51) translate(62.6, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/weivgraph" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open weivgraph repository on GitHub">
-              <title>weivgraph · TypeScript · 3★ · 200 commits — don&#x27;t try this</title>
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
+              <title>Wrechship · HTML · 3★ · 212 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
-              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#3b82f6" />
-              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
+              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#e3623a" />
+              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#e3623a" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-2.52" cy="-2.52" r="2.16" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-1">
-                <g transform="rotate(-137.51)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">weivgraph</text></g>
+                <g transform="rotate(-137.51)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
               </g>
             </a>
           </g>
         </g>
       <g class="gx-orbit-2" pointer-events="none">
           <g transform="rotate(215.00) translate(83.9, 0)" pointer-events="none">
-            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/Wrechship" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open Wrechship repository on GitHub">
-              <title>Wrechship · HTML · 3★ · 198 commits — WrechShip is a shipwreck and maritime-disaster dataset till 2026, with vessel names, loss dates, available times, vessel types, incident details, and wreck coordinates.</title>
+            <a class="gx-repo-link" href="https://github.com/Eshtiaq-a/weivgraph" target="_blank" rel="noopener noreferrer" pointer-events="all" aria-label="Open weivgraph repository on GitHub">
+              <title>weivgraph · TypeScript · 3★ · 200 commits — don&#x27;t try this</title>
               <circle class="gx-node-hit" cx="0" cy="0" r="16.5" fill="#080c18" fill-opacity="0.001" />
-              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#e3623a" />
-              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#e3623a" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
+              <circle class="gx-node-halo" cx="0" cy="0" r="19.35" fill="#3b82f6" />
+              <circle class="gx-node-dot" cx="0" cy="0" r="9.00" fill="#3b82f6" fill-opacity="0.98" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.6" />
               <circle cx="-2.52" cy="-2.52" r="2.16" fill="#ffffff" fill-opacity="0.7" />
               <g class="gx-counter-2">
-                <g transform="rotate(-215.00)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">Wrechship</text></g>
+                <g transform="rotate(-215.00)"><rect class="gx-label-hit" x="-29.8" y="9.3" width="59.7" height="16.0" rx="4" fill="#080c18" fill-opacity="0.001" /><rect class="gx-label-pill" x="-27.8" y="11.3" width="55.7" height="12.0" rx="3" fill="#080c18" fill-opacity="0.90" stroke="#1e2d57" stroke-width="0.6" /><text class="gx-label-text" x="0" y="20.5" text-anchor="middle" font-size="8.4" fill="#dce6ff">weivgraph</text></g>
               </g>
             </a>
           </g>
@@ -486,10 +486,10 @@
       <text x="468.0" y="390.0" font-size="12.2" font-weight="700" fill="#5aa9ff" xml:space="preserve"><tspan fill="#73b88d">-</tspan> GitHub Stats</text>
     <line x1="585.6" y1="386.0" x2="978.0" y2="386.0" stroke="#41444b" stroke-width="1" />
       <text x="468.0" y="408.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Repos: </tspan><tspan fill="#6e737d">.....................</tspan><tspan fill="#ebf0f4"> 11</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Stars: </tspan><tspan fill="#6e737d">.....................</tspan><tspan fill="#ebf0f4"> 16</tspan></text>
-      <text x="468.0" y="426.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">.................</tspan><tspan fill="#ebf0f4"> 1061</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 74</tspan></text>
+      <text x="468.0" y="426.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Commits: </tspan><tspan fill="#6e737d">.................</tspan><tspan fill="#ebf0f4"> 1079</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Branches: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 74</tspan></text>
       <text x="468.0" y="443.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Followers: </tspan><tspan fill="#6e737d">.................</tspan><tspan fill="#ebf0f4"> 14</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Following: </tspan><tspan fill="#6e737d">..................</tspan><tspan fill="#ebf0f4"> 9</tspan></text>
-      <text x="468.0" y="461.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">............</tspan><tspan fill="#ebf0f4"> 711</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 49</tspan></text>
-      <text x="468.0" y="478.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> 34d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">..............</tspan><tspan fill="#ebf0f4"> 34d</tspan></text>
+      <text x="468.0" y="461.0" xml:space="preserve"><tspan fill="#5aa9ff">▪ Contributions: </tspan><tspan fill="#6e737d">............</tspan><tspan fill="#ebf0f4"> 749</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Active days: </tspan><tspan fill="#6e737d">...............</tspan><tspan fill="#ebf0f4"> 50</tspan></text>
+      <text x="468.0" y="478.5" xml:space="preserve"><tspan fill="#5aa9ff">▪ Streak: </tspan><tspan fill="#6e737d">...................</tspan><tspan fill="#ebf0f4"> 35d</tspan><tspan fill="#41444b"> | </tspan><tspan fill="#5aa9ff">▪ Best streak: </tspan><tspan fill="#6e737d">..............</tspan><tspan fill="#ebf0f4"> 35d</tspan></text>
       <rect x="468.0" y="506.0" width="24" height="12" rx="2" fill="#1d2333" />
       <rect x="496.0" y="506.0" width="24" height="12" rx="2" fill="#e3623a" />
       <rect x="524.0" y="506.0" width="24" height="12" rx="2" fill="#73b88d" />
